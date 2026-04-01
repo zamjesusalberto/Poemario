@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poemario - Ramón López</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="book-container">
+        <header id="cover" class="book-cover">
+            <div class="cover-overlay"></div>
+            <div class="cover-content">
+                <p class="book-subtitle fade-in">Por los caminos y acontecimientos vividos</p>
+                <h1 class="book-title fade-in">Poemario</h1>
+                <p class="book-author fade-in-delayed">Ramón López</p>
+                <div class="cover-actions">
+                    <button id="start-reading" class="cta-button fade-in-delayed">Comenzar Lectura</button>
+                    <button id="go-to-print" class="pdf-button fade-in-delayed" title="Ver versión para imprimir a PDF">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8.25 15.75h-.75a.75.75 0 0 1-.75-.75v-1.5a.75.75 0 0 1 .75-.75h.75a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1-1.5 1.5Zm0-4.5h-.75v1.5h.75a.75.75 0 0 0 .75-.75v0a.75.75 0 0 0-.75-.75Zm3.75 4.5h-.75v-3h.75a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1-1.5 1.5Zm0-4.5h-.75v1.5h.75a.75.75 0 0 0 .75-.75v0a.75.75 0 0 0-.75-.75Zm3.75 0h-.75v4.5a.75.75 0 0 1-1.5 0v-4.5a2.25 2.25 0 0 1 2.25-2.25h1.5a.75.75 0 0 1 0 1.5h-1.5v1.5h1.5a.75.75 0 0 1 0 1.5h-1.5v2.25a.75.75 0 0 1-1.5 0v-2.25Z" />
+                            <path fill-rule="evenodd" d="M19.5 22.5h-15A2.25 2.25 0 0 1 2.25 20.25v-16.5A2.25 2.25 0 0 1 4.5 1.5h9.75a.75.75 0 0 1 .53.22l6 6a.75.75 0 0 1 .22.53v12a2.25 2.25 0 0 1-2.25 2.25Zm-9-16.5v-3h-6a.75.75 0 0 0-.75.75v16.5a.75.75 0 0 0 .75.75h15a.75.75 0 0 0 .75-.75v-12h-3.75a2.25 2.25 0 0 1-2.25-2.25Z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="book-pages" class="hidden">
+            <div class="page-container">
+
+                <article class="page active" id="page-0">
+                    <div class="inner-page front-page text-content">
+                        <img src="autor.png" alt="Retrato del autor Ramón López" class="author-photo">
+
+                        <div class="spacer"></div>
+
+                        <h2 class="chapter-title">Poemario</h2>
+                        <p class="centered-text"><strong>POR LOS CAMINOS Y ACONTECIMIENTOS VIVIDOS</strong></p>
+
+                        <div class="divider"></div>
+
+                        <p class="centered-text italic">Siempre escuchando<br>Siempre aprendiendo<br>Siempre agradecido
+                        </p>
+                        <p class="centered-text"><strong>RAMÓN LÓPEZ</strong></p>
+                    </div>
+                </article>
+
+                <article class="page" id="page-1">
+                    <div class="inner-page text-content">
+                        <div class="compact-section force-page-break">
+                            <div class="image-placeholder">
+                                <img src="ilustracion.jpg" alt="Selección del camino apropiado" class="book-illustration">
+                                <p class="caption">SELECCIÓN DEL CAMINO MÁS APROPIADO</p>
+                            </div>
+
+                            <h3 class="section-title">El Camino</h3>
+                            <p>En el TÍTULO del Poemario, el "CAMINO" se convierte en el protagonista, por lo siguiente:</p>
+                            <ul class="elegant-list">
+                                <li><strong>A)</strong> En el CAMINO se encuentran los acontecimientos.</li>
+                                <li><strong>B)</strong> El CAMINO es el gran viaje de nuestra vida.</li>
+                                <li><strong>C)</strong> El CAMINO nos lleva a conocer nuestra forma de ser.</li>
+                                <li><strong>D)</strong> El CAMINO nos lleva a conocer nuevos horizontes.</li>
+                                <li><strong>E)</strong> El CAMINO es un viaje de aventuras.</li>
+                                <li><strong>F)</strong> El CAMINO nos lleva a conocer nuevas formas de vida.</li>
+                                <li><strong>G)</strong> El CAMINO es cultura y es historia.</li>
+                                <li><strong>H)</strong> El CAMINO marca territorio.</li>
+                                <li><strong>I)</strong> El CAMINO no hace nexo, el CAMINO conecta.</li>
+                                <li><strong>J)</strong> El CAMINO tiene vida, cosas, aldeas y pueblos.</li>
+                                <li><strong>K)</strong> El CAMINO tiene cruces para testificar.</li>
+                                <li><strong>L)</strong> En el CAMINO viven personas, que quieren hablar pero no las
+                                    escuchan.</li>
+                                <li><strong>LL)</strong> El CAMINO es un viaje transformador.</li>
+                                <li><strong>M)</strong> El CAMINO es una llamada a despertar y crecer.</li>
+                                <li><strong>N)</strong> El CAMINO es una ayuda a sanar nuestras heridas.</li>
+                            </ul>
+                            <p class="note"><em>NOTA: Algunas definiciones del "CAMINO" son tomadas del libro "Camino del
+                                    despertar" de Mario Alonso Puig.</em></p>
+                        </div>
+                        
+                        <div class="divider-small"></div>
+
+                        <h3 class="section-title force-page-break">Factores que destruyen al ser humano</h3>
+                        <ol class="elegant-list">
+                            <li>Política sin principios</li>
+                            <li>Riqueza sin trabajo</li>
+                            <li>Placer sin compromiso</li>
+                            <li>La sabiduría sin carácter</li>
+                            <li>La oración sin caridad</li>
+                            <li>Los negocios sin moral</li>
+                            <li>La ciencia sin humanidad</li>
+                        </ol>
+
+                        <div class="blockquote-wrapper">
+                            <h4>ESTAMPA DE GUERRERO</h4>
+                            <p class="quote">"Un Guerrero vive el ahora, sustentado por su experiencia e impulsado por
+                                sus sueños"</p>
+                            <p>Con la espalda apoyada en su pasado, los pies bien parados en el presente y los ojos
+                                hacia lo que ha de venir, el guerrero transita por la vida, y llegará de seguro antes
+                                del atardecer. Un guerrero ha vivido, y vivido conscientemente. Se ha equivocado, pero
+                                también ha crecido. Ha separado pero también ha unido; pero de todo lo vivido, el
+                                guerrero ha aprendido algo. Tal vez por ello su presencia tiene la calma del anciano.
+                            </p>
+                            <p class="right-align"><em>— GANDHI</em></p>
+
+                        </div>
+                    </div>
+                </article>
+
+                <article class="page" id="page-2">
+                    <div class="inner-page text-content">
+                        <h2 class="chapter-title force-page-break">Prólogo</h2>
+
+                        <p class="drop-cap">Desde que estudiaba primaria hasta que me gradué en la Escuela Técnica
+                            Industrial de Caracas, siempre me gustaba leer y oír declamar los poemas, pero nunca se me
+                            ocurrió tratar de escribir alguno.</p>
+
+                        <p>Recuerdo que el gran deportista Héctor Thomas era un gran declamador y generalmente lo hacía
+                            en cada acto cultural que la escuela realizaba y su especialidad eran los poemas referentes
+                            a la gente de color negro, en la época de la colonia. Héctor era estudiante de la escuela
+                            Técnica y vivía en la residencia estudiantil de la misma, en la ciudad universitaria, donde
+                            yo también estudiaba y me residenciaba, razón por la cual hicimos buena amistad.</p>
+
+                        <p>Una vez que intercambiábamos ideas, le pregunté que si él había escrito alguno de los poemas
+                            que recitaba y me contestó que no, que él sólo los seleccionaba para recitarlos,
+                            contestándome luego con lo siguiente: "Mira, Ramón, yo pienso que quien escribe un poema, es
+                            alguien que en su interior tiene un concepto, una idea o una opinión de alguien o de algo
+                            que quiere dar a conocer o hacerla valer más allá de donde es conocida, acompañándola de un
+                            declamador que le imprima su sentimiento sublime...".</p>
+
+                        <p>Tiempo después, ya graduado y trabajando en la Petroquímica Complejo Morón, Edo. Carabobo, en
+                            el mes de Septiembre de 1963, recibo la noticia de un accidente que me causó gran impacto,
+                            no sólo por la sorpresa, sino por la pérdida de un gran amigo, paisano y compañero de
+                            "Farra" en las vacaciones estudiantiles: Raúl Gil Castellanos (Pío Gil).</p>
+
+                        <p>Años después, ya graduado de Perito Agropecuario, nos encontramos en Chejendé, nuestro pueblo
+                            natal y allí nos pusimos de acuerdo de que él me enviaría un telegrama para que celebráramos
+                            la graduación. Una vez establecido en Morón, me llegó el telegrama diciéndome que Pío Gil
+                            había sufrido un accidente.</p>
+
+                        <p>En el viaje todo fue bien hasta que llegamos al pueblo de nuestro destino, donde recibimos la
+                            "sorpresa" mayor de nuestra existencia, pues en vez de encontrar una celebración,
+                            encontramos era "un velorio". Había fallecido a consecuencia de un accidente
+                            automovilístico. Para mí fue un duro golpe.</p>
+
+                        <p>Ese día, en medio de la soledad y tristeza, se vino a mi memoria que una persona de esas
+                            condiciones merecía ser recordada. Sin analizarlo mucho, agarré un lápiz y un cuaderno y
+                            empecé a escribir algo en su honor y ese algo salió pareciéndose a un poema. Así fue como
+                            salió mi primer poema en el mes de Septiembre de 1963: <strong>"Homenaje a un
+                                amigo"</strong>.</p>
+                    </div>
+                </article>
+
+                <article class="page" id="page-3">
+                    <div class="inner-page text-content">
+                        <p>En el año 1971, con motivo de la construcción de una nueva planta de Amoníaco, fui
+                            seleccionado para un entrenamiento en el exterior que nos llevó a Taiwán, Japón, Canadá,
+                            Estados Unidos y México.</p>
+
+                        <p>Además de recibir el aprendizaje, me causó gran impresión la ciudad de Hiroshima, donde los
+                            Estados Unidos había lanzado la bomba atómica "LITTLE BOY" el 06 de agosto de 1945. Vimos
+                            una película tomada días después de la explosión, donde se muestra la gravedad de aquella
+                            tragedia.</p>
+
+                        <p>Durante el vuelo entre Alaska y Canadá, tuvimos la oportunidad de cruzar el Meridiano de
+                            Greenwich, donde recibimos un diploma como reconocimiento de haber cruzado el punto donde el
+                            planeta tierra divide el día en AM y PM.</p>
+
+                        <p>Estando ya residenciado en mi lugar de trabajo, después de hacer el informe técnico, se vino
+                            a mi mente que ese "algo" merecía un escrito. Fue así como el "gusanito" de los poemas
+                            renació en mi cerebro y se convirtió en dos poemas: "Entrenamiento en el exterior" y "Cruce
+                            al meridiano de Greenwich".</p>
+
+                        <p>Pasando el tiempo, para el año 1976 empecé a laborar en PDVSA, en Lagunillas - Edo Zulia. En
+                            agosto de 1988, el Municipio Candelaria fue elevado a Municipio Autónomo y Chejendé como su
+                            capital. Propuse el "1er Reencuentro de los Chejendinos" y contacté al popular locutor Alí
+                            Khan de V.T.V. para promocionarlo. La asistencia fue apoteósica. Así me inspiré a escribir
+                            el poema "Municipio Candelaria".</p>
+
+                        <p>Ya jubilado y residenciado en Chejendé, llegaron a mis manos unas copias de poesías escritas
+                            a mano por José Felipe Márquez (siglo XIX/XX). Me dediqué a pasarlas en limpio y elaborar un
+                            libro: <strong>"Valió la pena haber nacido"</strong>. Después de esta recopilación, decidí
+                            dedicarme a escribir de manera más continua para producir mi propio cuaderno de poemas.</p>
+                    </div>
+                </article>
+
+                <article class="page" id="page-4">
+                    <div class="inner-page text-content">
+                        <p>Precisamente, cuando estaba escribiendo este "Prólogo", mi país, Venezuela, está padeciendo
+                            un conflicto político que le abrirá las puertas a una "crisis" sin precedentes. El conflicto
+                            tuvo su origen cuando el diputado Juan Guaidó se "AUTOPROCLAMÓ" como "PRESIDENTE INTERINO" y
+                            fue reconocido por los Estados Unidos, la Unión Europea y el Grupo de Lima.</p>
+
+                        <p>Fue así como violando las leyes internacionales, la soberanía y la constitución, formaron un
+                            "Gobierno Interino" virtual. Estados Unidos les entregó CITGO, Colombia les entregó
+                            MONÓMEROS y el Reino Unido las reservas de oro. Además, sometieron al país a "SANCIONES
+                            UNILATERALES" continuas, promoviendo desabastecimiento, bloqueo financiero e hiperinflación.
+                        </p>
+
+                        <p>Esta catástrofe nacional originó una emigración sin parangón en la historia de Venezuela.
+                            Buscando la supervivencia, me vi en la obligación de emigrar a la ciudad de Guayaquil. Fue
+                            precisamente en esta parte del mundo donde verdaderamente sentí la necesidad de escribir.
+                        </p>
+
+                        <p>A mi punto de vista, hay tres factores fundamentales en la crisis:</p>
+                        <ol class="elegant-list">
+                            <li>La traición de la Asamblea Nacional de oposición y su complicidad.</li>
+                            <li>Las sanciones unilaterales y el bloqueo impuestos.</li>
+                            <li>La dependencia total del país de la Industria Petrolera.</li>
+                        </ol>
+
+                        <p>Ante tantas oportunidades que se han tenido para el desarrollo de nuestro país y recordando
+                            la reciente llamada cuarta república, se vinieron a mi mente unas palabras del escritor
+                            Arturo Uslar Pietri: <em>"NO supimos, NO quisimos o NO PUDIMOS, pero lo cierto y lamentable
+                                ha sido que no utilizamos el torrente de dinero que le ha entrado al país para
+                                distribuirlo..."</em>.</p>
+                    </div>
+                </article>
+
+                <article class="page" id="page-5">
+                    <div class="inner-page text-content">
+                        <p>En el mes de marzo del año 2022, nos trasladamos a Quito, capital del Ecuador. Allí me topé
+                            con otras motivaciones con la historia de independencia de la "Gran Colombia" y la visita al
+                            Museo de Manuela Sáenz.</p>
+
+                        <p>Manuela Sáenz no fue solo el gran amor de Bolívar. Influyó decisivamente sobre el ejército
+                            realista "NUMANCIA" para que se cambiara a las filas patriotas. San Martín la condecoró con
+                            la orden "Caballeresa del Sol". Participó activamente en la batalla de Junín, donde es
+                            ascendida a capitán, y en Ayacucho. Salvó la vida del Libertador en múltiples ocasiones,
+                            ganándose el título de "La libertadora del Libertador". Conocer su historia en Ecuador me
+                            marcó profundamente.</p>
+
+                        <p>Residenciado en Quito, visité la "MITAD DEL MUNDO". Caminar junto a mi hijo sobre la franja
+                            que marca el centro de la tierra me motivó a escribir el poema: "En la mitad del mundo".</p>
+
+                        <p>Posteriormente, recibí una invitación para viajar a Noruega, Suecia, Dinamarca y España.
+                            Visité asentamientos vikingos en Bergen y el Castillo Rosenborg en Dinamarca. Fue una
+                            experiencia maravillosa que revivió mis recuerdos de juventud.</p>
+
+                        <p>Escribir esta introducción pareciera fuera de contexto, pero es a partir de mi salida al
+                            exterior por la crisis y el posterior encierro por la pandemia del coronavirus, que le di
+                            forma a este proyecto. Para cubrir estos hechos he escrito poemas como: "Autojuramentación",
+                            "Bloqueo y sanciones", y la trilogía "Pandemia Coronavirus".</p>
+
+                        <p>Mi objetivo final al elaborar el presente cuaderno es dar a conocer hechos y casos de interés
+                            general para que no se pierdan en el tiempo y sean conocidos por las nuevas generaciones.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+            <nav class="book-navigation">
+                <button id="prev-btn" class="nav-btn" disabled>&#8592; Anterior</button>
+                <span class="page-indicator" id="page-indicator">1 / 6</span>
+                <button id="next-btn" class="nav-btn">Siguiente &#8594;</button>
+            </nav>
+
+        </main>
+
+        <main id="print-view" class="hidden">
+            <div class="print-toolbar">
+                <button id="back-to-cover" class="nav-btn">&#8592; Volver al inicio</button>
+                <button id="print-btn" class="nav-btn">Imprimir PDF</button>
+            </div>
+            <div id="print-pages-container">
+                <!-- JS will populate A4 pages here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

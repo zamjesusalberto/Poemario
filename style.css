@@ -1,0 +1,553 @@
+/* --- ESTILOS GENERALES Y PORTADA --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    font-family: 'Crimson Text', serif;
+    background-color: #f4f1ea;
+    /* Color papel viejo/crema */
+    color: #2c2c2c;
+    overflow: hidden;
+}
+
+#book-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Portada */
+.book-cover {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('portada.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    z-index: 10;
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.cover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.cover-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.book-subtitle {
+    font-family: 'Crimson Text', serif;
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.book-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    color: #fff;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.book-author {
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #ddd;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cta-button:hover {
+    background: #fff;
+    color: #333;
+}
+
+.cover-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.pdf-button {
+    background: #fff;
+    color: #8b2500;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.pdf-button:hover {
+    transform: scale(1.1);
+    background: #f4f1ea;
+}
+
+.pdf-button svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* --- SECCIÓN DE LECTURA (PÁGINAS INTERIORES) --- */
+#book-pages {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 3vh;
+}
+
+.page-container {
+    flex-grow: 1;
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease-in-out;
+    overflow-y: auto;
+    padding-bottom: 60px;
+    /* Estilo de barra de scroll para webkit */
+    scrollbar-width: thin;
+    scrollbar-color: #d4cebd transparent;
+}
+
+.page::-webkit-scrollbar {
+    width: 6px;
+}
+
+.page::-webkit-scrollbar-thumb {
+    background-color: #d4cebd;
+    border-radius: 10px;
+}
+
+.page.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 5;
+}
+
+/* Tipografía y formato del texto interior */
+.inner-page {
+    padding: 20px 6px;
+}
+
+.chapter-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #3a2a22;
+}
+
+.text-content p {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+/* Letra Capital */
+.text-content p.drop-cap::first-letter {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    float: left;
+    line-height: 0.8;
+    margin-right: 12px;
+    margin-top: 5px;
+    color: #8b2500;
+}
+
+/* Imágenes dentro del libro */
+.author-photo {
+    display: block;
+    width: 200px;
+    height: auto;
+    margin: 0 auto 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 4px solid #fff;
+}
+
+.image-placeholder {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.book-illustration {
+    max-width: 50%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.caption {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #666;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Estilos de bloque especiales */
+.centered-text {
+    text-align: center !important;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.right-align {
+    text-align: right !important;
+    margin-top: -10px;
+}
+
+.divider {
+    width: 60px;
+    height: 3px;
+    background-color: #8b2500;
+    margin: 30px auto;
+}
+
+.divider-small {
+    width: 30px;
+    height: 1px;
+    background-color: #d4cebd;
+    margin: 30px auto;
+}
+
+.spacer {
+    height: 40px;
+}
+
+.elegant-list {
+    margin-left: 20px;
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    list-style-position: inside;
+}
+
+.elegant-list li {
+    margin-bottom: 8px;
+}
+
+.compact-section .image-placeholder {
+    margin-bottom: 10px;
+}
+
+.compact-section .book-illustration {
+    max-width: 45%;
+}
+
+.compact-section .section-title {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+}
+
+.compact-section p {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.compact-section .elegant-list {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    /* El mismo font-size para legibilidad */
+    line-height: 1.15;
+}
+
+.compact-section .elegant-list li {
+    margin-bottom: 3px;
+}
+
+.compact-section .note {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.blockquote-wrapper {
+    background-color: #ede9de;
+    padding: 25px;
+    border-left: 4px solid #8b2500;
+    margin: 30px 0;
+    font-style: italic;
+}
+
+.blockquote-wrapper h4 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    font-style: normal;
+}
+
+.blockquote-wrapper .quote {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* --- NAVEGACIÓN --- */
+.book-navigation {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 90%;
+    border-top: 1px solid #d4cebd;
+    padding: 0 10px;
+    background-color: #f4f1ea;
+    z-index: 20;
+    position: relative;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #8b2500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-btn:hover:not(:disabled) {
+    color: #1a1a1a;
+    transform: scale(1.05);
+}
+
+.nav-btn:disabled {
+    color: #ccc;
+    cursor: default;
+}
+
+.page-indicator {
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .book-title {
+        font-size: 3rem;
+    }
+
+    .book-subtitle {
+        font-size: 1rem;
+    }
+
+    .chapter-title {
+        font-size: 2.2rem;
+    }
+
+    .text-content p {
+        font-size: 1.1rem;
+    }
+
+    .nav-btn {
+        font-size: 1rem;
+    }
+}
+
+/* Utilidades */
+.hidden {
+    display: none !important;
+}
+
+.fade-in {
+    animation: fadeIn 1.5s forwards;
+}
+
+.fade-in-delayed {
+    opacity: 0;
+    animation: fadeIn 1.5s 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* --- VISTA DE IMPRESIÓN (PÁGINAS A4) --- */
+#print-view {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    background-color: #525659;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 15;
+}
+
+.print-toolbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.print-toolbar .nav-btn {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.print-toolbar .nav-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.a4-page {
+    width: 210mm;
+    height: 297mm;
+    background-color: #fff;
+    margin: 0 auto 20mm auto;
+    padding: 20mm;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    color: #000;
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.page-content {
+    /* Contenedor interno que agrupa los hijos, el texto fluirá aquí */
+    width: 100%;
+}
+
+.page-content p {
+    text-align: justify;
+    text-justify: inter-word;
+    margin-bottom: 35px;
+}
+
+.page-number {
+    position: absolute;
+    bottom: 10mm;
+    right: 20mm;
+    font-family: 'Crimson Text', serif;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.a4-cover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('portada.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 0;
+    /* Sin padding interno para que la imagen cubra todo el A4 */
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* Print specific styles */
+@media print {
+
+    body,
+    html {
+        height: auto;
+        overflow: visible;
+        background-color: #fff;
+    }
+
+    #book-container>header,
+    #book-pages,
+    .print-toolbar {
+        display: none !important;
+    }
+
+    #print-view {
+        display: block !important;
+        position: static;
+        background-color: transparent;
+        padding: 0;
+        overflow: visible;
+    }
+
+    .a4-page {
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+        break-after: page;
+        width: 210mm;
+        height: 297mm !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    @page {
+        size: A4;
+        margin: 0mm;
+    }
+}
