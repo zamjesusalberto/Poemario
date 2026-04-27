@@ -1,0 +1,746 @@
+[
+  {
+    "page": 1,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_1_img_1.jpeg",
+        "xref": 7,
+        "format": "jpeg",
+        "size": 536430
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_2_img_1.jpeg",
+        "xref": 12,
+        "format": "jpeg",
+        "size": 450239
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_3_img_1.jpeg",
+        "xref": 17,
+        "format": "jpeg",
+        "size": 500074
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_4_img_1.jpeg",
+        "xref": 22,
+        "format": "jpeg",
+        "size": 538263
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_5_img_1.jpeg",
+        "xref": 27,
+        "format": "jpeg",
+        "size": 593883
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_6_img_1.jpeg",
+        "xref": 32,
+        "format": "jpeg",
+        "size": 463197
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_7_img_1.jpeg",
+        "xref": 37,
+        "format": "jpeg",
+        "size": 722773
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_8_img_1.jpeg",
+        "xref": 42,
+        "format": "jpeg",
+        "size": 553085
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_9_img_1.jpeg",
+        "xref": 47,
+        "format": "jpeg",
+        "size": 484958
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_10_img_1.jpeg",
+        "xref": 52,
+        "format": "jpeg",
+        "size": 394583
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_11_img_1.jpeg",
+        "xref": 57,
+        "format": "jpeg",
+        "size": 556425
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_12_img_1.jpeg",
+        "xref": 62,
+        "format": "jpeg",
+        "size": 474861
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_13_img_1.jpeg",
+        "xref": 67,
+        "format": "jpeg",
+        "size": 583910
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_14_img_1.jpeg",
+        "xref": 72,
+        "format": "jpeg",
+        "size": 563083
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_15_img_1.jpeg",
+        "xref": 77,
+        "format": "jpeg",
+        "size": 561465
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_16_img_1.jpeg",
+        "xref": 82,
+        "format": "jpeg",
+        "size": 590883
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_17_img_1.jpeg",
+        "xref": 87,
+        "format": "jpeg",
+        "size": 494206
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_18_img_1.jpeg",
+        "xref": 92,
+        "format": "jpeg",
+        "size": 502518
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_19_img_1.jpeg",
+        "xref": 97,
+        "format": "jpeg",
+        "size": 455526
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_20_img_1.jpeg",
+        "xref": 102,
+        "format": "jpeg",
+        "size": 416904
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_21_img_1.jpeg",
+        "xref": 107,
+        "format": "jpeg",
+        "size": 593840
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_22_img_1.jpeg",
+        "xref": 112,
+        "format": "jpeg",
+        "size": 562869
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_23_img_1.jpeg",
+        "xref": 117,
+        "format": "jpeg",
+        "size": 541584
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_24_img_1.jpeg",
+        "xref": 122,
+        "format": "jpeg",
+        "size": 401997
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_25_img_1.jpeg",
+        "xref": 127,
+        "format": "jpeg",
+        "size": 571596
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_26_img_1.jpeg",
+        "xref": 132,
+        "format": "jpeg",
+        "size": 469953
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_27_img_1.jpeg",
+        "xref": 137,
+        "format": "jpeg",
+        "size": 572707
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_28_img_1.jpeg",
+        "xref": 142,
+        "format": "jpeg",
+        "size": 544601
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_29_img_1.jpeg",
+        "xref": 147,
+        "format": "jpeg",
+        "size": 527468
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_30_img_1.jpeg",
+        "xref": 152,
+        "format": "jpeg",
+        "size": 611698
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_31_img_1.jpeg",
+        "xref": 157,
+        "format": "jpeg",
+        "size": 608321
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_32_img_1.jpeg",
+        "xref": 162,
+        "format": "jpeg",
+        "size": 566938
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_33_img_1.jpeg",
+        "xref": 167,
+        "format": "jpeg",
+        "size": 503754
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_34_img_1.jpeg",
+        "xref": 172,
+        "format": "jpeg",
+        "size": 599687
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_35_img_1.jpeg",
+        "xref": 177,
+        "format": "jpeg",
+        "size": 591120
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_36_img_1.jpeg",
+        "xref": 182,
+        "format": "jpeg",
+        "size": 514061
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_37_img_1.jpeg",
+        "xref": 187,
+        "format": "jpeg",
+        "size": 558988
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_38_img_1.jpeg",
+        "xref": 192,
+        "format": "jpeg",
+        "size": 552781
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_39_img_1.jpeg",
+        "xref": 197,
+        "format": "jpeg",
+        "size": 555420
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_40_img_1.jpeg",
+        "xref": 202,
+        "format": "jpeg",
+        "size": 580943
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_41_img_1.jpeg",
+        "xref": 207,
+        "format": "jpeg",
+        "size": 590061
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_42_img_1.jpeg",
+        "xref": 212,
+        "format": "jpeg",
+        "size": 454405
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_43_img_1.jpeg",
+        "xref": 217,
+        "format": "jpeg",
+        "size": 501526
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_44_img_1.jpeg",
+        "xref": 222,
+        "format": "jpeg",
+        "size": 532441
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_45_img_1.jpeg",
+        "xref": 227,
+        "format": "jpeg",
+        "size": 519384
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_46_img_1.jpeg",
+        "xref": 232,
+        "format": "jpeg",
+        "size": 570003
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_47_img_1.jpeg",
+        "xref": 237,
+        "format": "jpeg",
+        "size": 577634
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_48_img_1.jpeg",
+        "xref": 242,
+        "format": "jpeg",
+        "size": 588328
+      }
+    ]
+  },
+  {
+    "page": 49,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_49_img_1.jpeg",
+        "xref": 247,
+        "format": "jpeg",
+        "size": 510243
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_50_img_1.jpeg",
+        "xref": 252,
+        "format": "jpeg",
+        "size": 578869
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_51_img_1.jpeg",
+        "xref": 257,
+        "format": "jpeg",
+        "size": 549431
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_52_img_1.jpeg",
+        "xref": 262,
+        "format": "jpeg",
+        "size": 533049
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_53_img_1.jpeg",
+        "xref": 267,
+        "format": "jpeg",
+        "size": 509063
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_54_img_1.jpeg",
+        "xref": 272,
+        "format": "jpeg",
+        "size": 578988
+      }
+    ]
+  },
+  {
+    "page": 55,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_55_img_1.jpeg",
+        "xref": 277,
+        "format": "jpeg",
+        "size": 482759
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_56_img_1.jpeg",
+        "xref": 282,
+        "format": "jpeg",
+        "size": 562118
+      }
+    ]
+  },
+  {
+    "page": 57,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_57_img_1.jpeg",
+        "xref": 287,
+        "format": "jpeg",
+        "size": 375937
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_58_img_1.jpeg",
+        "xref": 292,
+        "format": "jpeg",
+        "size": 554647
+      }
+    ]
+  },
+  {
+    "page": 59,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_59_img_1.jpeg",
+        "xref": 297,
+        "format": "jpeg",
+        "size": 498522
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_60_img_1.jpeg",
+        "xref": 302,
+        "format": "jpeg",
+        "size": 583732
+      }
+    ]
+  },
+  {
+    "page": 61,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_61_img_1.jpeg",
+        "xref": 307,
+        "format": "jpeg",
+        "size": 551785
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "text": "",
+    "images": [
+      {
+        "filename": "pag_62_img_1.jpeg",
+        "xref": 312,
+        "format": "jpeg",
+        "size": 662254
+      }
+    ]
+  }
+]
