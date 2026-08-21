@@ -1,0 +1,67 @@
+{
+ "id": "bolivar-el-guerrero-mas-importante",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 178.56,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 4.37
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 5.37,
+   "fin": 21.18
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 21.73,
+   "fin": 37.81
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 38.36,
+   "fin": 56.0
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.55,
+   "fin": 74.15
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.7,
+   "fin": 92.36
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 92.91,
+   "fin": 109.47
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 110.02,
+   "fin": 126.53
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 127.08,
+   "fin": 143.64
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 144.19,
+   "fin": 158.98
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 159.53,
+   "fin": 176.11
+  },
+  {
+   "seg": "cierre",
+   "inicio": 176.66,
+   "fin": 178.56
+  }
+ ]
+}

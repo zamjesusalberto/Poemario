@@ -1,0 +1,62 @@
+{
+ "id": "zona-arqueologica-de-yucatan",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 174.66,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.71
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.71,
+   "fin": 14.2
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 15.2,
+   "fin": 31.76
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 32.31,
+   "fin": 49.54
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 50.09,
+   "fin": 67.16
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 67.71,
+   "fin": 86.02
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 86.57,
+   "fin": 112.73
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 113.28,
+   "fin": 132.91
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 133.46,
+   "fin": 151.56
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 152.11,
+   "fin": 168.83
+  },
+  {
+   "seg": "cierre",
+   "inicio": 169.38,
+   "fin": 174.66
+  }
+ ]
+}

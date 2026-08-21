@@ -1,0 +1,1712 @@
+{
+  "seccion": "poemas_parte_2",
+  "rango_paginas_pdf": [
+    28,
+    57
+  ],
+  "criterio": "Edición conforme a edicion/criterios_editoriales.md: solo ortografía inequívoca, acentuación, palabras pegadas, duplicaciones de trazo y puntuación mínima. Toda corrección no trivial queda en notas. La marca de agua impresa 'IDEAL' del cuaderno (pie de página) se elimina de los versos y se registra en notas. Las MAYÚSCULAS de énfasis y las minúsculas del autor se conservan tal cual.",
+  "elementos": [
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        28
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_28_img_1.jpeg",
+      "descripcion": "Retrato de Simón Bolívar con uniforme militar (recorte pegado por el autor).",
+      "asociado_a": "bolivar-y-manuela-en-la-independencia",
+      "posicion": "antes",
+      "texto_acompanante": "Retrato de Simón Bolívar. Anónimo. Museo Manuela Sáenz"
+    },
+    {
+      "tipo": "poema",
+      "id": "bolivar-y-manuela-en-la-independencia",
+      "titulo": "Bolívar y Manuela en la independencia",
+      "titulo_original": "BOLIVAR Y MANUELA EN LA INDEPENDENCIA",
+      "epigrafe": null,
+      "paginas_pdf": [
+        29,
+        30,
+        31
+      ],
+      "pagina_manuscrita_inicio": 131,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Cuando estudiaba primaria, y me enseñaban historia",
+            "Era común en el profesor, hablar de Bolívar y Manuela",
+            "De Bolívar siempre como el guerrero, y Manuela como su novia",
+            "Pero nunca nos dijeron, si manuela participaba en la guerra"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Con el pasar de los años, y haber Leído un poco sobre Manuela",
+            "Haber visitado en Quito, el museo formado en su honor",
+            "Me informé que desde antes, de ser de Bolívar su pareja",
+            "San Martín la había condecorado, como \"CABALLEREZA DEL SOL\""
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "En Mayo de 1.812, la batalla de \"PICHINCHA\" era inminente",
+            "Y colabora con el ejército, enviando provisionamiento",
+            "Y sin conocer a Bolívar en persona, se presenta voluntariamente",
+            "A participar y tomar las armas, para salir del sometimiento"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "El 25 de Mayo, del mismo año, se celebra la victoria",
+            "Y el 26 de Junio, entra en Quito, triunfal el Libertador",
+            "Junto al Mariscal Sucre, ambos llenos de gloria",
+            "Allí Manuela les lanza, una corona de flores desde el balcón"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "A la fiesta de la Victoria, en honor al triunfo patriota",
+            "Asiste Manuela, acompañada, de su madrastra y hermano",
+            "Y el anfitrión JUAN LARREA, le presenta a la Manuela hermosa",
+            "Al Libertador Bolívar, para que conozca al héroe venezolano"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Durante el tiempo de fiesta, entre Bolívar y Manuela",
+            "Se establece una conversa, donde ella demuestra que en su mente",
+            "Hay conocimientos generales, y una cultura muy buena",
+            "Y allí, Bolívar le pidió amablemente, que fuera su \"confidente\""
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "El 13 de Julio de 1.822, Bolívar toma posesión militar",
+            "De la plaza de Guayaquil, mientras Manuela, el 19 de Julio",
+            "Llega también y se instala, en la hacienda \"EL GARZAL\"",
+            "Y allí es donde comenzó, el romance famoso en el mundo."
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "En el \"GARZAL\" se reúnen a solas, Simón Bolívar y Manuela",
+            "Compartiendo preocupaciones, patrióticas y militares",
+            "Produciéndose una simbiosis, que con el tiempo se llega",
+            "A un compromiso de amor y libertad, en dos seres ejemplares"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "En septiembre de 1.823, hubo en Quito, un conato de levantamiento",
+            "Y Bolívar se entera que fue sofocado, por la intervención de Manuela",
+            "Y le pide que viaje a lima, para hacerle un nombramiento",
+            "Que con el grado de \"HUSAR\", se incorpore a la secretaría de guerra"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "En Agosto 6 de 1.824, la batalla de \"JUNIN\" es definida",
+            "Donde tomó participación, como soldado, Manuela",
+            "Y por su gran actuación, a capitán de \"HUZARES\", es ascendida",
+            "Con responsabilidad en economía, y también en estrategia."
+          ]
+        },
+        {
+          "numero": "XI",
+          "versos": [
+            "El 09 de diciembre de 1824, después de la batalla de \"AYACUCHO\"",
+            "EL Mariscal Sucre, le dice, Por escrito al General Bolívar:",
+            "Manuela se batió a tiro Limpio, y rescataba heridos de a mucho",
+            "Por lo que ruego se le otorgue, el grado de coronel, por actuación ejemplar"
+          ]
+        },
+        {
+          "numero": "XII",
+          "versos": [
+            "En Junio de 1825, Bolívar, desde el cuartel \"AREQUIPA\"",
+            "Le dice por escrito a Manuela; el ensueño de tu imaginación",
+            "Como fue el de crear un nuevo estado, entre Perú y Argentina",
+            "Hoy es la nación de Bolivia, que no h…"
+          ]
+        },
+        {
+          "numero": "XIII",
+          "versos": [
+            "Estando Bolívar ausente, se alzan un grupo de Peruanos",
+            "Interviniendo Manuela, para defender la estabilidad",
+            "Pero fue hecha prisionera, y le dan ultimátum los alzados:",
+            "Sale inmediatamente del Perú, o se encarcela a perpetuidad"
+          ]
+        },
+        {
+          "numero": "XIV",
+          "versos": [
+            "El 28 de Mayo de 1828, Bolívar Juzga la situación insegura",
+            "Ya que la \"GRAN COLOMBIA\" se sumerge en una discordia",
+            "Y no asoma otro camino, que sucumbir a la dictadura",
+            "Y Bolívar le pide a Manuela, \"Consejos\" para la concordia"
+          ]
+        },
+        {
+          "numero": "XV",
+          "versos": [
+            "El 1º de Agosto de 1828, Manuela le implora a Bolívar",
+            "No asistir al baile de \"disfraces\", al que le van a invitar",
+            "Al Teatro \"COLICEO\" de Bogotá, porque atentaran contra su vida",
+            "salvándose éste de la muerte, al salir a tiempo de dicho lugar"
+          ]
+        },
+        {
+          "numero": "XVI",
+          "versos": [
+            "El 07 de Agosto del mismo año, Manuela advierte a Bolívar",
+            "Que tiene pistas de un nuevo complot, que prepara santander",
+            "Y en septiembre invaden su casa, para quitarle la vida",
+            "Pero con astucia Manuela, salva a Bolívar otra vez."
+          ]
+        },
+        {
+          "numero": "XVII",
+          "versos": [
+            "El atentado se llevó a cabo, llamado \"noche septembrina\"",
+            "Matando dos centinelas, pero Manuela los enfrentó con valor",
+            "Bolívar de milagro se salva, saltando hacia la avenida",
+            "Razón por la que la llamaron, \"LIBERTADORA DEL LIBERTADOR\""
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 24-07-2024",
+      "notas": [
+        {
+          "pagina": 29,
+          "original": "que fuera su \"confidente\" IDEAL",
+          "editado": "que fuera su \"confidente\"",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno (aparece al pie de múltiples páginas del manuscrito); no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 29,
+          "original": "En Mayo de 1.812",
+          "editado": "En Mayo de 1.812",
+          "razon": "se conserva la fecha tal como está en el manuscrito (verificada en la imagen); la batalla de Pichincha fue en 1822 y el borrador transcribió '1.822'; posible lapsus del autor — confirmar con él",
+          "confianza": "revisar"
+        },
+        {
+          "pagina": 29,
+          "original": "CABALLEREZA DEL SOL",
+          "editado": "CABALLEREZA DEL SOL",
+          "razon": "se conserva la grafía del autor; la forma histórica de la condecoración es 'Caballeresa del Sol'",
+          "confianza": "revisar"
+        },
+        {
+          "pagina": 29,
+          "original": "valcón",
+          "editado": "balcón",
+          "razon": "ortografía inequívoca (v/b)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 30,
+          "original": "(verso omitido en el literal)",
+          "editado": "Hoy es la nación de Bolivia, que no h…",
+          "razon": "cuarto verso de la estrofa XII visible solo parcialmente al pie de la fotografía de la pág. 30; el literal lo omitió y el borrador lo registró incompleto ('Hoy es la nacion de Bolivia que no h...'); completar la lectura con el manuscrito físico. Verificación visual 2026-08-20: confirmado que el encuadre de la fotografía corta la última línea a media altura; con ampliación se lee con seguridad 'Hoy es la nacion de Bolivia, que no h…' y el resto no es legible con certeza; solo el manuscrito físico puede cerrar el verso",
+          "confianza": "revisar"
+        },
+        {
+          "pagina": 31,
+          "original": "ultimaten",
+          "editado": "ultimátum",
+          "razon": "contexto inequívoco ('le dan ultimátum los alzados'); el borrador leyó 'ultimátum'",
+          "confianza": "media"
+        },
+        {
+          "pagina": 30,
+          "original": "a capitan de \"HUSARES\" (normalizado)",
+          "editado": "a capitán de \"HUZARES\"",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'HUZARES' con Z (en la estrofa IX escribe 'HUSAR' con S); se restituye la grafía enfatizada entre comillas del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 31,
+          "original": "Al Teatro \"COLISEO\" (normalizado)",
+          "editado": "Al Teatro \"COLICEO\"",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'COLICEO' entre comillas; se restituye la grafía del autor (forma estándar: Coliseo)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 30,
+          "original": "le dice por escrito al General Bolívar:",
+          "editado": "le dice, Por escrito al General Bolívar:",
+          "razon": "verificación visual contra manuscrito: el ms dice 'le dice, Por escrito' (coma y mayúscula del autor, omitidas)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 29,
+          "original": "entra en quito",
+          "editado": "entra en Quito",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'Quito' con mayúscula",
+          "confianza": "media"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        32
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_32_img_1.jpeg",
+      "descripcion": "Retrato de pie de Manuela Sáenz, con traje de época, mantón y sombrero (recorte pegado por el autor).",
+      "asociado_a": "bolivar-y-manuela-en-la-independencia",
+      "posicion": "despues",
+      "texto_acompanante": "Manuela Sáenz retratada por Antonio Salas en 1820"
+    },
+    {
+      "tipo": "poema",
+      "id": "ultimo-ano-en-la-vida-de-bolivar",
+      "titulo": "Último año en la vida de Bolívar",
+      "titulo_original": "ULTIMO AÑO EN LA VIDA DE BOLIVAR",
+      "epigrafe": null,
+      "paginas_pdf": [
+        33,
+        34
+      ],
+      "pagina_manuscrita_inicio": 135,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Al recuperarse Bolívar, de su enfermedad en Guayaquil",
+            "El 20 de enero de 1.830, instala \"El Congreso Admirable\"",
+            "Y renuncia a la presidencia para de Colombia salir",
+            "Destrozado física y políticamente, por el fracaso en \"Colombia la grande\""
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "En Mayo de 1.830, Bolívar y Manuela deciden separarse",
+            "Por insinuación de Bolívar, por habladurías de la gente",
+            "siendo lo más doloroso, que para Manuela pasase",
+            "Después estar 8 años Juntos, que se recordaran para siempre"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "El 04 de Junio de 1.830, en Berruecos matan al Mariscal Sucre",
+            "Gran héroe de Ayacucho, y seguro sucesor de Bolívar",
+            "Al ir a visitar a Bolívar, por la enfermedad que sufre",
+            "En su Lecho de dolor, y por haber harado en el mar"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Bolívar sale de Bogotá, para seguir a europa como destino",
+            "Pero el 24 de Junio, al llegar a Santa Marta, la enfermedad lo agrava",
+            "Y el 1º de Diciembre, lo trasladan a San Pedro Alejandrino",
+            "Donde le detectan \"tuberculosis\", el médico que lo esperaba"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Desembarca en silla de brazos, por no poder caminar",
+            "Procedente de \"sabanilla\", en el bergantín \"Manuel\"",
+            "Con voz ronca y tos profunda, por causa de la enfermedad",
+            "Que ya hacía sus estragos, de la manera más cruel"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "La enfermedad detectada, era \"TISIS PULMONAR\"",
+            "Llegada al último grado, la cual no tiene remedio",
+            "Se lo dijo al General Montilla, el médico Reverand",
+            "Quien fue el que lo atendió, empleando todos los medios"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "desde el 1º de Diciembre, que llegó a Sn Pedro Alejandrino",
+            "la enfermedad avanzaba, y el día 10, redactó el testamento",
+            "En el mismo día, la última proclama, a colombianos fue Leído",
+            "el 17 de Diciembre de 1830, murió el venezolano de todos los tiempos"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Con la muerte de Bolívar, murió también la gran Colombia",
+            "Tomó vigencia su lema, de haber harado en el mar",
+            "Así murió la esperanza, de un país fuerte en vez de colonia",
+            "Para el equilibrio del universo, y borrar la injusticia social"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Con la muerte de Bolívar, murió el guerrero más grande",
+            "Que ha tenido el universo, \"en la lucha por la Libertad\"",
+            "Pues mientras él peleaba, en contra de la esclavitud cobarde",
+            "Otros guerreros peleaban, sólo para países conquistar"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "El 06 de Diciembre de 1830, desde su Lecho de enfermo",
+            "Le escribe a su prima FANNY: muero miserable y proscrito",
+            "Detestado por los mismos, que disfrutaron mis favores alternos",
+            "Víctima de intenso dolor, te dejo mis recuerdos infinitos"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 24 de Julio de 2.025",
+      "notas": [
+        {
+          "pagina": 33,
+          "original": "empleando todos los medios IDEAL",
+          "editado": "empleando todos los medios",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 33,
+          "original": "la enfermedad lo agota",
+          "editado": "la enfermedad lo agrava",
+          "razon": "la imagen del manuscrito lee 'lo agraba' (el borrador coincide); 'agota' fue error de lectura del literal; se edita 'agrava' (b/v)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 33,
+          "original": "selo dijo",
+          "editado": "Se lo dijo",
+          "razon": "palabras pegadas",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 33,
+          "original": "haber harado en el mar",
+          "editado": "haber harado en el mar",
+          "razon": "se conserva 'harado' (por 'arado en el mar', lema de Bolívar); grafía del autor repetida también en la pág. 34",
+          "confianza": "media"
+        },
+        {
+          "pagina": 34,
+          "original": "36",
+          "editado": "(folio 136)",
+          "razon": "el número de folio quedó cortado en la fotografía; la secuencia de folios (135, 137…) confirma que es 136; no es un verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 34,
+          "original": "avansaba",
+          "editado": "avanzaba",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 34,
+          "original": "S_ Pedro Alejandrino",
+          "editado": "Sn Pedro Alejandrino",
+          "razon": "abreviatura manuscrita 'Sⁿ' (San), verificada en la imagen",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 34,
+          "original": "poscrito",
+          "editado": "proscrito",
+          "razon": "contexto inequívoco: cita de Bolívar a su prima Fanny ('muero miserable y proscrito')",
+          "confianza": "media"
+        },
+        {
+          "pagina": 34,
+          "original": "fabores",
+          "editado": "favores",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 33,
+          "original": "Al recuperarse Bolívar de su enfermedad",
+          "editado": "Al recuperarse Bolívar, de su enfermedad",
+          "razon": "verificación visual contra manuscrito: el ms trae coma tras 'Bolivar'; se restituye la puntuación del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 33,
+          "original": "1830 (estrofas I y II)",
+          "editado": "1.830",
+          "razon": "verificación visual contra manuscrito: el ms escribe '1.830' con punto en las estrofas I y II, igual que en la III; se unifica conservando el punto del autor",
+          "confianza": "media"
+        }
+      ]
+    },
+    {
+      "tipo": "prosa",
+      "id": "testamento-simon-bolivar",
+      "titulo": "Testamento del General Simón Bolívar (recortes documentales)",
+      "paginas_pdf": [
+        35,
+        36
+      ],
+      "pagina_manuscrita_inicio": 137,
+      "parrafos": [
+        "IV.- TESTAMENTO DEL GENERAL SIMON BOLIVAR, LIBERTADOR DE COLOMBIA, PERU Y BOLIVIA, OTORGADO EN LA QUINTA DE SAN PEDRO ALEJANDRINO DE SANTA MARTA, EL DIEZ DE DICIEMBRE DE 1830.",
+        "I.- SIMON BOLIVAR EN EL LECHO DEL DOLOR",
+        "RELACION DEL MEDICO QUE ASISTIO EN LOS ULTIMOS MOMENTOS DE SU VIDA AL REDENTOR DE LA AMERICA ESPAÑOLA.",
+        "Relacion del doctor Reverend",
+        "MUERTE DEL LIBERTADOR. ÓLEO SOBRE LIENZO DE JOSE MARIA ESPINOZA. 1830 (Tomado del Libro Manuela)"
+      ],
+      "notas": [
+        {
+          "pagina": 35,
+          "original": "(recortes impresos)",
+          "editado": "(solo encabezados)",
+          "razon": "las págs. 35-36 son un collage de recortes impresos que el autor pegó como documento histórico. Verificación visual 2026-08-20: resuelto — los recortes contienen ÚNICAMENTE los encabezados impresos ya transcritos más las imágenes (dos en la pág. 35 y el óleo con pie manuscrito en la 36); no existe cuerpo de texto del testamento ni de la relación del Dr. Reverend en las fotografías; el literal no omitió nada y no hay nada más que transcribir de estas páginas",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 35,
+          "original": "(folio)",
+          "editado": "137",
+          "razon": "el folio 137 es visible al margen izquierdo en la imagen de la pág. 35; la pág. 36 lleva el folio 138 en el literal",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        35
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_35_img_1.jpeg",
+      "descripcion": "Recortes impresos pegados por el autor: grabado de Simón Bolívar en su lecho de muerte rodeado de oficiales y allegados, y pintura del doctor Reverend atendiendo a Bolívar.",
+      "asociado_a": "testamento-simon-bolivar",
+      "posicion": "despues",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        36
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_36_img_1.jpeg",
+      "descripcion": "Óleo que muestra la muerte del Libertador (recorte pegado por el autor). Folio manuscrito 138.",
+      "asociado_a": "testamento-simon-bolivar",
+      "posicion": "despues",
+      "texto_acompanante": "MUERTE DEL LIBERTADOR. ÓLEO SOBRE LIENZO DE JOSE MARIA ESPINOZA. 1830 (Tomado del Libro Manuela)"
+    },
+    {
+      "tipo": "poema",
+      "id": "vida-de-manuela-despues-de-la-muerte-de-bolivar",
+      "titulo": "Vida de Manuela después de la muerte de Bolívar",
+      "titulo_original": "VIDA DE MANUELA DESPUES DE LA MUERTE DE BOLIVAR",
+      "epigrafe": null,
+      "paginas_pdf": [
+        37,
+        38
+      ],
+      "pagina_manuscrita_inicio": 139,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "El 08 de Mayo de 1830, Bolívar de Manuela se separa",
+            "Viajando a Cartagena, con el fin de seguir a europa",
+            "Mientras Manuela permanece en Bogotá, pendiente de lo que pasase",
+            "Pero Bolívar se enferma, y en Santa Marta, la misma empeora"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Manuela muy preocupada, por la salud del Libertador",
+            "Permanece en contacto, con PERU DE LA CROIX, su amigo",
+            "Quien le comunica la gravedad, y que se espera lo peor",
+            "Y de inmediato sale de Bogotá, para San Pedro Alejandrino"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Por desgracia para Manuela, al llegar al pueblo de \"GUADUAS\"",
+            "Recibe la noticia fatal, de que a Bolívar le llegó la muerte",
+            "Y esto la llevó a pensar en el suicidio, y como tal actúa",
+            "Al tratar de quitarse la vida, con la picadura de una serpiente"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Al conseguir el objetivo, los vecinos del lugar actuaron",
+            "Preparando el antídoto, y de inmediato dándosela a tomar",
+            "Y como conocedores del mal, su sabiduría aplicaron",
+            "salvándole la vida a Manuela, con el brebaje natural"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Con la muerte de Bolívar, Manuela queda desamparada",
+            "Santander está de presidente, y es su enemigo declarado",
+            "La despoja de su grado militar, y de colombia es expulsada",
+            "Le quita su renta de coronel, quedando en paupérrimo estado"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Es desterrada a JAMAICA, donde vivió de varios oficios",
+            "Para ganarse el sustento, viajando Luego al Ecuador",
+            "Para recuperar su herencia, pero no pudo llegar a Quito",
+            "Pues ROCAFUERTE la detiene, y la extradita a \"PAITA\" con gran RIGOR."
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Estando residenciada en \"PAITA\", se sacrifica sobremanera",
+            "Vende dulces que fabrica, y tiene venta de cigarrillos",
+            "Hace traducciones de inglés, y tramitación aduanera",
+            "Realiza oficios cotidianos, con comportamiento sencillo"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "El modo de vida en \"PAITA\", y la soledad la entristece",
+            "Pues no tiene familiares, y menos amigos de veras",
+            "Y recordando a Bolívar, sus ojos se le humedecen",
+            "Ya que en vida lo amó con locura, y muerto lo respeta y venera"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Manuela en su residencia, se acompaña de varios perros",
+            "A los cuales les puso nombres, de los generales traidores",
+            "Santander, Páez, córdoba y Lamar, que matar a Bolívar quisieron",
+            "sin Lograr el objetivo, por Manuela y sus intervenciones"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "El 23-11-1856 falleció Manuela, en pobreza y desterrada",
+            "Contagiada por la \"DIFTERIA\", y un incendio en su hogar",
+            "Que destruyó los enseres, y la estructura instalada",
+            "Muriendo también Jonathás, su amiga desde temprana edad"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 30-05-2025",
+      "notas": [
+        {
+          "pagina": 37,
+          "original": "con gran RIGOR. IDEAL",
+          "editado": "con gran RIGOR.",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 37,
+          "original": "con gran RIGOR.",
+          "editado": "con gran RIGOR.",
+          "razon": "la última palabra quedó escrita bajo el renglón, junto a la marca de agua; el borrador leyó 'resignación', la imagen sugiere 'rigor'; se mantiene la lectura del literal — confirmar con el autor. Verificación visual 2026-08-20: ampliada la zona, la palabra final es corta (~5 letras) con perfil 'r-i-g-o-r', incompatible con 'resignación'; la lectura 'RIGOR' queda respaldada visualmente",
+          "confianza": "media"
+        },
+        {
+          "pagina": 37,
+          "original": "brevaje",
+          "editado": "brebaje",
+          "razon": "ortografía inequívoca (b/v)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 38,
+          "original": "sele humedecen",
+          "editado": "se le humedecen",
+          "razon": "palabras pegadas",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 38,
+          "original": "Jonathás",
+          "editado": "Jonathás",
+          "razon": "se conserva la grafía del autor; el nombre histórico de la amiga de Manuela suele escribirse 'Jonotás'",
+          "confianza": "media"
+        },
+        {
+          "pagina": 38,
+          "original": "se acompañó de varios perros",
+          "editado": "se acompaña de varios perros",
+          "razon": "verificación visual contra manuscrito: el ms dice 'se acompaña' (presente); el cambio de tiempo verbal no estaba amparado por los criterios y carecía de nota",
+          "confianza": "media"
+        },
+        {
+          "pagina": 37,
+          "original": "santander está de presidente",
+          "editado": "Santander está de presidente",
+          "razon": "verificación visual contra manuscrito: en la estrofa V el ms escribe 'Santander' con mayúscula; se restituye",
+          "confianza": "media"
+        },
+        {
+          "pagina": 38,
+          "original": "santander, Páez, córdoba y Lamar",
+          "editado": "Santander, Páez, córdoba y Lamar",
+          "razon": "verificación visual contra manuscrito: en la estrofa IX el ms escribe 'Santander' con mayúscula; se restituye (en la estrofa XVI de la pág. 31 sí es minúscula en el ms y se conserva)",
+          "confianza": "media"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        39
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_39_img_1.jpeg",
+      "descripcion": "Retrato de una mujer joven con vestido verde y joyas (retrato de Manuela Sáenz según el borrador), recorte pegado por el autor. Folio manuscrito 141 (no legible en el literal).",
+      "asociado_a": "vida-de-manuela-despues-de-la-muerte-de-bolivar",
+      "posicion": "despues",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        40
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_40_img_1.jpeg",
+      "descripcion": "Mapamundi político recortable pegado por el autor, con continentes y océanos señalados. 'Recortable' y 'Mapamundi' son rótulos impresos de la lámina; solo el folio 142 es manuscrito.",
+      "asociado_a": "miranda-en-los-estados-unidos-y-europa",
+      "posicion": "antes",
+      "texto_acompanante": "Recortable / Mapamundi / OCEANO GLACIAL ARTICO / ALASKA (EE.UU.) / OCEANO GLACIAL ANTARTICO"
+    },
+    {
+      "tipo": "poema",
+      "id": "miranda-en-los-estados-unidos-y-europa",
+      "titulo": "Miranda en los Estados Unidos y Europa",
+      "titulo_original": "MIRANDA EN LOS ESTADOS UNIDOS Y EUROPA",
+      "epigrafe": "En honor al precursor de la Independencia y creador de la BANDERA NACIONAL",
+      "paginas_pdf": [
+        41,
+        42,
+        43
+      ],
+      "pagina_manuscrita_inicio": 143,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "A los veinte años de edad, a españa su padre lo envía",
+            "Con la finalidad de que ingrese, al gran ejército real",
+            "Para que logre un futuro, mejor al que venezuela ofrecía",
+            "Ya que en españa era que existía, el poder político y militar"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Primero llega a cádiz, de donde viaja a Madrid",
+            "Donde estudia los idiomas, Inglés, francés e italiano",
+            "Y después de pasar dos años, en el desempeño estudiantil",
+            "Ingresa al ejército real, ideando libertar al Venezolano"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Durante el tiempo de estudio, empezó a formar su biblioteca",
+            "Recopilando información, sobre centro y suramérica",
+            "Organiza 63 tomos, sobre países de suramérica",
+            "Formando la \"COLOMBEIA\", proyecto que ocupa su mente"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Entra al ejército real, permaneciendo por 10 años",
+            "Bajo bandera española, entra de lleno en la guerra",
+            "Con la toma de \"PENSACOLA\", en apoyo a norteamericanos",
+            "Que luchaban para independizarse, de la imperial Inglaterra"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "En las \"BAHAMAS\" interviene, en capitulación de los ingleses",
+            "Y en la misión de \"JAMAICA\", en intercambio de prisioneros",
+            "Donde es ascendido a \"CAPITAN\", por lo audaz y lo valiente",
+            "Pero le llegan acusaciones, provenientes del imperio"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Por la acusación de españa, le emiten orden de arresto",
+            "Deserta del ejército real, y sale de incógnito por Cuba",
+            "En un barco Norteamericano, evitando caer preso",
+            "Desembarca en los estados Unidos, con la esperanza de ayuda"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Instalado en los estados Unidos, solicita y logra una entrevista",
+            "\"Con washinton\" y Jefferson, exponiéndoles su proyecto",
+            "Para Liberar a colombia, pero que no sea conquista",
+            "Y sea expedición Libertadora, para el grupo de países completo"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "El rey de españa lo persigue, mostrándose como iracundo",
+            "Manteniéndolo vigilado, y acusándolo injustamente",
+            "Pues sabe que busca apoyo, por los países del mundo",
+            "Para la liberación de américa, como necesaria y urgente"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "En el año 1.785 desde nueva york, sale con destino a Londres",
+            "Y en 1.786 salió para Rusia, donde conoce la reina catalina",
+            "Quien le nombró coronel, y lo trata como corresponde",
+            "Pero no lo apoya contra españa, a pesar del cariño y estima"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "España continúa el acoso, y le hace acusación falsa",
+            "Lo detiene por año y medio, pero prueba su inocencia",
+            "En el año 1795 conoce a Bonaparte, y lo liberan sin fianza",
+            "Se incorpora a la política, con Libertad y eficiencia"
+          ]
+        },
+        {
+          "numero": "XI",
+          "versos": [
+            "Al recorrer a europa, llegó a Francia negociando",
+            "Con el Ministro de guerra, para servir en \"La revolución Francesa\"",
+            "Y por méritos obtenidos ese año, lo nombran \"Mariscal de Campo\"",
+            "Y en la batalla de \"VALMI\", su victoria es inmensa"
+          ]
+        },
+        {
+          "numero": "XII",
+          "versos": [
+            "En octubre del mismo año, lo ascienden a \"TENIENTE GENERAL\"",
+            "Del ejército revolucionario, de la gran patria francesa",
+            "Que en el campo de \"VALMI\", con valentía supo ganar",
+            "Donde hoy tiene una estatua, por su heroísmo y grandeza"
+          ]
+        },
+        {
+          "numero": "XIII",
+          "versos": [
+            "Habiendo recorrido a europa, y a los estados unidos",
+            "Haber hablado con reyes, y también con presidentes",
+            "Y al no encontrar apoyo, para su proyecto definido",
+            "Desiste de seguir buscando ayuda, y hacerla con su propia gente"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 28-03-2.023",
+      "notas": [
+        {
+          "pagina": 41,
+          "original": "provenientes del imperio IDEAL",
+          "editado": "provenientes del imperio",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 42,
+          "original": "España continúa el asedio",
+          "editado": "España continúa el acoso",
+          "razon": "la imagen del manuscrito lee claramente 'acoso' (el borrador coincide); 'asedio' fue error de lectura del literal",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 42,
+          "original": "Y en su victoria la batalla de \"VALMI\", es inmensa",
+          "editado": "Y en la batalla de \"VALMI\", su victoria es inmensa",
+          "razon": "enmienda del propio autor visible en la imagen: tachó palabras y escribió 'su victoria' sobre la línea; el literal mezcló la capa tachada con la corregida; el borrador coincide con la lectura final",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 42,
+          "original": "\"Con washington\"",
+          "editado": "\"Con washinton\"",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'washinton' (grafía del autor, coherente con 'George Washinton' conservado en la hoja de vida); se restituye y se deja constancia",
+          "confianza": "media"
+        },
+        {
+          "pagina": 42,
+          "original": "Y en 1786",
+          "editado": "Y en 1.786",
+          "razon": "verificación visual contra manuscrito: el ms escribe '1.786' con punto, como el '1.785' del verso anterior; se conserva el punto del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 40,
+          "original": "Rotulado a mano 'Mapamundi' y con etiqueta 'Recortable' (descripción anterior)",
+          "editado": "'Recortable' y 'Mapamundi' son rótulos impresos de la lámina",
+          "razon": "verificación visual contra manuscrito: en la foto 'Recortable' y 'Mapamundi' son rótulos impresos de la lámina, no manuscritos; solo el folio 142 es a mano; se corrige la descripción de la imagen",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "documento",
+      "id": "hoja-de-vida-cronologia-miranda",
+      "titulo": "Hoja de vida — Sebastián Francisco de Miranda (cronología)",
+      "titulo_original": "HOJA DE VIDA",
+      "paginas_pdf": [
+        43,
+        44
+      ],
+      "pagina_manuscrita_inicio": 145,
+      "filas": [
+        "NOMBRE: SEBASTIAN FRANCISCO DE MIRANDA",
+        "NACIMIENTO: Caracas 28 de Marzo de 1.750",
+        "Precursor de la Independencia y creador de la Bandera",
+        "1.771 VENEZUELA — Viaja hacia España, donde estudia Inglés y Francés",
+        "1.780 ESPAÑA — Después de los estudios, entra al ejército real",
+        "PENSACOLA — Entra a la guerra en favor de la independencia de los EE.UU.",
+        "BAHAMAS — Interviene en la capitulación de los ingleses a favor de los EE.UU.",
+        "JAMAICA 1.783 — Actúa en el intercambio de prisioneros. Lo acusan de España",
+        "CUBA — Se retiró del ejército real, y viaja de incógnito hacia EE.UU.",
+        "ESTAD. UNIDOS — Llega al norte y tiene entrevista con George Washinton",
+        "1.785 LONDRES — Desde USA viaja a Londres y se residencia por un año",
+        "1.786 RUSIA — Llega a Rusia y establece amistad con la Reina catalina. Recibe el grado de coronel. Le niegan apoyo para Venezuela",
+        "1.791 FRANCIA — En francia sirve a la \"Revolución Francesa\" y en la Batalla de VALMI, obtiene el grado de \"MARISCAL\"",
+        "1806 FRANCIA — Residenciado en Francia, compra el barco \"LEANDER\" y hace su propia expedición para Liberar a Venezuela",
+        "1807 VENEZUELA — Realiza la expedición, pero España lo espera y sorprende. Sale derrotado y regresa a europa",
+        "1810 LONDRES — Recibe una comisión de Venezuela y con ellos regresa a su PAIS",
+        "1811 VENEZUELA — Firma el acta de independencia, lo nombran \"generalísimo\"",
+        "1.812 VENEZUELA — Enfrenta el ejército español y fracasa. Miranda \"CAPITULA\"",
+        "30-7-1812 VENEZUELA — Derrotado viaja a la Guaira, y es detenido",
+        "04-07-1813 VENEZUELA — Lo trasladan a Puerto cabello y de allí a Puerto Rico",
+        "Diciembre/1813 — De Puerto Rico lo trasladan a España",
+        "Julio/1816 ESPAÑA — Lo detienen en la \"Carraca\", donde muere el 14-7-1816",
+        "ESPAÑA — Fue enterrado en fosa común",
+        "Miranda fue el Venezolano más universal de su tiempo.",
+        "En españa donde falleció, fue enterrado en fosa común y sus restos, hasta el presente, no se han podido encontrar, a pesar de los esfuerzos de los gobiernos Venezolanos.",
+        "- Su nombre figura en el \"ARCO DEL TRIUNFO\" DE PARIS"
+      ],
+      "notas": [
+        {
+          "pagina": 44,
+          "original": "[Tabla cronológica con hitos de Francisco de Miranda]",
+          "editado": "(23 filas de tabla + 3 líneas de cierre)",
+          "razon": "el literal registró solo un marcador de tabla en las págs. 43 y 44; las filas se reconstruyeron del borrador de apoyo y se verificaron una a una contra las imágenes del manuscrito (pag_43 y pag_44)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 44,
+          "original": "Diciembre/1813 VENEZUELA",
+          "editado": "Diciembre/1813",
+          "razon": "el autor tachó 'VENEZUELA' en esa fila (visible en la imagen)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 43,
+          "original": "George Washinton",
+          "editado": "George Washinton",
+          "razon": "se conserva la grafía del manuscrito (por Washington)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 43,
+          "original": "Recibe el grado de coronel. Le niegan apoyo para Venezuela IDEAL",
+          "editado": "Recibe el grado de coronel. Le niegan apoyo para Venezuela",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno al pie de la pág. 43",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "miranda-y-su-expedicion-libertaria-a-venezuela",
+      "titulo": "Miranda y su expedición libertaria a Venezuela",
+      "titulo_original": "MIRANDA Y SU EXPEDICION LIBERTARIA A VENEZUELA",
+      "epigrafe": "Poema en su honor por haber hecho la primera expedición Libertaria de Venezuela con sus PROPIOS Recursos",
+      "paginas_pdf": [
+        45,
+        46,
+        47
+      ],
+      "pagina_manuscrita_inicio": 147,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Ante la negativa europea y la de los estados Unidos",
+            "De no apoyar el proyecto, que Miranda tenía en su mente",
+            "De la Liberación de Venezuela, de la esclavitud que ha sufrido",
+            "Decide hacer su propia expedición, con un grupo de valientes"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "En septiembre de 1.805, empieza con fuerza la organización",
+            "Y para obtener los recursos, empeña su gran biblioteca",
+            "Compra el bergantín \"Leander\", para la deseada expedición",
+            "Y con el pensamiento en su patria, consigue la tripulación"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "En febrero de 1.806, Zarpa con gran emoción",
+            "Esperando que en Venezuela, haya un apoyo masivo",
+            "Pero el gobierno colonial, ya tenía la información",
+            "Lo esperó y lo derrotó, en un ataque sorpresivo"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Al fracasar en su intento, se alejó y recuperó de nuevo",
+            "Poniendo \"proa\" esta vez, hacia la ciudad de coro",
+            "Donde desembarcó, esperando encontrar gente del pueblo",
+            "Y al no encontrar a nadie, lamentó la falta de apoyo"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "En diciembre de 1.807, regresa de nuevo a Europa",
+            "Pensando en el fracaso, en la Liberación de Venezuela",
+            "Y concluyó que no era la época, y que no había llegado la hora",
+            "Donde el pueblo participara, en la liberación de su tierra"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "En Julio de 1.810, cuando ya se había declarado la independencia",
+            "Bolívar, López méndez y Andrés Bello, fueron enviados a LONDRES",
+            "Para convencer a Miranda, de que regresara a Venezuela",
+            "Para formar y dirigir un ejército, que como país corresponde"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "En diciembre de 1810, residenciado de nuevo en Venezuela",
+            "Es nombrado \"Generalísimo\", por la Junta recién instalada",
+            "Para comandar el ejército, con la Libertad plena",
+            "Para enfrentar al enemigo, que el imperio comandaba"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "El 05 de Julio de 1.811, con la presencia de Miranda",
+            "se firma el \"acta de independencia\" que nos separa de España",
+            "Poniendo fin a la esclavitud, que por tres siglos mandara",
+            "Terminando la colonia, pero empezando una guerra larga"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "España envía a Venezuela, un ejército con pertrechos",
+            "Con el fin de rescatar, la colonia que está en rebeldía",
+            "Y como jefe a Monteverde, para someter los descontentos",
+            "Miranda como comandante, enfrenta la arremetida"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Monteverde jefe del imperio, Miranda Jefe de Venezolanos",
+            "se enfrentan en la victoria, por el poder en venezuela",
+            "Monteverde sale victorioso, Volviendo España con el mando",
+            "Miranda con dolor capitula, perdiendo el país y la guerra"
+          ]
+        },
+        {
+          "numero": "XI",
+          "versos": [
+            "Con la capitulación de Miranda, la primera república se pierde",
+            "El imperio español regresa, y toma el poder de nuevo",
+            "Comienza y se regulariza la guerra, por la independencia que se quiere",
+            "Y allí empieza Bolívar a figurar, como el famoso guerrero"
+          ]
+        },
+        {
+          "numero": "XII",
+          "versos": [
+            "El 30 de Julio de 1812, después de haber capitulado",
+            "Miranda trata de viajar a europa, pero lo detienen en la guaira",
+            "El 04 de Julio de 1813, lo envían a Puerto cabello y de allí es trasladado",
+            "Hacia puerto rico, y de allí lo trasladan a la carraca"
+          ]
+        },
+        {
+          "numero": "XIII",
+          "versos": [
+            "El 14-07-1816 muere, Preso en españa",
+            "A la edad de 66 años, por apoplejía de enfermedad",
+            "Sus restos fueron desaparecidos, al ser sacado de la carraca",
+            "Y hasta el día de hoy, no se han podido encontrar"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 14-07-2023",
+      "notas": [
+        {
+          "pagina": 45,
+          "original": "Dela Liberacion",
+          "editado": "De la Liberación",
+          "razon": "palabras pegadas",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 45,
+          "original": "regresa de nuevo a nueva Europa",
+          "editado": "regresa de nuevo a Europa",
+          "razon": "enmienda del propio autor visible en la imagen: escribió 'a Nueva York', tachó 'York' y escribió 'Europa' encima; 'nueva' pertenecía al 'Nueva York' tachado; el borrador coincide",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 46,
+          "original": "convenser",
+          "editado": "convencer",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 46,
+          "original": "reveldia",
+          "editado": "rebeldía",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 46,
+          "original": "se enfrentan en la victoria",
+          "editado": "se enfrentan en la victoria",
+          "razon": "se conserva tal cual; probablemente alude a 'La Victoria' (localidad venezolana de la campaña de 1812) — confirmar con el autor si va con mayúsculas",
+          "confianza": "media"
+        },
+        {
+          "pagina": 46,
+          "original": "se regulanza la guerra",
+          "editado": "se regulariza la guerra",
+          "razon": "la imagen sugiere 'regulariza' y el borrador leyó 'regulariza'; 'regulanza' no existe",
+          "confianza": "media"
+        },
+        {
+          "pagina": 47,
+          "original": "apoplegia",
+          "editado": "apoplejía",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 47,
+          "original": "IDEAL",
+          "editado": "(eliminado)",
+          "razon": "línea suelta al pie de la pág. 47: marca de agua impresa del cuaderno, no es texto del autor",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 45,
+          "original": "la de los estados unidos",
+          "editado": "la de los estados Unidos",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'estados Unidos' con U mayúscula; se restituye",
+          "confianza": "media"
+        },
+        {
+          "pagina": 46,
+          "original": "cuando ya se habia declarada la indipendencia",
+          "editado": "cuando ya se había declarado la independencia",
+          "razon": "verificación visual contra manuscrito: 'indipendencia'→'independencia' es ortografía inequívoca; 'declarada'→'declarado' es ajuste de concordancia que se registra (no estaba anotado)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 46,
+          "original": "fueron enviados a Francia [tachado por el autor]",
+          "editado": "fueron enviados a LONDRES",
+          "razon": "verificación visual contra manuscrito: enmienda del propio autor — tachó 'Francia' y reescribió 'LONDRES' encima; se aplica la capa corregida (caso análogo a la enmienda registrada de la pág. 45)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 47,
+          "original": "sus restos fueron desaparecidos",
+          "editado": "Sus restos fueron desaparecidos",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'Sus' con mayúscula inicial de verso; se restituye",
+          "confianza": "media"
+        },
+        {
+          "pagina": 47,
+          "original": "Guayaquil 14-07-2022 (capa sobrescrita)",
+          "editado": "Guayaquil 14-07-2023",
+          "razon": "verificación visual contra manuscrito: el autor sobrescribió el año de la datación (se lee 2023 sobre 2022); se toma la capa corregida",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        48
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_48_img_1.jpeg",
+      "descripcion": "Collage bélico pegado por el autor: fotografía de un soldado sentado en lo alto de una ruina contemplando una ciudad devastada, e ilustración de un tanque de guerra avanzando sobre una multitud de rostros de refugiados civiles. Folio manuscrito 150.",
+      "asociado_a": "europa-guerras-imperios-y-colonias",
+      "posicion": "antes",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "poema",
+      "id": "europa-guerras-imperios-y-colonias",
+      "titulo": "Europa: guerras — imperios y colonias",
+      "titulo_original": "EUROPA: Guerras - Imperios y Colonias",
+      "epigrafe": null,
+      "paginas_pdf": [
+        49,
+        50
+      ],
+      "pagina_manuscrita_inicio": 151,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Ya para el siglo quince (xv), en europa, los gobiernos",
+            "La mayoría se formaban, después de grandes batallas",
+            "Donde al ganador se nombraba Rey, con derecho a gobierno eterno",
+            "Y el hijo heredar el poder, cuando el padre a la tumba vaya"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Durante el siglo diecinueve (xix), eran común los imperios",
+            "Que conquistaban países, con su gran poderío naval",
+            "Sometiéndolos a sus dominios, por tener todos los medios",
+            "Adueñándose de la gente, riquezas, tierras y mar"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "A mitad del mismo siglo, europa era el continente",
+            "Que irradiaba cultura, ciencia y tecnología",
+            "A la mayoría de países, y a la sociedad pertinente",
+            "Demostrando un desarrollo, que como ejemplo servía"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Pero empezando el siglo veinte (xx), fue en europa donde se originó",
+            "La primera \"Guerra mundial\", por atentado al duque heredero",
+            "Francisco Fernando de AUSTRIA, donde lamentablemente murió",
+            "Falleciendo también la esposa, en el lugar llamado \"SARAJEVO\""
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Por ese atentado, AUSTRIA, le declara la guerra a SERVIA",
+            "Arrastrando a toda europa, y convirtiéndola en un cementerio",
+            "De nueve millones de muertos, con una destrucción muy seria",
+            "Muriendo mujeres y niños, pagando lo que otros hicieron"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Como si esto fuera poco, en europa también se originó",
+            "A dos décadas de la primera, la \"segunda guerra mundial\"",
+            "Siendo \"ALEMANIA\" la precursora, cuando a Polonia invadió",
+            "Causando 55 millones de muertes, y el comienzo de la era nuclear"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "La segunda \"guerra mundial\", como un terremoto empezó",
+            "Por ambición y venganza de HITLER, en septiembre de 1.939",
+            "Con la invasión a POLONIA, que por los NAZIS se ejecutó",
+            "Extendiéndose en el mundo, como en invierno la nieve"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Con estos antecedentes, hay que mirar con cuidado",
+            "Que el conflicto actual en UCRANIA, la tercera guerra no sea el PLan",
+            "Pues ya interviene la \"OTAN\", con sus 27 países aliados",
+            "Y Junto a Rusia ya están, La China y también Irán"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Parece que \"dirigentes mundiales\", se olvidaran del pasado",
+            "Que en dos guerras mundiales, murieron 64 millones de seres",
+            "En europa, china, y JAPON, dejando miles incapacitados",
+            "Y que si da la tercera guerra, será el \"PLANETA\" que muere"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Bergen - Noruega 22-07-2023",
+      "notas": [
+        {
+          "pagina": 49,
+          "original": "cuando el padre a la tumba valla",
+          "editado": "cuando el padre a la tumba vaya",
+          "razon": "contexto inequívoco (subjuntivo del verbo ir)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 49,
+          "original": "diesinueve",
+          "editado": "diecinueve",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 49,
+          "original": "que como ejemplo sirvió",
+          "editado": "que como ejemplo servía",
+          "razon": "la imagen del manuscrito lee 'servía' (rima con 'tecnología'); el borrador coincide; 'sirvió' fue error de lectura del literal",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 49,
+          "original": "la era nuclear IDEAL",
+          "editado": "la era nuclear",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 49,
+          "original": "SERVIA",
+          "editado": "SERVIA",
+          "razon": "se conserva la grafía antigua del país (Serbia), en mayúsculas de énfasis del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 50,
+          "original": "invacion",
+          "editado": "invasión",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 50,
+          "original": "se olvidaron del pasado",
+          "editado": "se olvidaran del pasado",
+          "razon": "la imagen del manuscrito lee 'olvidaran' (el borrador coincide); construcción 'Parece que... se olvidaran'",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 50,
+          "original": "inapasitados",
+          "editado": "incapacitados",
+          "razon": "la imagen del manuscrito lee 'incapasitados'; ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 50,
+          "original": "En europa, china, JAPON, dejando miles incapacitados",
+          "editado": "En europa, china, y JAPON, dejando miles incapacitados",
+          "razon": "verificación visual contra manuscrito: el autor tachó un tramo ilegible y sobrescribió claramente 'y JAPON,'; se restaura la 'y' de la capa corregida (registro de la tachadura del autor)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 50,
+          "original": "no sea el Plan",
+          "editado": "no sea el PLan",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'PLan' con P y L mayúsculas de énfasis; se restituye",
+          "confianza": "media"
+        },
+        {
+          "pagina": 49,
+          "original": "sometiéndolos / la primera / siendo",
+          "editado": "Sometiéndolos / La primera / Siendo",
+          "razon": "verificación visual contra manuscrito: mayúsculas iniciales de verso del autor (estr. II.3 'Sometiendolos', IV.2 'La primera', VI.3 'Siendo') restituidas; se mantiene la acentuación editorial",
+          "confianza": "media"
+        },
+        {
+          "pagina": 49,
+          "original": "Muriendo mujeres y niños; pagando",
+          "editado": "Muriendo mujeres y niños, pagando",
+          "razon": "verificación visual contra manuscrito: el ms trae coma, no punto y coma; se restituye la puntuación del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 51,
+          "original": "más de 114 millones de personas se habían visto obligadas",
+          "editado": "más de 114 millones de personas de todo el mundo se habían visto obligadas",
+          "razon": "verificación visual contra el recorte de LA ATALAYA: la cifra completa dice '114 millones de personas de todo el mundo'; se completa la omisión no marcada. Además, el autor subrayó a lápiz el pasaje 'Vivir bajo amenaza de guerra… servicios médicos es limitado' (marca de lectura registrada en la descripción de la imagen)",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        51
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_51_img_1.jpeg",
+      "descripcion": "Recorte de revista (LA ATALAYA) pegado por el autor: 'Las guerras y los conflictos nos afectan a todos', con iconos de desnutrición, estrés y refugiados. Folio manuscrito 153 (no legible en el literal). El autor subrayó a lápiz el pasaje 'Vivir bajo amenaza de guerra… servicios médicos es limitado' (marca de lectura del autor).",
+      "asociado_a": "europa-guerras-imperios-y-colonias",
+      "posicion": "despues",
+      "texto_acompanante": "Las guerras y los conflictos nos afectan a todos. \"El mundo enfrenta el mayor número de conflictos desde la Segunda Guerra Mundial, y una cuarta parte de la humanidad - 2.000 millones de personas - vive hoy en lugares afectados por conflictos\". Amina Mohammed, vicesecretaria general de las Naciones Unidas, 26 de enero de 2023. — Falta de alimentos. Según el Programa Mundial de Alimentos, los conflictos siguen siendo el principal impulsor del hambre... — Problemas de salud físicos y mentales. Vivir bajo amenaza de guerra... puede provocar estrés y ansiedad... — Desplazamientos forzados. El Alto Comisionado de las Naciones Unidas para los Refugiados indicó que, para septiembre de 2023, más de 114 millones de personas de todo el mundo se habían visto obligadas a abandonar sus hogares... (LA ATALAYA)"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        52
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_52_img_1.jpeg",
+      "descripcion": "Fotografía de una mujer refugiada abrazando a su hija en medio de escombros (recorte pegado por el autor). Folio manuscrito 154 (no legible en el literal).",
+      "asociado_a": "europa-guerras-imperios-y-colonias",
+      "posicion": "despues",
+      "texto_acompanante": "Un mundo sin guerras ES POSIBLE"
+    },
+    {
+      "tipo": "poema",
+      "id": "europa-desarrollo-revoluciones-y-estancamiento",
+      "titulo": "Europa: desarrollo — revoluciones y estancamiento",
+      "titulo_original": "EUROPA: desarrollo - Revoluciones y estancamiento",
+      "epigrafe": null,
+      "paginas_pdf": [
+        53,
+        54
+      ],
+      "pagina_manuscrita_inicio": 155,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Durante el siglo veinte (xx), europa era el continente",
+            "Que brillaba con Luz propia, e irradiaba cultura y tecnología",
+            "A la mayoría de países, y la sociedad pertinente",
+            "Con un desarrollo pujante, que del mundo era una guía"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "En mi época de estudiante, discutíamos sobre inglaterra",
+            "Del desarrollo industrial, y de su poderío naval",
+            "Sobre la tecnología alemana, en sus equipos de guerra",
+            "De la sociedad aristocrática, y de la monarquía imperial"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Hablábamos sobre el holocausto, y de Judíos la persecución",
+            "Sobre el famoso vaticano, y de la influencia ejercida",
+            "Sobre la guerra de waterloo, y del fracaso de NAPOLEON",
+            "De los viajes de Cristóbal Colón, y del triste final de su vida"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Del acontecimiento mundial, que en europa también se originó",
+            "Como fue la \"Revolución\", en contra de una MONARQUIA",
+            "Que fue la \"REVOLUCION FRANCESA\", que con el reinado acabó",
+            "Terminando con el sistema, y asegurando que no volvería"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Así mismo fue en euroasia, que también se originó",
+            "Una \"revolución comunista\", por primera vez en el planeta",
+            "Que fue en la \"Unión Soviética\", donde el socialismo se instaló",
+            "Con repercusión internacional, y su extensión como meta"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Pero en el siglo veintiuno (xxi), europa se ha quedado en el camino",
+            "Y su sistema imperial, en la investigación se ha estancado",
+            "La extracción a colonias disminuyó, y ya marchan a su estilo",
+            "La sumisión deja de existir, y los países han avanzado"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Hay países en el planeta, que avanzan la investigación",
+            "Su desarrollo en la ciencia, les da empuje impresionante",
+            "En armas de destrucción masiva, y velocidades de imaginación",
+            "En inteligencia artificial, y una robótica ejecutante"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "En el año 2.023 se nota, que china lleva la batuta",
+            "En el desarrollo industrial, y en tecnología innovadora",
+            "Siendo un aliado incondicional, de la federación de Rusia",
+            "Irán que quiere igualarlos, con empuje y fuerza arrolladora"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Bergen - Noruego 31-08-2023",
+      "notas": [
+        {
+          "pagina": 53,
+          "original": "Hablavamos",
+          "editado": "Hablábamos",
+          "razon": "ortografía inequívoca (b/v)",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 53,
+          "original": "repercucion / extencion",
+          "editado": "repercusión / extensión",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 53,
+          "original": "los paises han avanzado IDEAL",
+          "editado": "los países han avanzado",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 54,
+          "original": "immaginacion",
+          "editado": "imaginación",
+          "razon": "duplicación de trazo y ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 54,
+          "original": "lleva la baluta",
+          "editado": "lleva la batuta",
+          "razon": "la imagen del manuscrito lee claramente 'batuta' (locución 'llevar la batuta'); 'baluta' fue error de lectura del literal",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 54,
+          "original": "Bergen - Noruego",
+          "editado": "Bergen - Noruego",
+          "razon": "se conserva tal cual el manuscrito ('Noruego' por Noruega)",
+          "confianza": "media"
+        },
+        {
+          "pagina": 54,
+          "original": "siendo un aliado incondicional",
+          "editado": "Siendo un aliado incondicional",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'Siendo' con mayúscula inicial de verso (estr. VIII.3); se restituye",
+          "confianza": "media"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        54
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_54_img_1.jpeg",
+      "descripcion": "Fotografía de trabajadores en una fábrica o taller de alta tecnología (recorte pegado por el autor al pie de la pág. 54, tras la firma).",
+      "asociado_a": "europa-desarrollo-revoluciones-y-estancamiento",
+      "posicion": "despues",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "poema",
+      "id": "zona-arqueologica-de-yucatan",
+      "titulo": "Zona arqueológica de Yucatán",
+      "titulo_original": "ZONA ARQUEOLOGICA DE YUCATAN",
+      "epigrafe": "En el estado Mejicano de YUCATAN, se produce un fenómeno conocido como el \"DESCENSO DE KUKULCAN\" al norte del castillo de la zona arqueológica de \"CHICHEN ITZA\"\nPoema en su Honor",
+      "paginas_pdf": [
+        55,
+        56
+      ],
+      "pagina_manuscrita_inicio": 157,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Residenciado en ciudad de Mejico, por curso de entrenamiento",
+            "Junto a dos compañeros, tomamos la decisión de viajar",
+            "Al estado de YUCATAN, pero por muy poco tiempo",
+            "Para conocer la \"PIRAMIDE\", donde se capta la energía solar"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Al inicio de la primavera, se observa el \"DESCENSO DEL KUKULCAN\"",
+            "Fenómeno arqueológico-astronómico, que se registra dos veces al año",
+            "En la zona de \"CHICHEN ITZÁ\", en el estado de YUCATAN",
+            "Zona Turística suroriental, del estado Mejicano"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Con los potentes rayos de \"KIN\", el dios sol de los Mayas",
+            "Los turistas observan la llegada, de la \"Serpiente emplumada\"",
+            "Que se forma con siete triángulos, que al KUKULKAN asemeja",
+            "Llegando a la zona para fertilizar, a esa tierra sagrada"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Para observar el fenómeno, llegan turistas de todas partes",
+            "Y en esta ocasión llegaron, de Japón, La India, Australia y canadá",
+            "Y aunque les cuesta sus ahorros, lo hacen sin molestarse",
+            "Porque se llenan de energía, y sienten la magia de CHICHEN ITZA"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "El famoso castillo del KUKULCAN, entre los Mayas servía",
+            "Como centro Ceremonial, y tiene en cada uno de sus 4 lados",
+            "91 escalones, más el superior, representan los 365 días",
+            "Que son los 365 del año, de nuestro actual calendario",
+            "(91x4 = 364+1 = 365)"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Este extraño fenómeno, astrológico-astronómico en CHICHEN ITZA",
+            "Que se registra en este lugar, empezando la primavera",
+            "En el año 1988 fue declarado, Patrimonio de la humanidad",
+            "Y en el año 2007 fue designado, una de las 7 maravillas de la tierra"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Fue así como conocí, al famoso castillo de \"KUKULCAN\"",
+            "Que también es conocido, como Pirámide de la energía solar",
+            "Que fue descubierto por el custodio, Arcadio Salazar",
+            "Y registrado en el año 1971, por el francés Jean Jacques Rivard"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Quise escribir este poema, a la ciudad PRECOLOMBINA",
+            "Como un homenaje al fenómeno, de la \"SERPIENTE EMPLUMADA\"",
+            "Por ser la parte del mundo, donde lo extraño y real se combina",
+            "Como es \"LA BAJADA DEL KUKULCAN\", y la pirámide allí fabricada"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Ciudad de Mejico 22-07-1971",
+      "notas": [
+        {
+          "pagina": 55,
+          "original": "desicion",
+          "editado": "decisión",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 55,
+          "original": "ocacion",
+          "editado": "ocasión",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 55,
+          "original": "la magia de CHICHEN ITZA IDEAL",
+          "editado": "la magia de CHICHEN ITZA",
+          "razon": "'IDEAL' es la marca de agua impresa del cuaderno; no es parte del verso",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 56,
+          "original": "astrologico-astronomico",
+          "editado": "astrológico-astronómico",
+          "razon": "se conserva 'astrológico' (en la pág. 55 el autor escribió 'arqueológico-astronómico'); solo se añade acentuación",
+          "confianza": "media"
+        },
+        {
+          "pagina": 56,
+          "original": "Jean Joques Rivard (ms.)",
+          "editado": "Jean Jacques Rivard",
+          "razon": "verificación visual contra manuscrito: el ms parece leer 'Joques' (la vocal parece 'o'; no 'Jaques' como registraba la nota anterior); el recorte de prensa de la pág. 57, pegado por el propio autor, imprime 'Jean Jacques Rivard' y sirve de desempate; se normaliza el nombre propio con esa fuente",
+          "confianza": "media"
+        },
+        {
+          "pagina": 56,
+          "original": "Ciudad de Mejico",
+          "editado": "Ciudad de Mejico",
+          "razon": "se conserva la grafía 'Mejico' del autor en la datación",
+          "confianza": "media"
+        },
+        {
+          "pagina": 56,
+          "original": "KUKULCAN / KUKULKAN",
+          "editado": "KUKULCAN / KUKULKAN",
+          "razon": "el autor alterna ambas grafías; se conserva cada una tal como aparece en su verso",
+          "confianza": "media"
+        },
+        {
+          "pagina": 55,
+          "original": "ciudad de México / estado Mexicano (modernizados)",
+          "editado": "ciudad de Mejico / estado Mejicano",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'Mejico'/'Mejicano' en el epígrafe y en las estrofas I y II; se restituye la grafía del autor, coherente con la datación 'Ciudad de Mejico' conservada en la pág. 56",
+          "confianza": "media"
+        },
+        {
+          "pagina": 57,
+          "original": "(pie de foto del recorte no transcrito)",
+          "editado": "México. Personas visitan la pirámide para recibir la energía solar.",
+          "razon": "verificación visual contra el recorte de prensa: se añade el pie de foto que faltaba en la transcripción del recorte de Chichén Itzá",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [
+        57
+      ],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_57_img_1.jpeg",
+      "descripcion": "Recorte de prensa pegado por el autor: 'Fenómeno astronómico en México', con fotografía de la pirámide de Chichén Itzá rodeada de turistas y caja de texto sobre los ciclos mayas.",
+      "asociado_a": "zona-arqueologica-de-yucatan",
+      "posicion": "despues",
+      "texto_acompanante": "Fenómeno astronómico en México. [Caja de texto: 52 AÑOS tardan los ciclos mayas en repetirse, según la cultura prehispánica] Miles de personas disfrutaron en este inicio de la primavera el descenso de Kukulcán, el fenómeno arqueológico-astronómico que se registra dos veces al año en la alfarda norte del castillo de Chichén Itzá... Los visitantes de Europa, Asia, Estados Unidos, Canadá y varios países de Latinoamérica llegan a la ciudad precolombina para observar el fenómeno que asemeja el descenso de la serpiente emplumada que llega para fertilizar la tierra maya... [Pie de foto] México. Personas visitan la pirámide para recibir la energía solar."
+    }
+  ]
+}

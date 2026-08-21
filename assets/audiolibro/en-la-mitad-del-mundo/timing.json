@@ -1,0 +1,42 @@
+{
+ "id": "en-la-mitad-del-mundo",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 82.39,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.16
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.16,
+   "fin": 9.16
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 10.16,
+   "fin": 26.05
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 26.6,
+   "fin": 42.39
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 42.94,
+   "fin": 58.8
+  },
+  {
+   "seg": "estrofa-P.D.",
+   "inicio": 59.35,
+   "fin": 76.63
+  },
+  {
+   "seg": "cierre",
+   "inicio": 77.18,
+   "fin": 82.39
+  }
+ ]
+}

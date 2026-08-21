@@ -1,0 +1,62 @@
+{
+ "id": "cruce-al-meridiano-de-greenwich",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 141.18,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.54
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.54,
+   "fin": 5.97
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 6.97,
+   "fin": 21.58
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.13,
+   "fin": 37.35
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 37.9,
+   "fin": 53.14
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 53.69,
+   "fin": 70.39
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 70.94,
+   "fin": 87.17
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 87.72,
+   "fin": 103.85
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 104.4,
+   "fin": 120.28
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 120.83,
+   "fin": 136.46
+  },
+  {
+   "seg": "cierre",
+   "inicio": 137.01,
+   "fin": 141.18
+  }
+ ]
+}

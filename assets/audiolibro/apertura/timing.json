@@ -1,0 +1,27 @@
+{
+ "id": "apertura",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 15.3,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.29
+  },
+  {
+   "seg": "subtitulo",
+   "inicio": 4.29,
+   "fin": 6.06
+  },
+  {
+   "seg": "lema",
+   "inicio": 6.61,
+   "fin": 12.73
+  },
+  {
+   "seg": "autor",
+   "inicio": 13.28,
+   "fin": 15.3
+  }
+ ]
+}

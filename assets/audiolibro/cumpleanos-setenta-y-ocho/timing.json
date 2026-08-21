@@ -1,0 +1,57 @@
+{
+ "id": "cumpleanos-setenta-y-ocho",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 123.33,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.35
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.35,
+   "fin": 6.71
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.71,
+   "fin": 23.29
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.84,
+   "fin": 39.46
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 40.01,
+   "fin": 54.87
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 55.42,
+   "fin": 70.54
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 71.09,
+   "fin": 86.28
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 86.83,
+   "fin": 101.52
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 102.07,
+   "fin": 117.33
+  },
+  {
+   "seg": "cierre",
+   "inicio": 117.88,
+   "fin": 123.33
+  }
+ ]
+}

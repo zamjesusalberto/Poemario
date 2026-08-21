@@ -1,0 +1,52 @@
+{
+ "id": "la-mujer-y-su-don-de-ser-madre",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 103.12,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.64
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.64,
+   "fin": 6.78
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.78,
+   "fin": 21.06
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 21.61,
+   "fin": 35.14
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 35.69,
+   "fin": 50.09
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 50.64,
+   "fin": 66.29
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 66.84,
+   "fin": 83.04
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 83.59,
+   "fin": 98.37
+  },
+  {
+   "seg": "cierre",
+   "inicio": 98.92,
+   "fin": 103.12
+  }
+ ]
+}

@@ -1,0 +1,1852 @@
+{
+  "seccion": "preliminares_y_prologo",
+  "fuente_pdf": "Poemario parte 1.pdf (págs. 1-39)",
+  "criterios": "edicion/criterios_editoriales.md — solo ortografía, acentuación, palabras pegadas, duplicaciones de trazo y puntuación mínima; el relato y la voz del autor se conservan íntegros",
+  "preliminares": [
+    {
+      "pagina_pdf": 1,
+      "tipo": "portada",
+      "titulo": "Por los caminos y acontecimientos vividos",
+      "contenido": [
+        "POR LOS CAMINOS Y ACONTECIMIENTOS VIVIDOS",
+        "POEMARIO",
+        "RAMÓN LÓPEZ"
+      ],
+      "descripcion_imagen": "Acuarela de un hombre caminando por un sendero hacia las montañas",
+      "notas": [
+        {
+          "pagina": 1,
+          "original": "RAMON LOPEZ",
+          "editado": "RAMÓN LÓPEZ",
+          "razon": "acentuación del nombre propio; se conserva la mayúscula del manuscrito",
+          "confianza": "alta"
+        }
+      ]
+    },
+    {
+      "pagina_pdf": 2,
+      "tipo": "imagen",
+      "titulo": "Fotografía del autor",
+      "contenido": [],
+      "descripcion_imagen": "Fotografía del autor, Ramón López",
+      "notas": []
+    },
+    {
+      "pagina_pdf": 3,
+      "tipo": "imagen",
+      "titulo": "Selección del camino más apropiado",
+      "contenido": [
+        "SELECCIÓN DEL CAMINO MÁS APROPIADO"
+      ],
+      "descripcion_imagen": "Ilustración de un hombre en una encrucijada de caminos sobre un lecho de hojas secas",
+      "notas": []
+    },
+    {
+      "pagina_pdf": 4,
+      "tipo": "portadilla",
+      "titulo": "Portadilla con lema",
+      "contenido": [
+        "POR LOS CAMINOS",
+        "Y",
+        "ACONTECIMIENTOS VIVIDOS",
+        "POEMARIO",
+        "SIEMPRE ESCUCHANDO",
+        "SIEMPRE APRENDIENDO",
+        "SIEMPRE AGRADECIDO",
+        "RAMÓN LÓPEZ"
+      ],
+      "notas": []
+    },
+    {
+      "pagina_pdf": 5,
+      "tipo": "lista",
+      "titulo": "Definiciones del CAMINO",
+      "contenido": [
+        "En el TÍTULO del Poemario, el \"CAMINO\" se convierte en el protagonista, por lo siguiente:",
+        "A) En el CAMINO se encuentran los acontecimientos",
+        "B) El CAMINO es el gran viaje de nuestra vida",
+        "C) El CAMINO nos lleva a conocer nuestra forma de ser",
+        "D) El CAMINO nos lleva a conocer nuevos horizontes",
+        "E) El CAMINO es un viaje de aventuras",
+        "F) El CAMINO nos lleva a conocer nuevas formas de vida",
+        "G) El CAMINO es cultura y es historia",
+        "H) El CAMINO marca territorio",
+        "I) El CAMINO no hace NEXO, el camino conecta",
+        "J) El CAMINO tiene vida, casas, aldeas y pueblos",
+        "K) El CAMINO tiene cruces para testificar",
+        "L) En el CAMINO viven personas, que quieren hablar pero no las escuchan",
+        "LL) El CAMINO es un viaje transformador.",
+        "M) El CAMINO es una llamada a despertar y crecer",
+        "N) El CAMINO es una ayuda a sanar nuestras heridas",
+        "NOTA: Algunas definiciones del \"CAMINO\" son tomadas del libro \"Camino del despertar\" de Mario Alonso Puig."
+      ],
+      "notas": [
+        {
+          "pagina": 5,
+          "original": "despertar y creser",
+          "editado": "despertar y crecer",
+          "razon": "ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 5,
+          "original": "son tomados",
+          "editado": "son tomadas",
+          "razon": "verificación visual contra manuscrito: lectura probable 'son tomadas del libro'; se corrige la nota anterior que lo daba por concordancia original del autor",
+          "confianza": "media"
+        },
+        {
+          "pagina": 5,
+          "original": "el \"CAMINO\"; se convierte",
+          "editado": "el \"CAMINO\" se convierte",
+          "razon": "puntuación mínima: punto y coma anómalo entre sujeto y verbo",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 5,
+          "original": "I) El CAMINO no hace nexo, el CAMINO conecta",
+          "editado": "I) El CAMINO no hace NEXO, el camino conecta",
+          "razon": "verificación visual contra manuscrito: el ms escribe 'no hace NEXO, el camino conecta'; las mayúsculas estaban invertidas",
+          "confianza": "media"
+        },
+        {
+          "pagina": 5,
+          "original": "El CAMINO tiene vida, cosas, aldeas y pueblos",
+          "editado": "El CAMINO tiene vida, casas, aldeas y pueblos",
+          "razon": "verificación visual contra manuscrito: el ms dice 'casas', que encaja con 'aldeas y pueblos'; 'cosas' era lectura errónea",
+          "confianza": "media"
+        }
+      ]
+    },
+    {
+      "pagina_pdf": 6,
+      "tipo": "citas",
+      "titulo": "Factores que destruyen al ser humano / Estampa de guerrero",
+      "contenido": [
+        "FACTORES QUE DESTRUYEN AL SER HUMANO",
+        "1- POLÍTICA SIN PRINCIPIOS",
+        "2- RIQUEZA SIN TRABAJO",
+        "3- PLACER SIN COMPROMISO",
+        "4- LA SABIDURÍA SIN CARÁCTER",
+        "5- LA ORACIÓN SIN CARIDAD",
+        "6- LOS NEGOCIOS SIN MORAL",
+        "7- LA CIENCIA SIN HUMANIDAD",
+        "GANDHI",
+        "ESTAMPA DE GUERRERO",
+        "\"Un Guerrero vive el ahora, sustentado por su experiencia e impulsado por sus sueños\"",
+        "Con la espalda apoyada en su pasado, los pies bien parados en el presente y los ojos hacia lo que ha de venir, el guerrero transita por la vida, y llegará de seguro antes del atardecer. Un guerrero ha vivido, y vivido conscientemente. Se ha equivocado, pero también ha crecido. Ha separado pero también ha unido; pero de todo lo vivido, el guerrero ha aprendido algo. Tal vez por ello su presencia tiene la calma del anciano.",
+        "LUCAS ESTRELLA"
+      ],
+      "notas": [
+        {
+          "pagina": 6,
+          "original": "consiente mente",
+          "editado": "conscientemente",
+          "razon": "palabras pegadas/separadas y ortografía inequívoca",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 6,
+          "original": "llegara de seguro",
+          "editado": "llegará de seguro",
+          "razon": "acentuación",
+          "confianza": "alta"
+        },
+        {
+          "pagina": 6,
+          "original": "(atribución omitida en el JSON)",
+          "editado": "LUCAS ESTRELLA",
+          "razon": "verificación visual contra manuscrito: al pie de la 'Estampa de guerrero' el autor escribió la atribución 'LUCAS ESTRELLA' (análoga a 'GANDHI' en la cita anterior); se restituye",
+          "confianza": "media"
+        }
+      ]
+    }
+  ],
+  "prologo": {
+    "titulo": "Prólogo",
+    "titulo_original": "PROLOGO",
+    "parrafos": [
+      {
+        "texto": "Desde que estudiaba primaria hasta que me gradué en la Escuela Técnica Industrial de Caracas, siempre me gustaba leer y oír declamar los poemas, pero nunca se me ocurrió tratar de escribir alguno.",
+        "paginas_fuente": [
+          7
+        ]
+      },
+      {
+        "texto": "Recuerdo que el gran deportista Héctor Thomas era un gran declamador y generalmente lo hacía en cada acto cultural que la escuela realizaba y su especialidad era los poemas referente a la gente de color negro, en la época de la colonia.",
+        "paginas_fuente": [
+          7
+        ]
+      },
+      {
+        "texto": "Héctor era estudiante de la Escuela Técnica y vivía en la residencia estudiantil de la misma, en la ciudad universitaria, donde yo también estudiaba y me residenciaba, razón por la cual hicimos buena amistad.",
+        "paginas_fuente": [
+          7
+        ]
+      },
+      {
+        "texto": "Una vez que intercambiábamos ideas, le pregunté que si él había escrito alguno de los poemas que recitaba y me contestó que no, que él sólo los seleccionaba para recitarlos, continuando luego con lo siguiente:",
+        "paginas_fuente": [
+          7
+        ]
+      },
+      {
+        "texto": "Mira, Ramón, yo pienso que quien escribe un poema, es alguien que en su interior tiene un concepto, una idea o una opinión de alguien o de algo que quiere dar a conocer o hacerla valer más allá de donde es conocida, acompañándola de un declamador que le imprima un sentimiento sublime, que algunos tienen la facilidad de expresarlo, para que quede como un mensaje y sirva de inspiración para otros, tal como yo, que el poema que me inspira, lo selecciono y me lo aprendo para recitarlo, y que su contenido llegue como debe ser al receptor.",
+        "paginas_fuente": [
+          8
+        ]
+      },
+      {
+        "texto": "Tiempo después, ya graduado y trabajando en la Petroquímica Complejo Morón, Edo. Carabobo, en el mes de Septiembre de 1963, recibo la noticia de un accidente que me causó gran impacto, no sólo por la sorpresa, sino por la pérdida de un gran amigo, paisano y compañero de \"Farra\" en las vacaciones estudiantiles.",
+        "paginas_fuente": [
+          8
+        ]
+      },
+      {
+        "texto": "Todo sucedió de la manera siguiente:",
+        "paginas_fuente": [
+          8
+        ]
+      },
+      {
+        "texto": "Mi gran amigo, cuyo nombre era Pío Gil Castellanos, era un joven con gran espíritu de superación y aficionado a la lectura, algo que compartíamos, especialmente por la literatura Venezolana, generalmente de autores como Rómulo Gallegos, Arturo Uslar Pietri, Miguel Otero Silva, Domingo Alberto Rangel y otros que por el momento no recuerdo los nombres.",
+        "paginas_fuente": [
+          8
+        ]
+      },
+      {
+        "texto": "Generalmente intercambiábamos los libros y muchas veces también intercambiábamos opiniones sobre los temas leído. Todavía recuerdo algunos títulos como Doña Bárbara, Pobre Negro, Gómez el amo del poder, Oficina N° 1, Lanzas Coloradas, Cipriano Castro, Guzmán Blanco, Etc.",
+        "paginas_fuente": [
+          9
+        ]
+      },
+      {
+        "texto": "Pío, a temprana edad empezó a trabajar en la industria Petrolera en el estado Zulia, específicamente en \"Horoven\", pero a los pocos años renunció para concursar por una beca para estudiar en la escuela práctica de agricultura en Maracay, estado Aragua, donde salió como uno de los primeros en la lista de los seleccionados.",
+        "paginas_fuente": [
+          9
+        ]
+      },
+      {
+        "texto": "Años después, ya graduado de Perito Agropecuario, nos encontramos en Chejende, nuestro pueblo natal y allí nos pusimos de acuerdo, de que él me avisaría por telegrama (Todavía no habían salido los celulares) la fecha para que celebráramos la graduación en Chejende, pues ya había conseguido empleo en el \"Sistema de riego el Cenizo\".",
+        "paginas_fuente": [
+          9
+        ]
+      },
+      {
+        "texto": "Después de unos días en Chejende, el día Domingo nos despedimos, él partió para el cenizo y yo para Morón, pero antes me recordó de nuevo: \"ya sabes, te avisaré por un Telegrama, la fecha para la celebración\".",
+        "paginas_fuente": [
+          9
+        ]
+      },
+      {
+        "texto": "Una vez establecido en Morón, trabajando en el Complejo Petroquímico, aproximadamente a un mes, me llegó el telegrama, diciéndome que Pío Gil había sufrido un accidente de tránsito.",
+        "paginas_fuente": [
+          9,
+          10
+        ]
+      },
+      {
+        "texto": "De inmediato pensé que lo del accidente era la justificación para el Telegrama, ya que era lo que estaba esperando para la celebración acordada.",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "Así que seguidamente llamé a Julio Durán, quien también trabajaba en la Petroquímica, y era amigo de ambos y quien también estaba enterado de la fiesta de graduación y a continuación le digo:",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "- Julio, ya llegó el Telegrama que esperábamos aunque dice que Pío sufrió un accidente, yo supongo que es por necesitarnos pedir permiso en el trabajo.",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "Julio me contesta que no necesita pedir permiso porque tiene el lunes libre, por haber hecho guardia la semana pasada. Okey, le respondo, yo también lo tengo libre, porque el técnico que me antecede en el turno, continuará con mi guardia, así es que \"estamos hechos\". Prepárate para que nos vamos el viernes temprano (El único vehículo era el mío).",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "Fue así como cuadramos el viaje hacia Chejende con el fin de celebrar la graduación de Pío Gil como Perito Agropecuario.",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "En el viaje todo fue bien hasta que llegamos al pueblo de nuestro destino, donde recibimos la \"sorpresa\" mayor de nuestra existencia, pues en vez de encontrar una celebración, encontramos era \"un velorio\".",
+        "paginas_fuente": [
+          10
+        ]
+      },
+      {
+        "texto": "El difunto era al que le íbamos a celebrar la graduación, pues había fallecido a consecuencia de un accidente automovilístico que había sucedido en el asentamiento \"el Cenizo\" donde había empezado a trabajar.",
+        "paginas_fuente": [
+          10,
+          11
+        ]
+      },
+      {
+        "texto": "Para mí fue un duro golpe, no sólo por la manera de encontrar a quien le celebraríamos su graduación, sino por la pérdida de un gran amigo, a quien consideraba de unas condiciones excepcionales como persona.",
+        "paginas_fuente": [
+          11
+        ]
+      },
+      {
+        "texto": "Ese día después del entierro, me dirigí a mi cuarto y en medio de la soledad y tristeza, pensaba en lo injusta que a veces es la vida, y este era uno de ellos, pues no podía haber justificación alguna, para que un joven lleno de vitalidad, que buscando la superación, se acababa de graduar, con una cultura general, honesto a carta cabal, enemigo de la hipocresía y siempre presto para socorrer a quien se lo solicitara dentro de sus límites, muriera de una manera tan sorpresiva, lamentable y tan a temprana edad.",
+        "paginas_fuente": [
+          11
+        ]
+      },
+      {
+        "texto": "Fue ese día y en ese momento que se vino a mi memoria que una persona de esas condiciones, por lo ejemplar, merecía ser recordada, por lo menos entre los que lo conocieron de Cerca. Sin analizarlo mucho, agarré un lápiz y un cuaderno y empecé a escribir algo en su honor y ese algo salió pareciéndose a un poema.",
+        "paginas_fuente": [
+          11
+        ]
+      },
+      {
+        "texto": "(Precisamente, la razón de que escriba esta anécdota en el prólogo de este cuaderno de \"poemas\", se debe a que fue la causa de que por primera vez en mi vida, se me ocurría escribir \"algo\" en honor a alguien y así fue como salió mi primer poema, lo cual sucedió en el mes de Septiembre de 1963, teniendo para entonces la edad de 22 años: \"Homenaje a un amigo\".",
+        "paginas_fuente": [
+          11,
+          12
+        ]
+      },
+      {
+        "texto": "Allí recordé las palabras de Héctor Thomas, cuando éramos estudiantes en la Técnica Industrial de Caracas, cuando me manifestó que los sentimientos que generalmente acompañaban a la mayoría de quienes escribían un poema, era la forma más honesta y pura de expresarlos.",
+        "paginas_fuente": [
+          12
+        ]
+      },
+      {
+        "texto": "Después de la muerte del amigo Pío y de haber Escrito el poema mencionado, regresé a mi trabajo en Morón, y para ser sincero, nunca más me llamó la atención escribir algún otro poema, aunque siempre me gustaba oír la declamación de alguien y de cualquier tema.",
+        "paginas_fuente": [
+          12
+        ]
+      },
+      {
+        "texto": "En el año 1971, con motivo de la construcción de una nueva planta de Amoniaco en el complejo, fui seleccionado junto a dos compañeros de trabajo, para un entrenamiento en el exterior que nos llevó a Taiwán, Japón, Canadá, Estados Unidos y México.",
+        "paginas_fuente": [
+          12
+        ]
+      },
+      {
+        "texto": "El primer lugar de llegada fue TAIPEI, capital de Taiwán, de donde fuimos trasladados a \"Sinchu\", donde operaba el complejo Petroquímico, donde permanecimos por unos meses.",
+        "paginas_fuente": [
+          12
+        ]
+      },
+      {
+        "texto": "Después de permanecer en entrenamiento varios meses en el complejo Petroquímico de \"SINCHU\" viajamos a la ciudad de \"HIROSHIMA\", donde estaba previsto continuar el entrenamiento.",
+        "paginas_fuente": [
+          13
+        ]
+      },
+      {
+        "texto": "Además de recibir el aprendizaje programado, a mí me causó gran impresión conocer aquella ciudad que era la más famosa del mundo, por haber sido el lugar donde los Estados Unidos había lanzado por primera vez en la historia de la humanidad, una \"Bomba Atómica\", con propósitos, a la vez, de conocer el poder destructivo de la energía nuclear. Dicha bomba llamada \"LITTLE BOY\", fue lanzada el 06 de agosto de 1945, causando una destrucción total en dos kilómetros a la redonda, matando de inmediato unas 80.000 personas, y más de 100.000 heridos con efectos de la radiación (según información recibida en el lugar).",
+        "paginas_fuente": [
+          13
+        ]
+      },
+      {
+        "texto": "En la ciudad hay una especie de \"museo\" donde se facilita la información deseada sobre aquella tragedia y también allí se nos exhibió una película que fue tomada días después de la explosión, donde se muestra la gravedad de aquella Tragedia a finales de la segunda guerra mundial.",
+        "paginas_fuente": [
+          13
+        ]
+      },
+      {
+        "texto": "Después del entrenamiento en Hiroshima durante varias semanas, salimos por \"TOKIO\" de donde viajamos hacia \"Canadá\", haciendo escala en \"ALASKA\".",
+        "paginas_fuente": [
+          13
+        ]
+      },
+      {
+        "texto": "Durante el vuelo entre Alaska y Canadá, tuvimos la oportunidad de CRUZAR EL MERIDIANO DE GREENWICH, donde el capitán de vuelo, a través de la aeromoza, nos hizo entrega de un \"DIPLOMA\", como un reconocimiento que nos acreditaba como uno de los pocos ciudadanos que habían cruzado el punto donde el planeta tierra divide el día en \"Antes meridian (AM) y post MERIDIAN (PM)\", algo que utilizamos diariamente en nuestras actividades rutinarias, para indicar cuando es la hora de la mañana o es la hora de la tarde del día.",
+        "paginas_fuente": [
+          14
+        ]
+      },
+      {
+        "texto": "Continuando con el entrenamiento, después de permanecer dos semanas en Canadá, salimos para los Estados Unidos donde permanecimos por un mes aproximadamente, viajando posteriormente hacia México; específicamente a \"Coatzacoalcos\", donde opera un complejo Petroquímico. Allí permanecimos durante diez días, finalizando el \"curso de entrenamiento\" y regresando a Venezuela.",
+        "paginas_fuente": [
+          14
+        ]
+      },
+      {
+        "texto": "Después del regreso de aquel maravilloso viaje, que nos llevó a cinco países de los más desarrollados del mundo, con un programa de adiestramiento técnico, especialmente en plantas Petroquímicas, también nos permitió ampliar conocimientos generales en las culturas de otros países, así mismo el haber tenido la oportunidad de Cruzar el MERIDIANO DE GREENWICH.",
+        "paginas_fuente": [
+          14
+        ]
+      },
+      {
+        "texto": "Estando ya residenciado en Morón, en mi lugar de trabajo, después de hacer el informe técnico respectivo del entrenamiento en el exterior, el cual fue de importancia para posteriormente crear en el complejo Morón, la unidad de \"Inspección de Equipos\", que se vino a mi mente, que si \"algo\" merecía un escrito, era precisamente este viaje de entrenamiento, no sólo por los países visitados, sino por el conocimiento adquirido y el crecimiento personal.",
+        "paginas_fuente": [
+          15
+        ]
+      },
+      {
+        "texto": "Fue así como el \"gusanito\" de los poemas renació en mi cerebro y decidí que era el momento propicio para que ese \"algo\" se convirtiera en dos \"poemas\": a) Entrenamiento en el exterior, b) Cruce al meridiano de Greenwich.",
+        "paginas_fuente": [
+          15
+        ]
+      },
+      {
+        "texto": "Pasando el tiempo, para el año 1976, Renuncio a mi trabajo en la Petroquímica y empiezo a laborar el mismo año, en la empresa PDVSA, en Lagunillas - Edo. Zulia, lo cual me brindó la ventaja de estar mucho más cerca de mi familia que vivía en Chejende - Municipio Candelaria, lo cual aproveché, viajando todos los fines de semana.",
+        "paginas_fuente": [
+          15
+        ]
+      },
+      {
+        "texto": "En el mes de Agosto de 1988, según la ley de Régimen Municipal, el Municipio Candelaria fue elevado a \"Municipio Autónomo\" y como capital, el pueblo de \"Chejende\" (mi pueblo).",
+        "paginas_fuente": [
+          15
+        ]
+      },
+      {
+        "texto": "En una ocasión, disfrutando de unas vacaciones en dicho pueblo, estando reunidos un grupo de amigos chejendinos en mi casa, charlando sobre el caso del municipio autónomo, se me ocurre una idea, y de inmediato se la comunico al grupo, diciéndoles: Señores, perdonen, pero quiero que me presten atención a lo siguiente:",
+        "paginas_fuente": [
+          15,
+          16
+        ]
+      },
+      {
+        "texto": "En vista del cambio fundamental que ha tenido nuestro municipio, de pasar de ser una Parroquia del Distrito Boconó a constituirse en un \"Municipio Autónomo\", del estado Trujillo donde se eligieron sus propias autoridades, y estar constituido por siete (7) Parroquias y tener a nuestro pueblo (\"Chejendé\") como capital, ¿por qué no forman un comité que se encargue de promover unas festividades en honor a dicho evento?, que se podría promocionar como \"1 REENCUENTRO DE LOS CHEJENDINOS\" y de paso se haría un compás para que se empiecen a motivar los posibles candidatos a concejales y Alcaldes.",
+        "paginas_fuente": [
+          16
+        ]
+      },
+      {
+        "texto": "Aquella idea fue muy bien recibida y fue aprobada por unanimidad en el grupo, y después que tomaron la palabra algunos de los presentes, allí mismo se nombró el comité, quedando el Señor Germán Pargas como coordinador general y Ramón López como Promotor.",
+        "paginas_fuente": [
+          16
+        ]
+      },
+      {
+        "texto": "Con el poco tiempo que tenía disponible, empecé a promover dicho evento, de todas las formas que tenía a mi alcance, hasta que un día se me ocurrió una idea, que puse en práctica lo más pronto, y que fue la que \"catapultó\" el evento de tal manera, que no hizo falta ningún esfuerzo posterior.",
+        "paginas_fuente": [
+          16,
+          17
+        ]
+      },
+      {
+        "texto": "La idea fue la siguiente: En Venezolana de Televisión (V.T.V) había un programa los domingos, que era muy popular y se veía en todo el país, que era el de las carreras de caballos del \"5 y 6\", el cual era conducido por un locutor, también muy popular, cuyo nombre era \"ALI KAN\". Un sábado tomé la decisión de enviarle una nota a dicho locutor, donde le agradecía que a través de su programa, le hiciera la invitación a todos los chejendinos residenciados en las diferentes regiones del país, para que asistieran al \"1 REENCUENTRO de los chejendinos\", para que juntos celebráramos la elevación del municipio Candelaria a \"MUNICIPIO AUTONOMO\" y a Chejende como su capital.",
+        "paginas_fuente": [
+          17
+        ]
+      },
+      {
+        "texto": "Así lo hizo el Sr ALI KAN, y la asistencia a dicho evento fue tan apoteósico, que el mismo quedó para la historia.",
+        "paginas_fuente": [
+          17
+        ]
+      },
+      {
+        "texto": "Así fueron los acontecimientos que me inspiraron a escribir el poema \"MUNICIPIO CANDELARIA\" después de no HABER ESCRITO OTRO desde el año 1971, Cuando fue el viaje de entrenamiento al exterior.",
+        "paginas_fuente": [
+          17
+        ]
+      },
+      {
+        "texto": "Después de la celebración en el Municipio, regresé a mis labores cotidianas en PDVSA Lagunillas, donde permanecí hasta la fecha de mi Jubilación en el año 1996, tiempo durante el cual no escribí ningún otro poema.",
+        "paginas_fuente": [
+          18
+        ]
+      },
+      {
+        "texto": "Pasando los años, ya jubilado y residenciado en Chejende (Viajando todos los fines de semana hacia Maracaibo, por estudios de los hijos en la Universidad) llegaron a mis manos unas Copias, en hojas sueltas, conteniendo poesías escritas a mano, por José Felipe Márquez, durante la segunda mitad del siglo XIX y la primera del siglo XX.",
+        "paginas_fuente": [
+          18
+        ]
+      },
+      {
+        "texto": "La razón de que aquellas poesías me llamaran la atención, fue que eran de la autoría, y estaban escritas de su puño y letra de (José Felipe Márquez), nombre que lleva el grupo escolar de Chejende, donde yo había estudiado la educación primaria, así como gran cantidad de coterráneos, que hoy en día son profesionales de diferentes especialidades que brindan grandes beneficios al país.",
+        "paginas_fuente": [
+          18
+        ]
+      },
+      {
+        "texto": "Al leer con atención gran parte de las poesías pude observar la cultura general y la educadísima pluma de aquel señor y sentí gran tristeza al ver como se encontraban en el olvido aquellas bellas expresiones dedicadas a los héroes, al pueblo y sus costumbres, a los cafetales y conucos, en fin a todas aquellas cosas que hacen a la vida un deber y un bienestar (Como es el amor por lo nuestro y el honor a nuestros héroes).",
+        "paginas_fuente": [
+          18
+        ]
+      },
+      {
+        "texto": "En vista de que gran parte de las hojas estaban maltratadas por el tiempo y algunas palabras ilegibles, me di a la tarea de pasarlas en limpio y después en computadora, cada una de las poesías para que pudieran leerse y entenderse bien.",
+        "paginas_fuente": [
+          19
+        ]
+      },
+      {
+        "texto": "Una vez terminado el minucioso trabajo, me dediqué a elaborar un cuaderno donde además de las poesías, le agregué una introducción, la biografía de José Felipe y el cuento \"El águila y el pensamiento\", que fue con el que participó en el año 1911, en el certamen internacional de cuentos en la revista América, de Nueva York, en el que participaron más de Nueve mil (9.000) escritores de Europa y América, habiendo sido premiado su cuento, Recibiendo un diploma del \"Instituto de ciencias de Nueva York\", por sus conocimientos, elevándolo a la más alta dignidad de dicho instituto.",
+        "paginas_fuente": [
+          19
+        ]
+      },
+      {
+        "texto": "Posteriormente elaboré un cuadro, inspirado en dicho cuento, del cual se inserta una copia en dicho libro.",
+        "paginas_fuente": [
+          19
+        ]
+      },
+      {
+        "texto": "Después de elaborado el cuaderno, dediqué las gestiones para editar un libro (poemario) con el título siguiente: \"Valió la pena haber nacido\". Autor: José Felipe Márquez. Recopilación y edición: Ramón López. La finalidad era reproducir unas 1000 copias, pero no tuve los recursos necesarios para tal fin.",
+        "paginas_fuente": [
+          19
+        ]
+      },
+      {
+        "texto": "A la directora del Grupo Escolar \"José Felipe Márquez\" le dejé una copia del libro y el \"CD\" para la reproducción, y hablé con ella para ver si es posible que consiga con la dirección de educación del estado, sacar algunas copias.",
+        "paginas_fuente": [
+          20
+        ]
+      },
+      {
+        "texto": "Continuando con la narrativa de los poemas y analizando la poca frecuencia con que los escribo, y después de la recopilación y edición del poemario \"Valió la pena haber nacido\", decidí que me dedicaría a escribir de manera más continua, para producir mi propio cuaderno de poemas.",
+        "paginas_fuente": [
+          20
+        ]
+      },
+      {
+        "texto": "Precisamente, cuando estaba escribiendo este \"Prólogo\", mi país, Venezuela, está padeciendo un conflicto político, que estoy seguro que le abrirá las puertas a una \"crisis\" sin precedentes, solamente porque a los Estados Unidos, no le gustó que los venezolanos hubiesen elegido por el voto, a un gobierno progresista de un sistema llamado \"socialismo del siglo XXI\".",
+        "paginas_fuente": [
+          20
+        ]
+      },
+      {
+        "texto": "El conflicto político tuvo su origen, cuando el diputado por la Guaira, Sr. Juan Guaidó, se \"AUTOJURAMENTÓ\" en una plaza pública de Caracas, como \"PRESIDENTE INTERINO\" de la República Bolivariana de Venezuela y de inmediato fue reconocido por los Estados Unidos de Norteamérica y seguidamente también por la Unión Europea y el llamado Grupo de Lima, alegando que el presidente en ejercicio (Nicolás Maduro), había sido elegido de manera \"fraudulenta\".",
+        "paginas_fuente": [
+          20,
+          21
+        ]
+      },
+      {
+        "texto": "Para entender mejor el entramado político y la traición a la patria, armada por el gobierno de los Estados Unidos y la Asamblea Nacional de oposición Venezolana, recién electa para el periodo 2015-2021. A \"Grosso modo\" se explican los detalles, para que por lo menos queden escritos para la historia, semejante aberración política.",
+        "paginas_fuente": [
+          21
+        ]
+      },
+      {
+        "texto": "En el año 2015, se realizaron elecciones constitucionales para la Asamblea Nacional, ganándola la oposición, por mayoría abrumadora, lo cual le daba la opción de nombrar directamente a su presidente para el periodo estipulado (2015-2021), siendo seleccionado el diputado Juan Guaidó. Todo hasta allí era normal y constitucional, pero la sorpresa fue a los días siguientes, cuando dicho diputado, junto a tres diputados y un grupo de amigos y compañeros de partido, algunos periodistas y cámaras de televisión que habían sido invitados, en una plaza pública de Caracas, levantó su mano y se Autojuramentó como presidente interino de la República Bolivariana de Venezuela.",
+        "paginas_fuente": [
+          21
+        ]
+      },
+      {
+        "texto": "Las personas que en ese momento veíamos el programa de televisión, nos sorprendimos por el acto, pero creímos que se trataba de una broma, y que lo hacía para promocionarse, ya que era muy joven y poco conocido por el pueblo Venezolano.",
+        "paginas_fuente": [
+          21
+        ]
+      },
+      {
+        "texto": "Pero estábamos muy equivocados los que así pensamos, pues no era ninguna \"broma\", y por el contrario, era el comienzo de una \"catástrofe\" política, muy bien planificada por la Asamblea Nacional recién elegida y el gobierno de los Estados Unidos de Norteamérica, quien de inmediato, después de su autojuramentación, le hicieron el reconocimiento como Presidente de Venezuela, alegando que el presidente en ejercicio (Nicolás Maduro), tuvo una elección fraudulenta.",
+        "paginas_fuente": [
+          22
+        ]
+      },
+      {
+        "texto": "Después del reconocimiento indicado, de inmediato lo hizo el Reino Unido y el llamado Grupo de Lima.",
+        "paginas_fuente": [
+          22
+        ]
+      },
+      {
+        "texto": "Fue así como violando las Leyes internacionales, la soberanía y la constitución del país, formaron el \"GOBIERNO INTERINO DE VENEZUELA\" (virtual) presidido por Juan Guaidó, a quien el gobierno de los Estados Unidos les entregó la administración de la empresa petrolera \"CITGO\" (empresa venezolana operando en Estados Unidos), el gobierno de Colombia les entregó la administración de la empresa de Fertilizantes \"MONÓMEROS\" (Empresa venezolana operando en Colombia) y el Reino Unido, les entregó las reservas de oro de Venezuela (que se mantiene depositado en el Banco Central de Inglaterra).",
+        "paginas_fuente": [
+          22
+        ]
+      },
+      {
+        "texto": "Cabe destacar que las empresas antes nombradas, son las que suministran la mayor cantidad de divisas al país, para su funcionamiento ordinario.",
+        "paginas_fuente": [
+          22
+        ]
+      },
+      {
+        "texto": "No conformes con el mal antes indicado, los Estados Unidos y la Unión Europea, sometieron al país a unas \"SANCIONES UNILATERALES\", que prohibían a sus empresas petroleras, continuar sus operaciones de producir petróleo en Venezuela, lo que trajo como consecuencia la paralización de las refinerías y por supuesto la producción de gasolina y demás lubricantes necesarios para el transporte y la industria en general. Así mismo se les prohibió a los países que tenían relaciones diplomáticas con las potencias indicadas, que le vendieran repuestos para todo tipo de equipos provenientes de dichos países.",
+        "paginas_fuente": [
+          23
+        ]
+      },
+      {
+        "texto": "No conformes con la maldad de las sanciones, se procedió a promover el desabastecimiento de los productos alimenticios en abastos y supermercados, Así como en las farmacias con las medicinas, incluyendo las vacunas para la pandemia del coronavirus. Como si esto fuera poco, se procedió a un bloqueo Financiero, incluyendo préstamos en el fondo Monetario internacional (F.M.I).",
+        "paginas_fuente": [
+          23
+        ]
+      },
+      {
+        "texto": "Como puede apreciarse en párrafos anteriores, fue un ataque \"BRUTAL E INCLEMENTE\" contra Venezuela, porque nunca fue contra Maduro y su gobierno, sino contra toda la población, buscando promover un cambio de gobierno en el país, con el fin de colocar el \"Gobierno interino\", que satisficiera los deseos del Imperio.",
+        "paginas_fuente": [
+          23
+        ]
+      },
+      {
+        "texto": "Buscando entorpecer al máximo, las actividades ordinarias de los ciudadanos, procedieron a la implementación de los llamados \"Guarimbas\" que consistían en colocar desordenadamente todo tipo de obstáculos (Bloques, árboles, piedras y todo tipo de chatarra) en las principales avenidas de la ciudad, de manera de crear un \"caos\" en la circulación de vehículos y tráfico en general.",
+        "paginas_fuente": [
+          23,
+          24
+        ]
+      },
+      {
+        "texto": "Para llevar la \"crisis\" al extremo, causaron un \"JAQUEO\" al sistema eléctrico Nacional, en su principal fuente de suministro, como es la \"represa del Guri\", causando un \"apagón\" en todo el país, por varias semanas.",
+        "paginas_fuente": [
+          24
+        ]
+      },
+      {
+        "texto": "Esta catástrofe nacional originó una \"EMIGRACIÓN\", que no tenía parangón en la historia de Venezuela, especialmente en la clase media y media baja, por el cierre de la pequeña y mediana empresa, la inflación galopante, la falta de productos alimenticios y la promoción de políticos de oposición, con falsas promesas de ayudas en el exterior, así como incentivos económicos inmediatos.",
+        "paginas_fuente": [
+          24
+        ]
+      },
+      {
+        "texto": "Buscando la supervivencia misma, por las criminales sanciones a que fuimos sometidos los venezolanos, por primera vez me vi en la obligación de emigrar a un país extranjero, específicamente a la ciudad de Guayaquil, donde residían mis hijos, que anteriormente habían emigrado.",
+        "paginas_fuente": [
+          24
+        ]
+      },
+      {
+        "texto": "Fue precisamente en esta parte del mundo donde verdaderamente sentí la necesidad de escribir, y pienso que para ello me ayudaron varios factores que más adelante mencionaré.",
+        "paginas_fuente": [
+          24
+        ]
+      },
+      {
+        "texto": "Continuando con la crisis en Venezuela, se puede decir, que las mismas, en los países, siempre se deben a infinidad de factores y Venezuela no es la excepción, pero en esta oportunidad, según mi punto de vista, hay tres que son fundamentales, a saber: 1° La traición de la Asamblea Nacional de oposición y su complicidad con los Estados Unidos. 2° Las sanciones unilaterales y el bloqueo impuestos por el imperio. 3° La dependencia total del país, de la Industria Petrolera, por la falta de una economía diversificada.",
+        "paginas_fuente": [
+          25
+        ]
+      },
+      {
+        "texto": "Los factores N° 1 y 2 no serán descritos en detalles, porque las consecuencias son públicas y notorias y además los venezolanos las estamos sufriendo todavía.",
+        "paginas_fuente": [
+          25
+        ]
+      },
+      {
+        "texto": "El factor N° 3, es más difícil de enumerar y cuantificar, debido a que ha sido una responsabilidad del Estado venezolano, que se remonta al pasado; es decir, desde que el país es república, no ha tenido una dirigencia política y una organización empresarial que se hayan dedicado con responsabilidad, capacidad y sentido patrio, al desarrollo integral del país (con excepción del gobierno del general Marcos Pérez Jiménez, quien empezó la modernización y el desarrollo del país, durante una década que duró su gobierno).",
+        "paginas_fuente": [
+          25
+        ]
+      },
+      {
+        "texto": "A pesar que en diferentes épocas en el país, se han originado acontecimientos que han brindado grandes oportunidades para un desarrollo sostenible agrícola e industrial, no se realizó absolutamente nada.",
+        "paginas_fuente": [
+          25
+        ]
+      },
+      {
+        "texto": "De forma sencilla y a \"Grosso modo\" se da a conocer algunas de las diferentes ocasiones: A) A partir de la \"Guerra Federal\", después del acuerdo de Coche, durante los gobiernos del general Juan Crisóstomo Falcón y del general Guzmán Blanco, a partir del año 1863 (aproximadamente), aprovechando que el país en su mayoría era agropecuario y totalmente artesanal. B) A partir del descubrimiento y producción del petróleo, aprovechando las entradas adicionales al fisco, desde el comienzo, a partir del año 1922 (aproximadamente). C) Haber aprovechado la elevación de los precios del \"barril de petróleo\" a raíz de la fundación de la \"OPEP\" (Organización de los países exportadores de petróleo), donde Venezuela fue protagonista con Juan Pablo Pérez Alfonzo como presidente, subiendo el precio desde 2.50 $ hasta 90 $ en la década del 70. D) Aprovechar la nacionalización de la industria petrolera y con los recursos adicionales, haber creado universidades e institutos tecnológicos, para formar los recursos humanos necesarios para la tecnología y la investigación exclusiva del petróleo y desarrollar nuestra propia tecnología.",
+        "paginas_fuente": [
+          26
+        ]
+      },
+      {
+        "texto": "Ante tantas oportunidades que se han tenido para el desarrollo de nuestro país y recordando la reciente llamada cuarta república, se vinieron a mi mente unas palabras del escritor venezolano Arturo Uslar Pietri, en su programa de televisión \"Valores Humanos\" cuando dijo:",
+        "paginas_fuente": [
+          27
+        ]
+      },
+      {
+        "texto": "\"NO supimos, NO quisimos o NO PUDIMOS, pero lo cierto y lamentable ha sido que no utilizamos el 'Torrente' de dinero que le ha entrado al país, principalmente por la venta del petróleo, para desarrollarlo, cuando la cantidad ha sido más grande que lo que se gastó para reconstruir a Europa, después de la segunda guerra mundial\".",
+        "paginas_fuente": [
+          27
+        ]
+      },
+      {
+        "texto": "Como puede observarse en las palabras de Uslar Pietri, es fácil sacar la conclusión de la inmensa corrupción que ha existido, especialmente en los gobiernos de \"cuarta república\", después de la subida de los precios del petróleo en la década de los '70, y durante los gobiernos de Carlos Andrés Pérez y de Jaime Lusinchi, ambos del partido Acción Democrática.",
+        "paginas_fuente": [
+          27
+        ]
+      },
+      {
+        "texto": "Después de permanecer tres años en la ciudad de Guayaquil, en el mes de marzo del año 2.022, por cuestiones de trabajo de mi hija Anabel, nos trasladamos a Quito, capital del Ecuador, donde ya la contaminación del \"coronavirus\" había disminuido considerablemente, aunque se mantenía cierta precaución ante el contagio.",
+        "paginas_fuente": [
+          28
+        ]
+      },
+      {
+        "texto": "Una vez residenciado en Quito, además de los factores que me motivaban a escribir, como la crisis en Venezuela, la migración venezolana y la pandemia del coronavirus, me topé con otras motivaciones, que si no tenían nada que ver con crisis o sanciones, tenían relación con la historia de independencia de la \"Gran Colombia\", como llamó Bolívar su gran proyecto libertario para países suramericanos, y la visita al \"Museo de Manuela Sáenz\", la amante y gran amor de Bolívar, que conoció en Quito, después de la batalla de \"PICHINCHA\", que le dio libertad al Ecuador, acompañándolo hasta meses antes de su muerte.",
+        "paginas_fuente": [
+          28
+        ]
+      },
+      {
+        "texto": "De Manuela Sáenz, debo confesar, que hasta la visita al museo, de su vida, solo había leído, que fue el gran amor de Bolívar, durante el tiempo de su compañía libertadora del sur, y que había salvado su vida en el atentado septembrino, en Bogotá, dirigido por Santander, razón por la cual la llamaban \"La libertadora del Libertador\", pero nada más sobre sus méritos personales de su aporte al ejército de independencia, sobre todo en las batallas de PICHINCHA, JUNIN y AYACUCHO con su pasión por la independencia, además de su ardor y admiración por Bolívar.",
+        "paginas_fuente": [
+          28,
+          29
+        ]
+      },
+      {
+        "texto": "El fervor de Manuela por el ejército de la independencia era tanto, que antes de conocer personalmente a Bolívar, estando residenciada en Lima (Perú), influyó decisivamente sobre su hermano José María, que pertenecía al ejército realista \"NUMANCIA\", a que se cambiara a las filas del ejército patriota, reuniéndose periódicamente con el ejército patriota peruano, animándolos en su fervor revolucionario. Su entusiasmo por la independencia era tan motivante, que el protector del Perú, José de San Martín, la condecoró con la orden \"CABALLEREZA DEL SOL\".",
+        "paginas_fuente": [
+          29
+        ]
+      },
+      {
+        "texto": "Posteriormente, habiéndose trasladado a Quito, su ciudad natal, en el año 1822, donde estaban el movimiento y los preparativos para la batalla de PICHINCHA, Manuela prepara dos mulas con carga de provisiones para el ejército libertador, y se presenta voluntariamente para incorporarse como soldado, pero la oficialidad le niega la entrada, por ser algo inusual, sin embargo participó activamente dando auxilio a los heridos.",
+        "paginas_fuente": [
+          29
+        ]
+      },
+      {
+        "texto": "El 16 de Junio de 1822, Manuela conoce a Simón Bolívar, presentada por el anfitrión de la fiesta en honor a Bolívar por el triunfo patriota, Sr JUAN LARREA.",
+        "paginas_fuente": [
+          29
+        ]
+      },
+      {
+        "texto": "En septiembre de 1823, Bolívar que se encuentra en Lima, y se entera de un levantamiento en Quito, pero que fue sofocado por la intervención de Manuela. Desde Lima le pide que se traslade hacia allí para que se haga cargo de la secretaría de la campaña libertadora y de su archivo personal, con el grado de HÚSAR.",
+        "paginas_fuente": [
+          30
+        ]
+      },
+      {
+        "texto": "El 06 de Agosto de 1824, se da la batalla de JUNÍN donde toma parte activa Manuela, y por su destacada actuación es ascendida a capitán de húsares.",
+        "paginas_fuente": [
+          30
+        ]
+      },
+      {
+        "texto": "El 09 de diciembre de 1824 se da la batalla de AYACUCHO, donde también toma parte Manuela, y al siguiente día de la victoria, el Mariscal Antonio José de Sucre, dándole parte de la batalla al Libertador, le ruega que otorgue el grado de coronel a Manuela, por su excelente comportamiento, incorporándose desde el primer momento a la división de húsares y luego al de Vencedores, batiéndose a tiro limpio bajo los fuegos enemigos, rescatando los heridos.",
+        "paginas_fuente": [
+          30
+        ]
+      },
+      {
+        "texto": "Manuela, el 29 de Julio de 1828, descubre un complot de la oposición para asesinar a Bolívar, a quien le dice que los implicados son Santander, Córdoba, Carujo y Serena y le revela el \"santo y seña\" acordado en la confabulación.",
+        "paginas_fuente": [
+          30
+        ]
+      },
+      {
+        "texto": "El 1º de Agosto de 1828, le dice a Bolívar que no asista al baile de disfraces al que fue invitado y que será organizado en el teatro \"Coliseo\" de Bogotá, porque hay un complot para asesinarlo. Como Bolívar no le hizo caso y asistió, Manuela organiza un escándalo para que Bolívar abandone el lugar, salvándole así nuevamente la vida.",
+        "paginas_fuente": [
+          30
+        ]
+      },
+      {
+        "texto": "En septiembre del mismo año, Manuela de nuevo le manifiesta a Bolívar que tiene las pruebas del complot que prepara Santander para matarlo, sin embargo Bolívar no le da la importancia debida a la advertencia, y todo terminó en la famosa \"Noche Septembrina\", cuando Bolívar estuvo lo más cerca de ser asesinado, pero Manuela con la valentía que la caracterizaba, enfrenta a los asesinos, salvando de nuevo a Bolívar al saltar por la ventana, ganándose el título de \"La libertadora del Libertador\".",
+        "paginas_fuente": [
+          31
+        ]
+      },
+      {
+        "texto": "En 1830, Bolívar renuncia a la presidencia de la \"Gran Colombia\" y a los pocos días, Manuela y Rafael Urdaneta dan un \"golpe de estado\" y llaman a Bolívar para que asuma nuevamente la presidencia de la república, pero éste se niega, manifestando \"Que no puede ejercer un poder que no sea legítimamente constituido\".",
+        "paginas_fuente": [
+          31
+        ]
+      },
+      {
+        "texto": "Bolívar y Manuela se separan el 08 de Mayo de 1830. El Libertador se dirige a Cartagena con el fin de viajar a Europa para chequear su delicada salud y Manuela queda en Bogotá en espera de noticias.",
+        "paginas_fuente": [
+          31
+        ]
+      },
+      {
+        "texto": "Después de la muerte de Bolívar, la suerte de Manuela cambió totalmente, pues fue despojada de su grado militar y de la renta correspondiente y expulsada de Colombia hacia Jamaica. De Jamaica viaja al Ecuador con el fin de hacerse cargo de su hacienda \"Catahuango\", pero no llega a Quito, pues el presidente VICENTE ROCAFUERTE la hace detener en \"Guaranda\" y la expulsa a PAITA (Perú).",
+        "paginas_fuente": [
+          31,
+          32
+        ]
+      },
+      {
+        "texto": "Al residenciarse en Paita, carente de recursos, tiene que hacer grandes esfuerzos para sobrevivir. Durante su permanencia en Paita, recibió la visita (entre 1840 y 1843) de personalidades políticas como la del patriota italiano GIUSEPPE GARIBALDI, la del maestro de Bolívar, SIMÓN RODRÍGUEZ, la del político colombiano CARLOS HOLGUÍN y la del escritor peruano RICARDO PALMA, pero sin recibir ayuda de ninguno.",
+        "paginas_fuente": [
+          32
+        ]
+      },
+      {
+        "texto": "En el año 1856, el puerto de Paita es atacado por una epidemia de \"DIFTERIA\", contagiando a Manuela y su inseparable compañera Jonathás. Jonathás murió el 23 de noviembre de 1856 y pocas horas después, MANUELA SÁENZ.",
+        "paginas_fuente": [
+          32
+        ]
+      },
+      {
+        "texto": "Con estas breves notas, se puede observar que Manuela Sáenz fue la amante y gran amor de Bolívar, cuando en su diario, estando exiliada en \"Paita\", dice lo siguiente: \"Ese hombre es el alma de mi alma, en vida lo amé con locura y en la muerte, lo respeto y lo venero\", pero también hay que observar su valor individual y su aporte a la vida de Bolívar y en la guerra de independencia, en especial en la libertad del Ecuador, su país natal y en la libertad del Perú, donde se selló la libertad de la Gran Colombia.",
+        "paginas_fuente": [
+          32
+        ]
+      },
+      {
+        "texto": "Un acto muy justo me ha parecido lo que hizo el gobierno del Ecuador, cuando Rafael Correa era el presidente, de haberla ascendido Post-Mortem a Generala del ejército ecuatoriano.",
+        "paginas_fuente": [
+          32
+        ]
+      },
+      {
+        "texto": "Residenciado en Quito, recibí la visita de mi hijo Carlos, procedente de Europa, donde reside y trabaja. Después de varios días de su llegada, decidimos visitar el lugar histórico donde está marcado el centro de la tierra, donde se construyó un monumento dedicado a la \"MITAD DEL MUNDO\", como un homenaje a los sabios franceses LUIS GODIN, PEDRO BOUGUER y CARLOS CONDAMINE, que entre los años 1736 y 1744, midiendo el arco del \"Meridiano Ecuatorial\", dedujeron la forma de la Tierra.",
+        "paginas_fuente": [
+          33
+        ]
+      },
+      {
+        "texto": "Caminar junto al hijo sobre una franja de pintura que marca el centro de la tierra, es una experiencia maravillosa, que inclusive me motivó a escribir \"algo\" para recordar ese momento, antes de que regresara a Europa, y de allí salió el poema: EN LA MITAD DEL MUNDO.",
+        "paginas_fuente": [
+          33
+        ]
+      },
+      {
+        "texto": "Con el pasar del tiempo y escribiendo mis poemas según los temas que me llamaron la atención, radicado en Quito, el día menos esperado recibí una invitación del hijo Carlos para que viajara a Europa, específicamente a Noruega, donde tenía su residencia.",
+        "paginas_fuente": [
+          33
+        ]
+      },
+      {
+        "texto": "Al llegar a Noruega nos residenciamos en la ciudad de \"BERGEN\", desde donde posteriormente viajamos a SUECIA, DINAMARCA Y ESPAÑA.",
+        "paginas_fuente": [
+          33
+        ]
+      },
+      {
+        "texto": "La invitación a Europa no solamente me emocionó, sino que me trajo recuerdos de mi juventud, cuando era estudiante, ya que esta parte del mundo era de donde llegaba lo más moderno y la mejor tecnología; ¡viajar a Europa era lo máximo! Siempre tuve la ilusión de que si viajaba al exterior, mi primer destino sería Europa, pero nunca se me dio. Ahora resulta que después de jubilado, me llegó la oportunidad, cuando menos la esperaba.",
+        "paginas_fuente": [
+          34
+        ]
+      },
+      {
+        "texto": "Residenciado en \"BERGEN\", y recorriendo lugares cercanos, visité una base militar construida durante la Segunda Guerra Mundial por el gobierno alemán (hoy lugar turístico activo) durante la ocupación de Noruega por Hitler. La base está ubicada en una colina estratégica; desde donde se puede observar cualquier tipo de transporte hacia dicha colina o la ciudad. Alrededor del local hay instalados varios equipos de observación a larga distancia. Así mismo, en el centro del local está la entrada a un sótano que sirve como depósito de municiones y otros equipos; comunicándose con el exterior a través de túneles en varias direcciones.",
+        "paginas_fuente": [
+          34
+        ]
+      },
+      {
+        "texto": "Viajando hacia \"STAVANGER\", visitamos un asentamiento de unas tribus \"VIKINGAS\", ubicada a la orilla de un río y al pie de un cerro cubierto de nieve. Aunque las viviendas son una \"réplica\", el lugar fue un asentamiento original; los habitantes visten ropaje también original, así como utensilios y medios de transporte (canoas).",
+        "paginas_fuente": [
+          34
+        ]
+      },
+      {
+        "texto": "También dichos habitantes dan a los visitantes charlas sobre la vida, costumbres y guerras de dichos VIKINGOS.",
+        "paginas_fuente": [
+          35
+        ]
+      },
+      {
+        "texto": "Pasando los días y después de varias semanas en Bergen, salimos de viaje para \"DINAMARCA\" a donde llegamos después de un trayecto por tierra, durante el cual atravesamos unos treinta (30) túneles de diferentes longitudes y después de una travesía en \"Ferry\", a través del \"MAR DEL NORTE\".",
+        "paginas_fuente": [
+          35
+        ]
+      },
+      {
+        "texto": "Después de recorrer varios lugares nuestra principal visita se concentró en el \"CASTILLO DE ROSENBORG\", el cual tiene una historia de más de 500 años; y fue abierto al público como museo en 1838. Allí se exhiben las \"Coronas\", las joyas de la corona, y algunas joyas y objetos de antigüedad.",
+        "paginas_fuente": [
+          35
+        ]
+      },
+      {
+        "texto": "Algo que me llamó la atención es que allí se encuentra en exhibición el revólver con que mataron al presidente de los Estados Unidos, Abraham LINCOLN.",
+        "paginas_fuente": [
+          35
+        ]
+      },
+      {
+        "texto": "Curiosidades estando en BERGEN: Un lunes permanecí despierto, hasta tanto no empezara la oscuridad de la noche, y esta empezó a las 11:00 P.M. y la claridad del día siguiente empezó a las 2:00 A.M. En general, solo tres (3) horas de oscuridad en la noche.",
+        "paginas_fuente": [
+          35
+        ]
+      },
+      {
+        "texto": "Escribir la \"INTRODUCCIÓN\" de un cuaderno de poemas como estos, sobre viajes entre países, personajes, anécdotas y circunstancias vividas, pareciera fuera de contexto, pero pienso que no lo es, porque sencillamente es a partir de mi salida al exterior debido a la crisis de Venezuela que me nació la idea de elaborar un cuaderno con los poemas escritos y los que pudiese escribir durante el tiempo que estuviese fuera del país, incluyendo los pocos que he escrito antes de salir al exterior.",
+        "paginas_fuente": [
+          36
+        ]
+      },
+      {
+        "texto": "Sin duda alguna, sentía deseo de escribir \"algo\", sobre todo como un \"desahogo\" por la crisis política y económica que sufría el país y que me había obligado a salir al extranjero, especialmente por necesidad de supervivencia.",
+        "paginas_fuente": [
+          36
+        ]
+      },
+      {
+        "texto": "Como si esto fuera poco, en Guayaquil, donde estaba residenciado, me agarró la \"Pandemia del coronavirus\" que por su contagio, prolongación en el mundo, no tener cura inmediata y la mortandad causada, nos obligó a un encierro involuntario.",
+        "paginas_fuente": [
+          36
+        ]
+      },
+      {
+        "texto": "Dicho encierro podemos decir que me \"ayudó\" a darle forma a mi proyecto de escribir con más fundamento, y para ello ya tenía dos temas que me abrieron las puertas, que fueron \"la crisis en Venezuela\" y \"la pandemia del coronavirus\".",
+        "paginas_fuente": [
+          36
+        ]
+      },
+      {
+        "texto": "Si observamos con detenimiento el caso venezolano, se podría decir que estamos regresando a la época de los \"VIKINGOS\", donde el más fuerte impone las condiciones; sin tomar en cuenta el esfuerzo que la humanidad ha realizado a través de los siglos para crear y poner en práctica las \"normas, leyes y procedimientos\" para la convivencia humana y solucionar las controversias entre países, creando la \"ONU\", la \"CPI\", la \"OEA\", la \"CELAC\", el TSJ etc.. Lamentablemente dichos organismos no han cumplido con las funciones encomendadas de manera imparcial y oportuna, o no se han hecho respetar por los países más fuertes.",
+        "paginas_fuente": [
+          37
+        ]
+      },
+      {
+        "texto": "Para cubrir a \"Grosso modo\" los hechos desde sus comienzos, es decir, desde el año 2015 cuando la oposición política ganó la Asamblea Nacional, hasta finales del año 2024, se han escrito tres (3) poemas: 1- Autojuramentación y gobierno interino, 2- Bloqueo, sanciones y desabastecimiento, 3- Corrupción en PDVSA, imperio y oposición extremista.",
+        "paginas_fuente": [
+          37
+        ]
+      },
+      {
+        "texto": "Menciono el año 2024, por ser la fecha en que se escribieron los poemas, pero la \"crisis\" o Tragedia continúa y para finales del año 2025 había aumentado tanto, que ya había una amenaza de invasión, pues ya Venezuela estaba rodeada en el mar Caribe, por la armada de los Estados Unidos, con portaaviones y destructores de los más avanzados de la época.",
+        "paginas_fuente": [
+          37
+        ]
+      },
+      {
+        "texto": "Después de estar soportando la \"crisis\" en Venezuela por varios años, decidimos viajar al Ecuador buscando un modo de \"SUPERVIVENCIA\", con los hijos que allí residen.",
+        "paginas_fuente": [
+          38
+        ]
+      },
+      {
+        "texto": "Fue entonces donde después de varios años, nos \"agarró\" la pandemia del coronavirus y como ya había escrito varios poemas de diferentes temas, y dentro de ellos los de la crisis en Venezuela, tomé la decisión de escribir sobre la \"Pandemia\", y para cubrir el tiempo que duró la misma, desde la aparición de la misma, hasta la fabricación de la \"vacuna\", cubriendo no solo el sufrimiento de la gente, sino el \"pánico\" que causaba el \"contagio\", ya que representaba la muerte inminente por la falta de la medicina apropiada. Pero que también cubriera la \"alegría\" que causó la fabricación de la vacuna, ya que ello representaba la salvación de la vida.",
+        "paginas_fuente": [
+          38
+        ]
+      },
+      {
+        "texto": "Para lograr el objetivo, tomé la decisión de escribir tres (3) poemas, que fueron: A) PANDEMIA CORONAVIRUS I, B) PANDEMIA CORONAVIRUS II, C) PANDEMIA CORONAVIRUS III.",
+        "paginas_fuente": [
+          38
+        ]
+      },
+      {
+        "texto": "Después de los poemas antes mencionados, seguí escribiendo sobre diferentes temas con el fin de dar término al proyecto que originalmente me propuse, como fue el de elaborar el presente cuaderno, y dar a conocer cosas y casos de interés general para que se conozcan cómo son o cómo sucedieron, y que no se pierdan en el tiempo y sean conocidos por las nuevas generaciones.",
+        "paginas_fuente": [
+          38,
+          39
+        ]
+      }
+    ],
+    "notas": [
+      {
+        "pagina": 7,
+        "original": "contestándome luego con lo siguiente:",
+        "editado": "continuando luego con lo siguiente:",
+        "razon": "verificación visual contra manuscrito: el ms dice 'para recitarlas, continuando luego con lo siguiente:'; 'contestándome' era lectura errónea",
+        "confianza": "media"
+      },
+      {
+        "pagina": 8,
+        "original": "Raúl Gil Castellanos",
+        "editado": "Pío Gil Castellanos",
+        "razon": "verificación visual contra manuscrito: recorte ampliado inequívoco — 'Mi gran amigo, cuyo nombre era PIO GIL Castellanos'; 'Raúl' era un nombre erróneo y todo el pasaje posterior habla de 'Pío Gil'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 8,
+        "original": "le imprima su sentimiento sublime",
+        "editado": "le imprima un sentimiento sublime",
+        "razon": "verificación visual contra manuscrito: el ms dice 'un sentimiento'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 8,
+        "original": "que algunas tienen la facilidad",
+        "editado": "que algunos tienen la facilidad",
+        "razon": "verificación visual contra manuscrito: el ms dice 'algunos'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 9,
+        "original": "Todavia recuerdo algunos titulos como ... Oficina N=1",
+        "editado": "Oficina N° 1",
+        "razon": "título de la novela de Miguel Otero Silva; grafía manuscrita ambigua (N=1)",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 9,
+        "original": "(sin sujeto en OCR) A temprana edad empezó a trabajar",
+        "editado": "Pío, a temprana edad empezó a trabajar",
+        "razon": "la fotografía del manuscrito (pag_9) muestra claramente 'Pio, a temprana edad empezó a trabajar'; el OCR y los borradores omitieron 'Pio,'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 9,
+        "original": "especificamente en Horoven",
+        "editado": "específicamente en \"Horoven\"",
+        "razon": "verificado contra la fotografía del manuscrito: se lee claramente 'Horoven'. No corresponde a ninguna empresa petrolera conocida de 1963 (Lagoven/Meneven no existían); se conserva la palabra del autor. El OCR literal traía incrustado un comentario editorial ('Mene Grande Oil Company en San Lorenzo / Bachaquero...revisar') que NO es texto del autor y fue removido. Confirmar con el autor. Verificación visual 2026-08-20: la fotografía confirma con claridad la lectura 'Horoven'; la lectura ya no está en duda, queda pendiente solo identificar la empresa con el autor",
+        "confianza": "revisar"
+      },
+      {
+        "pagina": 9,
+        "original": "él me enviaría un telegrama",
+        "editado": "él me avisaría por telegrama",
+        "razon": "verificación visual contra manuscrito: el ms dice 'él me avisaría por telegrama'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 10,
+        "original": "diciendome que / que Pio Gil",
+        "editado": "diciéndome que Pío Gil",
+        "razon": "duplicación de 'que' por cambio de página (fin de pág. 9 / inicio de pág. 10)",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 10,
+        "original": "un occidente de transito",
+        "editado": "un accidente de tránsito",
+        "razon": "errata reiterada del manuscrito ('occidente' por 'accidente'); 'de tránsito' consta en la transcripción manuscrita y fue omitido por el OCR",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 10,
+        "original": "lo del accidente no lo justificaban pero el Telegrama",
+        "editado": "lo del accidente era la justificación para el Telegrama",
+        "razon": "verificación visual contra manuscrito: resuelto — la foto dice 'pensé que lo del accidente era la justificación para el Telegrama, ya que era lo que estaba esperando para la celebración acordada'; la sintaxis dudosa era un error de OCR, no del autor",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 10,
+        "original": "pa haber hecho guardia",
+        "editado": "por haber hecho guardia",
+        "razon": "trazo abreviado del manuscrito; el contexto es inequívoco",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 10,
+        "original": "Okay, le respondí",
+        "editado": "Okey, le respondo",
+        "razon": "verificación visual contra manuscrito: el ms dice 'Okey, le respondo'; se restituye la voz del autor",
+        "confianza": "media"
+      },
+      {
+        "pagina": 10,
+        "original": "al que íbamos a celebrar",
+        "editado": "al que le íbamos a celebrar",
+        "razon": "verificación visual contra manuscrito: 'le' está interlineado en el ms y había sido omitido",
+        "confianza": "media"
+      },
+      {
+        "pagina": 10,
+        "original": "Julio me contesta... que no necesita",
+        "editado": "Julio me contesta que no necesita",
+        "razon": "verificación visual contra manuscrito: los puntos suspensivos tras 'me contesta' no están en el ms; eran un añadido",
+        "confianza": "media"
+      },
+      {
+        "pagina": 11,
+        "original": "occidente automovilistico",
+        "editado": "accidente automovilístico",
+        "razon": "misma errata reiterada 'occidente' por 'accidente'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 11,
+        "original": "donde había empesado (OCR: donde había empezado)",
+        "editado": "donde había empezado a trabajar",
+        "razon": "'a trabajar' consta en la transcripción manuscrita; el OCR cortó la frase",
+        "confianza": "media"
+      },
+      {
+        "pagina": 11,
+        "original": "lo injusta que ha veces es la vida",
+        "editado": "lo injusta que a veces es la vida",
+        "razon": "ortografía inequívoca ('ha' por 'a')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 11,
+        "original": "una person de esas condiciones",
+        "editado": "una persona de esas condiciones",
+        "razon": "palabra cortada por trazo manuscrito",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 11,
+        "original": "Precisamente, la razón de que escriba",
+        "editado": "(Precisamente, la razón de que escriba",
+        "razon": "verificación visual contra manuscrito: el ms abre paréntesis en '(Precisamente...'; se restituye el signo del autor (el cierre no se aprecia en el ms)",
+        "confianza": "media"
+      },
+      {
+        "pagina": 12,
+        "original": "se ocurría escribir (OCR)",
+        "editado": "se me ocurría escribir",
+        "razon": "el manuscrito dice 'se me ocurria'; el OCR omitió 'me'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 12,
+        "original": "tengo para entonces la edad de 22 años",
+        "editado": "teniendo para entonces la edad de 22 años",
+        "razon": "el OCR lee '[teniendo?]'; el gerundio es lo gramaticalmente coherente con el pasado del relato",
+        "confianza": "media"
+      },
+      {
+        "pagina": 12,
+        "original": "estudiantes en Tecnica Industrial",
+        "editado": "estudiantes en la Técnica Industrial",
+        "razon": "artículo omitido por trazo; el OCR lee '[la?]'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 13,
+        "original": "HIROSCHIMA",
+        "editado": "HIROSHIMA",
+        "razon": "ortografía del topónimo; el propio texto escribe 'Hiroshi-ma' más abajo",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 13,
+        "original": "me causo gran inpresion conocer aquella ciudad (ms.) / me causó gran impresión aquella ciudad (OCR)",
+        "editado": "me causó gran impresión conocer aquella ciudad",
+        "razon": "'conocer' consta en la transcripción manuscrita; el OCR lo omitió",
+        "confianza": "media"
+      },
+      {
+        "pagina": 13,
+        "original": "con pro-positos a la ves, el poder destructivo",
+        "editado": "con propósitos, a la vez, de conocer el poder destructivo",
+        "razon": "lectura combinada: el OCR propone '[a la vez?], [de conocer?]'; sin ello la frase queda trunca. Confirmar con el autor",
+        "confianza": "media"
+      },
+      {
+        "pagina": 13,
+        "original": "y unas de 100.000 heridos",
+        "editado": "y más de 100.000 heridos",
+        "razon": "el OCR lee '[más?]'; 'unas de' es trazo defectuoso",
+        "confianza": "media"
+      },
+      {
+        "pagina": 13,
+        "original": "una especie de \"museo\" se facilita la informacion deeseada",
+        "editado": "una especie de \"museo\" donde se facilita la información deseada sobre aquella tragedia",
+        "razon": "'donde' y 'sobre' omitidos por trazo; el OCR los propone y el sentido es inequívoco",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 13,
+        "original": "durante varios semanas",
+        "editado": "durante varias semanas",
+        "razon": "concordancia por trazo defectuoso; el OCR lee '[varias?]'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 14,
+        "original": "MERIDIANO DE WREENWICH",
+        "editado": "MERIDIANO DE GREENWICH",
+        "razon": "ortografía del topónimo; el autor escribe 'WREENWICH' de forma consistente (págs. 14 y 15); se normaliza el nombre propio y se deja constancia",
+        "confianza": "media"
+      },
+      {
+        "pagina": 14,
+        "original": "uno de lo los pocos ciudadanos",
+        "editado": "uno de los pocos ciudadanos",
+        "razon": "duplicación por trazo manuscrito",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 14,
+        "original": "para indicar cuando es la hora de la mañana o indicar la hora de la tarde (OCR) / o es la hora de la tarde (ms.)",
+        "editado": "para indicar cuando es la hora de la mañana o es la hora de la tarde del día",
+        "razon": "verificación visual contra manuscrito: la foto confirma la lectura de la transcripción manuscrita ('o es la hora de la tarde del día'); se corrige la elección anterior que seguía el OCR",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 14,
+        "original": "coasacoalco (ms.)",
+        "editado": "Coatzacoalcos",
+        "razon": "topónimo mexicano inequívoco por contexto (complejo petroquímico)",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 15,
+        "original": "Estando ya residenciando en Moron en mi lugar de trabajo (ms.)",
+        "editado": "Estando ya residenciado en Morón, en mi lugar de trabajo",
+        "razon": "'en Morón' consta en la transcripción manuscrita y fue omitido por el OCR; 'residenciando' es trazo por 'residenciado'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 15,
+        "original": "para [incorporarme?] posteriormente en el complejo Moron, [a?] la unidad (OCR) / para posteriormente crear en el complejo Moron, la unidad (ms.)",
+        "editado": "para posteriormente crear en el complejo Morón, la unidad de \"Inspección de Equipos\"",
+        "razon": "la transcripción manuscrita lee 'crear' con claridad; el OCR conjeturaba 'incorporarme'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 15,
+        "original": "renació en mi celebro y decidió que era el momento (OCR)",
+        "editado": "renació en mi cerebro y decidí que era el momento propicio",
+        "razon": "'celebro' por 'cerebro' (errata); primera persona 'decidí' y 'propicio' constan en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 15,
+        "original": "fue que se vino a mi mente, que si \"algo\" merecía un escrito, no solo por los países visitados",
+        "editado": "que se vino a mi mente, que si \"algo\" merecía un escrito, era precisamente este viaje de entrenamiento, no sólo por los países visitados",
+        "razon": "verificación visual contra manuscrito: se restaura la oración omitida 'era precisamente este viaje de entrenamiento' y se elimina el 'fue' añadido (el ms dice 'equipos\", que se vino a mi mente')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 15,
+        "original": "Renuncié a mi trabajo... y empecé a laborar",
+        "editado": "Renuncio a mi trabajo... y empiezo a laborar",
+        "razon": "verificación visual contra manuscrito: el ms usa presente histórico ('Renuncio... y empiezo'), como en 'recibo la noticia' y 'le digo'; el cambio de tiempo verbal no tenía nota",
+        "confianza": "media"
+      },
+      {
+        "pagina": 16,
+        "original": "un comité que se encarge [de?]",
+        "editado": "un comité que se encargue de",
+        "razon": "el manuscrito dice 'se encargue de'; ortografía inequívoca",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 16,
+        "original": "¿porqué no forman",
+        "editado": "¿por qué no forman",
+        "razon": "separación de palabras pegadas",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 16,
+        "original": "y [despues?] que [tomaron la?] [decisión?] algunos de los presentes (OCR)",
+        "editado": "y después que tomaron la palabra algunos de los presentes",
+        "razon": "la transcripción manuscrita lee con claridad 'tomaron la palabra'; el OCR conjeturaba 'decisión'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 17,
+        "original": "En [la?] Television (V.T.V) (OCR)",
+        "editado": "En Venezolana de Televisión (V.T.V)",
+        "razon": "la transcripción manuscrita lee 'En Venezolana de Television', coherente con las siglas V.T.V",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 17,
+        "original": "Un Sabado Llame la atencion de enviarle una nota",
+        "editado": "Un sábado tomé la decisión de enviarle una nota",
+        "razon": "verificación visual contra manuscrito: resuelto — la foto dice 'Un sábado tomé la decisión de enviar[le] una nota' (con 'enviar' interlineado al margen izquierdo); el 'giro dudoso del autor' no existe: era lectura errónea del OCR",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 17,
+        "original": "residen-ciados en los diferentes regiones del pais, que asistieron (ms.)",
+        "editado": "residenciados en las diferentes regiones del país, para que asistieran",
+        "razon": "concordancia por trazo ('los' por 'las') y subjuntivo requerido por la finalidad; el OCR lee '[para que?] asistieran'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 17,
+        "original": "ALI KHAN (unificación anterior del JSON)",
+        "editado": "ALI KAN",
+        "razon": "verificación visual contra manuscrito: el ms escribe 'ALI KAN' las dos veces (sin H); la nota previa que afirmaba que antes escribe 'ALI KHAN' era incorrecta; se restituye la grafía del autor en ambas apariciones",
+        "confianza": "media"
+      },
+      {
+        "pagina": 17,
+        "original": "tan apoteósica",
+        "editado": "tan apoteósico",
+        "razon": "verificación visual contra manuscrito: el ms dice 'apoteósico'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 17,
+        "original": "a \"Municipio Autónomo\" y a Chejende como su capital",
+        "editado": "a \"MUNICIPIO AUTONOMO\" y a Chejende como su capital",
+        "razon": "verificación visual contra manuscrito: en este pasaje el ms escribe 'MUNICIPIO AUTONOMO' en mayúsculas de énfasis; se restituyen",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "labores cotidianos en Lagunillas (OCR)",
+        "editado": "labores cotidianas en PDVSA Lagunillas",
+        "razon": "verificado contra la fotografía del manuscrito (pag_18): se lee 'a mis labores cotidianas en PDVSA Lagunillas'; el OCR omitió 'PDVSA'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 18,
+        "original": "Pasando lo años",
+        "editado": "Pasando los años",
+        "razon": "trazo incompleto ('lo' por 'los')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 18,
+        "original": "hombre que lleva el grupo escolar de Chejende (ms.)",
+        "editado": "nombre que lleva el grupo escolar de Chejende",
+        "razon": "verificación visual contra manuscrito: el ms dice 'escritas de su puño y letra de Jose Felipe Marquez, nombre que lleva el grupo escolar'; la frase del ms es coherente y sobra la enmienda anterior ('hombre cuyo nombre lleva')",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "la educadisima pluma a aquel señor",
+        "editado": "la educadísima pluma de aquel señor",
+        "razon": "trazo defectuoso ('a' por 'de')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 18,
+        "original": "aquella be-llas espresiones dedicadan",
+        "editado": "aquellas bellas expresiones dedicadas",
+        "razon": "trazos incompletos; lectura inequívoca",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 18,
+        "original": "al pueblo y costumbres (OCR)",
+        "editado": "al pueblo y sus costumbres",
+        "razon": "'sus' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "Como es el orar por lo nuestro",
+        "editado": "Como es el amor por lo nuestro",
+        "razon": "verificación visual contra manuscrito: el ms dice '(Como es el amor por lo nuestro y el honor a nuestros héroes)'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "donde había estudiado",
+        "editado": "donde yo había estudiado",
+        "razon": "verificación visual contra manuscrito: 'yo' consta en el ms y había sido omitido",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "que hacen de la vida un deber",
+        "editado": "que hacen a la vida un deber",
+        "razon": "verificación visual contra manuscrito: el ms dice 'hacen a la vida'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 18,
+        "original": "todos aquellos cosas (ms.)",
+        "editado": "todas aquellas cosas",
+        "razon": "verificación visual contra manuscrito: el ms dice 'todos aquellos cosas'; se mantiene la concordancia corregida (trazo defectuoso) y se deja constancia",
+        "confianza": "media"
+      },
+      {
+        "pagina": 19,
+        "original": "las hoas estaban maltratadas",
+        "editado": "las hojas estaban maltratadas",
+        "razon": "trazo incompleto; el propio contexto habla de 'hojas sueltas'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 19,
+        "original": "Una vez terminada el trabajo (OCR) / terminada el minucioso trabajo (ms.)",
+        "editado": "Una vez terminado el minucioso trabajo",
+        "razon": "'minucioso' consta en la transcripción manuscrita y fue omitido por el OCR; concordancia 'terminado'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 19,
+        "original": "el cuento \" el aguila y el pensamiento\", y que fue con el que participó",
+        "editado": "el cuento \"El águila y el pensamiento\", que fue con el que participó",
+        "razon": "'y' sobrante por trazo al encadenar la relativa",
+        "confianza": "media"
+      },
+      {
+        "pagina": 19,
+        "original": "dedicé las gestiones",
+        "editado": "dediqué las gestiones",
+        "razon": "ortografía inequívoca",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 19,
+        "original": "La finalidad era producir unas 1000 copias (OCR)",
+        "editado": "La finalidad era reproducir unas 1000 copias",
+        "razon": "las dos transcripciones .md leen 'reproducir'; coherente con 'el CD para la reproducción' (pág. 20)",
+        "confianza": "media"
+      },
+      {
+        "pagina": 19,
+        "original": "pasarlas en limpio, después en computadora",
+        "editado": "pasarlas en limpio y después en computadora",
+        "razon": "verificación visual contra manuscrito: el ms dice 'en limpio y después en computadora'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 20,
+        "original": "se \"AUTOPROCLAMÓ\"",
+        "editado": "se \"AUTOJURAMENTÓ\"",
+        "razon": "verificación visual contra manuscrito: el ms dice 'se \"AUTOJURAMENTO\"'; 'AUTOPROCLAMÓ' sustituía la palabra del autor y rompía la coherencia con la pág. 21 ('se Autojuramentó'); solo se añade la tilde",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 20,
+        "original": "cuando ~~estoy~~ escribiendo (tachado sin reemplazo legible)",
+        "editado": "cuando estaba escribiendo",
+        "razon": "verificación visual contra manuscrito: en el ms 'estoy' aparece tachado sin reemplazo; se mantiene 'estaba' por coherencia temporal del pasaje y se registra la decisión (capa tachada: 'estoy')",
+        "confianza": "media"
+      },
+      {
+        "pagina": 21,
+        "original": "no creimos que se trataba de una broma",
+        "editado": "nos sorprendimos por el acto, pero creímos que se trataba de una broma",
+        "razon": "verificación visual contra manuscrito (zoom): resuelto — el ms dice 'nos sorprendi-mos por el acto, pero creímos que se trataba de una broma'; no existe el 'no': coherente con la pág. 22 ('Pero estábamos muy equivocados los que así pensamos')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 21,
+        "original": "junto a otros diputados",
+        "editado": "junto a tres diputados",
+        "razon": "verificación visual contra manuscrito: el ms dice 'junto a tres diputados'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 21,
+        "original": "camarógrafos de televisión",
+        "editado": "cámaras de televisión",
+        "razon": "verificación visual contra manuscrito: el ms dice 'algunos periodistas y cámaras de televisión'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 22,
+        "original": "(Empresa Fertilizantes operando en colombia) (OCR)",
+        "editado": "(Empresa venezolana operando en Colombia)",
+        "razon": "la transcripción manuscrita lee 'venezolana', en paralelo con la acotación de CITGO; el OCR duplicó 'Fertilizantes'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 22,
+        "original": "el \"GOBIERNO INTERINO DE VENEZUELA (virtual)",
+        "editado": "el \"GOBIERNO INTERINO DE VENEZUELA\" (virtual)",
+        "razon": "cierre de comillas abiertas (puntuación mínima)",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 22,
+        "original": "las empresas antes indicadas",
+        "editado": "las empresas antes nombradas",
+        "razon": "verificación visual contra manuscrito: el ms dice 'antes nombradas'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 22,
+        "original": "(Nicolás Maduro), [palabra retocada/tachada]",
+        "editado": "(Nicolás Maduro), tuvo",
+        "razon": "verificación visual contra manuscrito: tras '(Nicolás Maduro)' hay una palabra retocada/tachada que se lee plausiblemente 'tuvo'; la lectura carece de certeza y queda pendiente para el autor/editor humano",
+        "confianza": "revisar"
+      },
+      {
+        "pagina": 23,
+        "original": "(la pág. comienza en el OCR: 'Unidos y la Unión Europea, sometieron...')",
+        "editado": "No conformes con el mal antes indicado, los Estados Unidos y la Unión Europea, sometieron al país a unas \"SANCIONES UNILATERALES\", que prohibían a sus empresas petroleras, continuar sus operaciones de producir petróleo...",
+        "razon": "el OCR omitió el arranque de la página y las palabras 'unas' y 'sus'; restaurado desde la transcripción manuscrita. Verificación visual: el interlineado 'continuar' del autor sustituye al tachado 'paralizar'; la lectura anterior lo tomó como adjetivo ('CONTINUAS') y conservó la capa tachada; se corrige",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 23,
+        "original": "(omitido por el OCR)",
+        "editado": "Así mismo se les prohibió a los países que tenían relaciones diplomáticas con las potencias indicadas, que le vendieran repuestos para todo tipo de equipos provenientes de dichos países.",
+        "razon": "oración completa presente en la transcripción manuscrita y omitida por el OCR; se restaura para no perder contenido. Verificación visual: la oración existe en el ms tal cual, pero dice 'con las potencias indicadas' — 'esa potencia Norteamericana' era texto inventado y se corrige",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 23,
+        "original": "se procedió a promover el desabastecimiento (OCR)",
+        "editado": "No conformes con la maldad de las sanciones, se procedió a promover el desabastecimiento de los productos alimenticios",
+        "razon": "encabezado de la oración presente en la transcripción manuscrita, omitido por el OCR",
+        "confianza": "media"
+      },
+      {
+        "pagina": 23,
+        "original": "incluyendo [retener?] millones en el fondo Monetario internacional (OCR) / incheyendo millones (ms.)",
+        "editado": "incluyendo préstamos en el fondo Monetario internacional (F.M.I)",
+        "razon": "verificación visual contra manuscrito: resuelto — el ms dice 'incluyendo préstamos en el fondo Monetario internacional (F.M.I)'; no es 'retenidos' ni 'millones': es 'préstamos'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 23,
+        "original": "\"SANCIONES UNILATERALES\" CONTINUAS, que prohibieron... paralizar sus operaciones",
+        "editado": "\"SANCIONES UNILATERALES\", que prohibían... continuar sus operaciones",
+        "razon": "verificación visual contra manuscrito: el interlineado 'continuar' del autor sustituye al tachado 'paralizar'; la lectura anterior tomó el interlineado como adjetivo ('CONTINUAS') y conservó la capa tachada, dejando la frase sin sentido",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 23,
+        "original": "con esa potencia Norteamericana",
+        "editado": "con las potencias indicadas",
+        "razon": "verificación visual contra manuscrito: el ms dice 'con las potencias indicadas'; 'esa potencia Norteamericana' no está en el manuscrito",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 23,
+        "original": "satisfaciera (ms.)",
+        "editado": "satisficiera",
+        "razon": "verificación visual contra manuscrito: el ms dice 'satisfaciera'; se mantiene la normalización del subjuntivo y se deja constancia de la voz del autor",
+        "confianza": "media"
+      },
+      {
+        "pagina": 24,
+        "original": "un \"SABOTEO\"",
+        "editado": "un \"JAQUEO\"",
+        "razon": "verificación visual contra manuscrito: el ms dice 'causaron un \"JAQUEO\" al sistema eléctrico Nacional' ('jaqueo' = hackeo); se restituye la voz del autor",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 24,
+        "original": "donde residen mis hijos",
+        "editado": "donde residían mis hijos",
+        "razon": "verificación visual contra manuscrito: el ms dice 'residían'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 24,
+        "original": "represa del Gury (ms.)",
+        "editado": "represa del Guri",
+        "razon": "verificación visual contra manuscrito: el ms escribe 'Gury'; se normaliza el topónimo (represa del Guri) y se deja constancia",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 25,
+        "original": "El factor N° 1 y 2 (OCR) / Los factores N= 1 y 2 (ms.)",
+        "editado": "Los factores N° 1 y 2",
+        "razon": "la transcripción manuscrita y el borrador coinciden en 'Los factores'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 25,
+        "original": "no es la eseccion",
+        "editado": "no es la excepción",
+        "razon": "ortografía inequívoca",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 25,
+        "original": "descritos en detalle",
+        "editado": "descritos en detalles",
+        "razon": "verificación visual contra manuscrito: el ms dice 'en detalles'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 25,
+        "original": "notorias además",
+        "editado": "notorias y además",
+        "razon": "verificación visual contra manuscrito: el ms dice 'y además'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 25,
+        "original": "las estamos padeciendo todavía",
+        "editado": "las estamos sufriendo todavía",
+        "razon": "verificación visual contra manuscrito: el ms dice 'las estamos sufriendo todavía'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 26,
+        "original": "con Juan Pablo Perez Alfonzo como [promotor?] (OCR) / pre-nidente (ms.)",
+        "editado": "con Juan Pablo Pérez Alfonzo como presidente",
+        "razon": "verificado contra la fotografía del manuscrito (pag_26): se lee 'como pre-sidente'. Nota histórica: Pérez Alfonzo fue promotor/cofundador de la OPEP, no su presidente; se respeta el texto del autor. Confirmar con el autor",
+        "confianza": "media"
+      },
+      {
+        "pagina": 26,
+        "original": "del general Antonio Guzmán Blanco",
+        "editado": "del general Guzmán Blanco",
+        "razon": "verificación visual contra manuscrito: el ms dice 'y de el general Guzmán Blanco'; 'Antonio' era una adición editorial no registrada y se elimina",
+        "confianza": "media"
+      },
+      {
+        "pagina": 26,
+        "original": "a raíz de la creación de la \"OPEP\"",
+        "editado": "a raíz de la fundación de la \"OPEP\"",
+        "razon": "verificación visual contra manuscrito (zoom): el ms dice 'fundación'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 27,
+        "original": "del escritor Arturo Uslar Pietri (OCR)",
+        "editado": "del escritor venezolano Arturo Uslar Pietri",
+        "razon": "'venezolano' consta en la transcripción manuscrita y fue omitido por el OCR",
+        "confianza": "media"
+      },
+      {
+        "pagina": 27,
+        "original": "para distribuirlo",
+        "editado": "para desarrollarlo",
+        "razon": "verificación visual contra manuscrito (zoom): dentro de la cita textual de Uslar Pietri el ms dice 'para desarrollarlo'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 28,
+        "original": "se mantenía cierta precaución (OCR)",
+        "editado": "se mantenía cierta precaución ante el contagio",
+        "razon": "'ante el contagio' consta en la transcripción manuscrita y fue omitido por el OCR",
+        "confianza": "media"
+      },
+      {
+        "pagina": 28,
+        "original": "que había salvado la vida del Libertador en el atentado septembrino",
+        "editado": "y que había salvado su vida en el atentado septembrino",
+        "razon": "verificación visual contra manuscrito: se restituye la letra del ms ('y que había salvado su vida'); la versión anterior parafraseaba",
+        "confianza": "media"
+      },
+      {
+        "pagina": 28,
+        "original": "sobre su mérito personal o su aporte",
+        "editado": "sobre sus méritos personales de su aporte",
+        "razon": "verificación visual contra manuscrito: el ms dice 'pero nada más sobre sus méritos personales de su aporte al ejército de independencia'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 29,
+        "original": "CABALLERESA DEL SOL",
+        "editado": "CABALLEREZA DEL SOL",
+        "razon": "verificación visual contra manuscrito: el ms escribe 'CABALLEREZA'; se restituye la grafía del autor (la forma histórica es 'Caballeresa del Sol'), coherente con el poema del folio 131",
+        "confianza": "media"
+      },
+      {
+        "pagina": 29,
+        "original": "dos mulas con cargas",
+        "editado": "dos mulas con carga",
+        "razon": "verificación visual contra manuscrito: el ms dice 'con carga de provisiones'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 30,
+        "original": "[éste?] fue sofocado (OCR)",
+        "editado": "pero que fue sofocado",
+        "razon": "ambos borradores .md leen 'pero que fue'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 30,
+        "original": "es ascendida a capitán (OCR)",
+        "editado": "es ascendida a capitán de húsares",
+        "razon": "'de húsares' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 30,
+        "original": "por exeden-te comportamiento (ms.) / por [su?] excelente (OCR)",
+        "editado": "por su excelente comportamiento",
+        "razon": "lectura probable; el trazo del ms. es defectuoso",
+        "confianza": "media"
+      },
+      {
+        "pagina": 30,
+        "original": "los implicados son sentander, badato, carujo y sckena (ms.)",
+        "editado": "los implicados son Santander, Córdoba, Carujo y Serena",
+        "razon": "verificación visual contra manuscrito (zoom): resuelto — se lee 'Santander, Córdoba, Carujo y Serena'; la lectura del OCR ('Padilla', 'y otros') era errónea y se corrige",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 30,
+        "original": "Bolívar que se encuentra enfermo",
+        "editado": "Bolívar que se encuentra en Lima,",
+        "razon": "verificación visual contra manuscrito (zoom): el ms dice 'en Lima', coherente con el posterior 'Desde Lima le pide...'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 30,
+        "original": "el 25 de Julio de 1828",
+        "editado": "el 29 de Julio de 1828",
+        "razon": "verificación visual contra manuscrito (zoom): la fecha del ms es '29 de Julio de 1828'; dato salvado confirmado en foto",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 30,
+        "original": "ella organiza un escándalo",
+        "editado": "Manuela organiza un escándalo",
+        "razon": "verificación visual contra manuscrito: el ms dice 'Manuela organiza un escándalo'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 31,
+        "original": "Manuela le manifiesta (OCR)",
+        "editado": "Manuela de nuevo le manifiesta",
+        "razon": "'de nuevo' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 31,
+        "original": "pero no llega a entrar... la hace prisionera en \"Guaranda\"",
+        "editado": "pero no llega a Quito... la hace detener en \"Guaranda\"",
+        "razon": "verificación visual contra manuscrito: el ms dice 'pero no llega a Quito pues el presidente VICENTE ROCAFUERTE la hace detener en \"Guaranda\"'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 32,
+        "original": "la del maestro de Bolivar, SIMON RODRIGUEZ",
+        "editado": "la del maestro de Bolívar, SIMÓN RODRÍGUEZ",
+        "razon": "verificación visual contra manuscrito (zoom): resuelto — el inciso 'la del maestro de Bolívar, SIMÓN RODRÍGUEZ' NO está tachado; las tachaduras de esa línea son otras ('JOSÉ' sustituido por el interlineado 'GUSIEPE' antes de GARIBALDI, la palabra previa a CARLOS HOLGUÍN sustituida por 'POLÍTICO COLOMBIANO' y el 'CARLOS HOLGUÍN' repetido al final sustituido por 'RICARDO PALMA'); el inciso se conserva en el texto",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 32,
+        "original": "la del poeta colombiano CARLOS HOLGUÍN",
+        "editado": "la del político colombiano CARLOS HOLGUÍN",
+        "razon": "verificación visual contra manuscrito: el interlineado vigente del autor dice 'POLÍTICO COLOMBIANO' (sustituye una palabra tachada); 'poeta' era lectura errónea",
+        "confianza": "media"
+      },
+      {
+        "pagina": 32,
+        "original": "GUSIEPE (interlineado del ms.)",
+        "editado": "GIUSEPPE",
+        "razon": "verificación visual contra manuscrito: el interlineado del autor escribe 'GUSIEPE' antes de GARIBALDI; se mantiene la normalización del nombre propio (Giuseppe) y se deja constancia",
+        "confianza": "media"
+      },
+      {
+        "pagina": 32,
+        "original": "compañera Jonatás",
+        "editado": "compañera Jonathás",
+        "razon": "verificación visual contra manuscrito: el ms escribe 'Jonathás' las dos veces; se unifica con la grafía del autor",
+        "confianza": "media"
+      },
+      {
+        "pagina": 33,
+        "original": "es una experiencia maravillosa, inclusive (OCR)",
+        "editado": "es una experiencia maravillosa, que inclusive",
+        "razon": "'que' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 33,
+        "original": "donde tenía residencia (OCR)",
+        "editado": "donde tenía su residencia",
+        "razon": "'su' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 33,
+        "original": "donde se construyó ('donde' con tachón de marca ambigua)",
+        "editado": "donde se construyó",
+        "razon": "verificación visual contra manuscrito: 'donde' ante 'se construyó' aparece tachado con una marca ambigua (posible restitución); se mantiene en el texto y queda pendiente para el editor humano",
+        "confianza": "revisar"
+      },
+      {
+        "pagina": 33,
+        "original": "BOUGER y CONDOMINE (ms.)",
+        "editado": "BOUGUER y CONDAMINE",
+        "razon": "verificación visual contra manuscrito: el ms escribe 'BOUGER' y 'CONDOMINE'; se mantiene la normalización de los apellidos de los sabios franceses (Bouguer, Condamine) y se deja constancia",
+        "confianza": "media"
+      },
+      {
+        "pagina": 33,
+        "original": "según los temas que me llamaran la atención",
+        "editado": "según los temas que me llamaron la atención",
+        "razon": "verificación visual contra manuscrito: el ms dice 'me llamaron la atención'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 34,
+        "original": "recuerdos de mi juventud, ya que (OCR)",
+        "editado": "recuerdos de mi juventud, cuando era estudiante, ya que",
+        "razon": "'cuando era estudiante' consta en la transcripción manuscrita y fue omitido por el OCR",
+        "confianza": "media"
+      },
+      {
+        "pagina": 34,
+        "original": "nunca se me dio la oportunidad, cuando menos lo esperaba. Ahora resulta que después de jubilado, me llegó la oportunidad. (OCR)",
+        "editado": "nunca se me dio. Ahora resulta que después de jubilado, me llegó la oportunidad, cuando menos la esperaba.",
+        "razon": "la transcripción manuscrita ubica 'cuando menos la esperaba' al final; el OCR lo desplazó. Verificación visual: el ms corta en 'pero nunca se me dio'; el 'la oportunidad' que el JSON añadía tras 'se me dio' se elimina",
+        "confianza": "media"
+      },
+      {
+        "pagina": 34,
+        "original": "durante la ocupación de Noruega. Viajando hacia STAVANGER (OCR)",
+        "editado": "durante la ocupación de Noruega por Hitler. La base está ubicada en una colina estratégica; desde donde se puede observar cualquier tipo de transporte hacia dicha colina o la ciudad. Alrededor del local hay instalados varios equipos de observación a larga distancia. Así mismo, en el centro del local está la entrada a un sótano que sirve como depósito de municiones y otros equipos; comunicándose con el exterior a través de túneles en varias direcciones.",
+        "razon": "pasaje completo presente en la transcripción manuscrita y omitido por el OCR; se restaura para no perder contenido. Verificación visual: el pasaje está íntegro en el ms, que dice 'hay instala-dos varios equipos' (no 'instalada') y 'y otros equipos' (no 'otro equipo'); se corrige la transcripción anterior",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 34,
+        "original": "asentamiento de tribus (OCR)",
+        "editado": "asentamiento de unas tribus",
+        "razon": "'unas' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 34,
+        "original": "visten traje también original",
+        "editado": "visten ropaje también original",
+        "razon": "verificación visual contra manuscrito (zoom): el ms dice 'ropaje'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 35,
+        "original": "charlas sobre la vida, costumbres y creencias (OCR) / cotumbres y guerras (ms.)",
+        "editado": "charlas sobre la vida, costumbres y guerras",
+        "razon": "verificación visual contra manuscrito: resuelto — la foto lee con claridad 'charlas sobre la vida, costumbres y guerras de dichos VIKINGOS'; el OCR ('creencias') era erróneo y se corrige",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 35,
+        "original": "CASTILLO ROSENBORG (OCR) / CASTILLO DE ROSENBORG (ms.)",
+        "editado": "CASTILLO DE ROSENBORG",
+        "razon": "'DE' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 35,
+        "original": "Allí se exhiben las joyas de la corona, y algunos objetos de antigüedad (OCR)",
+        "editado": "Allí se exhiben las \"Coronas\", las joyas de la corona, y algunas joyas y objetos de antigüedad",
+        "razon": "'las Coronas' y 'joyas y' constan en la transcripción manuscrita; el OCR simplificó la enumeración",
+        "confianza": "media"
+      },
+      {
+        "pagina": 36,
+        "original": "podemos decir que \"ayudó\" (OCR)",
+        "editado": "podemos decir que me \"ayudó\"",
+        "razon": "'me' consta en la transcripción manuscrita",
+        "confianza": "media"
+      },
+      {
+        "pagina": 36,
+        "original": "que por su prolongación en el mundo, al no tener cura inmediata",
+        "editado": "que por su contagio, prolongación en el mundo, no tener cura inmediata",
+        "razon": "verificación visual contra manuscrito: el ms enumera 'que por su contagio, prolongación en el mundo, no tener cura inmediata y la mortandad causada'; se restaura 'contagio,' omitido y se elimina el 'al' añadido",
+        "confianza": "media"
+      },
+      {
+        "pagina": 36,
+        "original": "los que pudiera escribir en el tiempo",
+        "editado": "los que pudiese escribir durante el tiempo",
+        "razon": "verificación visual contra manuscrito: el ms dice 'pudiese... durante el tiempo'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 36,
+        "original": "dos temas que me abrirían las puertas",
+        "editado": "dos temas que me abrieron las puertas",
+        "razon": "verificación visual contra manuscrito: el ms dice 'me abrieron las puertas'",
+        "confianza": "media"
+      },
+      {
+        "pagina": 37,
+        "original": "continuó y para inicios del año 2025 había aumentado tanto que ya existía una amenaza (OCR)",
+        "editado": "continúa y para finales del año 2025 había aumentado tanto, que ya había una amenaza",
+        "razon": "verificado contra la fotografía del manuscrito (pag_37): se lee 'continua y para finales del año 2025 habia aumentado tanto, que ya habia una amenaza de invasión'",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 37,
+        "original": "el TSI etc.. (trazo del ms.)",
+        "editado": "el TSJ etc..",
+        "razon": "verificación visual contra manuscrito: el trazo del ms parece 'TSI'; se mantiene 'TSJ' por ser la intención probable (Tribunal Supremo de Justicia); confirmar con el autor",
+        "confianza": "revisar"
+      },
+      {
+        "pagina": 38,
+        "original": "tomé la decisión de escribir sobre la fabricación de la \"vacuna\" (OCR)",
+        "editado": "tomé la decisión de escribir sobre la \"Pandemia\", y para cubrir el tiempo que duró la misma, desde la aparición de la misma, hasta la fabricación de la \"vacuna\"",
+        "razon": "pasaje presente en la transcripción manuscrita y omitido por el OCR; se restaura para no perder contenido",
+        "confianza": "media"
+      },
+      {
+        "pagina": 38,
+        "original": "PANDEMIA CORONAVIRUZ I / II / III (ms.)",
+        "editado": "PANDEMIA CORONAVIRUS I / II / III",
+        "razon": "ortografía inequívoca del título",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 38,
+        "original": "dar a conocer cosas y casos (ms.) / hechos y casos (OCR)",
+        "editado": "dar a conocer cosas y casos",
+        "razon": "verificación visual contra manuscrito: la foto arbitra 'cosas'; se corrige la elección anterior que seguía el OCR ('hechos')",
+        "confianza": "alta"
+      },
+      {
+        "pagina": 38,
+        "original": "me \"agarró\" la pandemia del coronavirus",
+        "editado": "nos \"agarró\" la pandemia del coronavirus",
+        "razon": "verificación visual contra manuscrito: el ms dice 'nos \"agarró\" la \"PANDEMIA del coronavirus\"'",
+        "confianza": "media"
+      }
+    ]
+  }
+}

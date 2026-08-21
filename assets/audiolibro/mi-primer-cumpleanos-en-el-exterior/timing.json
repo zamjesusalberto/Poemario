@@ -1,0 +1,57 @@
+{
+ "id": "mi-primer-cumpleanos-en-el-exterior",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 133.37,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.98
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 3.98,
+   "fin": 18.98
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 19.53,
+   "fin": 34.12
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 34.67,
+   "fin": 49.5
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 50.05,
+   "fin": 65.07
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 65.62,
+   "fin": 81.32
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 81.87,
+   "fin": 95.67
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 96.22,
+   "fin": 111.65
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 112.2,
+   "fin": 128.31
+  },
+  {
+   "seg": "cierre",
+   "inicio": 128.86,
+   "fin": 133.37
+  }
+ ]
+}

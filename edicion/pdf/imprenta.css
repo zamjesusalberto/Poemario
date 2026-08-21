@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..700;1,9..144,380..700&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..600&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+@page{
+  size: 6in 9in;
+  margin: 0.9in 0.6in 0.8in 0.6in;
+}
+@page :left{ margin-left: 0.6in; margin-right: 0.85in; }
+@page :right{ margin-left: 0.85in; margin-right: 0.6in; }
+
+*{box-sizing:border-box}
+html{font-size:11pt}
+body{
+  margin:0; padding:0;
+  font-family:"Literata", Georgia, serif;
+  color:#201f1a;
+  line-height:1.52;
+  orphans:2; widows:2;
+}
+h1,h2,p,ol,li,figure{margin:0}
+
+.marca-cap{position:absolute; opacity:0.01; font-size:5pt; pointer-events:none}
+.pagina-en-blanco{break-before:page}
+
+/* ===== paginas frontales ===== */
+.pagina-frontal{
+  break-before:page;
+  min-height:7.2in;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center;
+}
+.media-titulo{ }
+.media-titulo-texto{
+  font-family:"Fraunces",serif; font-weight:440; font-style:italic; font-size:17pt;
+  letter-spacing:.01em; max-width:3.6in;
+}
+.frontispicio img{max-width:3.4in; max-height:5.6in; object-fit:contain; box-shadow:0 0 0 1px #d8d0ba}
+.portada-interior .pi-subtitulo{
+  font-family:"IBM Plex Sans",sans-serif; font-size:9pt; letter-spacing:.16em; text-transform:uppercase;
+  color:#6b6255; margin-bottom:.5in;
+}
+.portada-interior .pi-titulo{
+  font-family:"Fraunces",serif; font-weight:600; font-size:27pt; line-height:1.14; max-width:3.9in; margin-bottom:.35in;
+}
+.portada-interior .pi-genero{
+  font-family:"Caveat",cursive; font-size:15pt; color:#2b4a8b; margin-bottom:1.1in;
+}
+.portada-interior .pi-autor{
+  font-family:"IBM Plex Sans",sans-serif; font-size:10.5pt; letter-spacing:.05em;
+}
+.copyright-pagina{ font-family:"IBM Plex Sans",sans-serif; font-size:8.3pt; color:#4a4740; line-height:1.7; justify-content:flex-end; padding-bottom:.5in}
+.copyright-pagina p{max-width:3.4in; margin-bottom:.5em}
+.copyright-pagina .cr-nota{font-style:italic; color:#847c6c}
+.dedicatoria-pagina .lema-imp{
+  font-family:"Caveat",cursive; font-size:19pt; color:#2b4a8b; line-height:1.5; margin:0;
+}
+.colofon{ font-family:"IBM Plex Sans",sans-serif; font-size:8.5pt; color:#6b6255; line-height:1.7 }
+.colofon-titulo{font-family:"Fraunces",serif; font-size:11pt; color:#201f1a; margin-bottom:.15in}
+.colofon-nota{font-style:italic; margin-top:.3in}
+
+/* ===== indice ===== */
+.indice-pagina{ display:block; text-align:left; padding-top:.2in }
+.titulo-indice{
+  font-family:"Fraunces",serif; font-weight:600; font-size:19pt; text-align:center; margin-bottom:.4in;
+}
+.indice-parte{
+  font-family:"IBM Plex Sans",sans-serif; font-size:8.5pt; letter-spacing:.12em; text-transform:uppercase;
+  color:#a8622e; margin:.28in 0 .1in;
+}
+.indice-fila{
+  display:flex; align-items:baseline; gap:.15in; font-size:10pt; padding:.045in 0;
+  font-variant-numeric:tabular-nums;
+}
+.indice-poema{padding-left:.2in; font-size:9.6pt}
+.indice-titulo{white-space:nowrap; overflow:hidden}
+.indice-puntos{flex:1; border-bottom:1px dotted #b7ad94; height:0; transform:translateY(-.14em)}
+.indice-num{color:#6b6255}
+
+/* ===== divisoria de parte ===== */
+.parte-divisoria{
+  break-before:page; min-height:7.2in;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+}
+.parte-numero{
+  font-family:"Fraunces",serif; font-weight:340; font-style:italic; font-size:46pt; color:#d8c69a; line-height:1;
+}
+.parte-titulo{
+  font-family:"Fraunces",serif; font-weight:600; font-size:24pt; margin:.15in 0 .1in;
+}
+.parte-subtitulo{
+  font-family:"IBM Plex Sans",sans-serif; font-size:9pt; letter-spacing:.14em; text-transform:uppercase; color:#6b6255;
+}
+
+/* ===== capitulos ===== */
+.capitulo-imp{ break-before:page }
+.titulo-imp{
+  font-family:"Fraunces",serif; font-weight:600; font-size:17pt; line-height:1.18;
+  margin:0 0 .06in;
+}
+.titulo-imp-chico{font-size:14.5pt}
+.epigrafe-imp{
+  font-family:"Caveat",cursive; font-size:13.5pt; color:#2b4a8b; margin:.08in 0 .28in;
+}
+.subtitulo-imp{
+  font-family:"Fraunces",serif; font-weight:600; font-size:13pt; margin:.3in 0 .12in;
+}
+
+.portadilla-imp{
+  font-family:"Caveat",cursive; font-size:14pt; color:#2b4a8b; text-align:center; line-height:1.5;
+  margin:0 0 .35in;
+}
+.lista-imp{ list-style:none; counter-reset:letra; padding:0; margin:.1in 0 .2in }
+.lista-imp li{
+  font-size:10pt; padding:.05in 0; border-bottom:.5pt solid #e6e0cf; display:flex; gap:.12in;
+}
+.lista-imp li::before{
+  counter-increment:letra; content:counter(letra, upper-alpha) ")";
+  font-family:"IBM Plex Sans",sans-serif; color:#a8622e; font-weight:600; flex:none;
+}
+.cita-imp{
+  font-size:10pt; margin:0 0 .1in;
+}
+
+.parrafo-imp{
+  text-align:justify; hyphens:auto; -webkit-hyphens:auto; hyphenate-limit-chars: 6 3 3;
+  text-indent:.22in; font-size:10.6pt; margin:0 0 .1in;
+}
+.parrafo-imp:first-of-type{text-indent:0}
+.fila-imp{ font-family:"IBM Plex Sans",sans-serif; font-size:9pt; margin:0 0 .05in }
+
+.estrofa-imp{ margin:0 0 .22in; break-inside:avoid-page }
+.num-estrofa{
+  display:block; font-family:"IBM Plex Sans",sans-serif; font-size:7.6pt; letter-spacing:.1em;
+  color:#a8622e; margin-bottom:.04in;
+}
+.verso-imp{
+  font-size:10.8pt; margin:0 0 .02in; padding-left:.16in; text-indent:-.16in;
+}
+.cierre-imp{
+  margin-top:.28in; text-align:right; font-family:"Caveat",cursive; color:#2b4a8b;
+  break-inside:avoid-page;
+}
+.cierre-imp span{display:block; font-size:13.5pt}
+.lugar-fecha-imp{font-size:11pt !important; color:#6b6255 !important}
+
+.recorte-imp{
+  break-inside:avoid-page; margin:.22in auto; max-width:3.9in; text-align:center;
+}
+.recorte-imp img{max-width:100%; max-height:3.6in; object-fit:contain; box-shadow:0 0 0 1pt #ddd3ba}
+.recorte-imp figcaption{
+  font-family:"IBM Plex Sans",sans-serif; font-size:7.6pt; font-style:italic; color:#6b6255;
+  margin-top:.07in; line-height:1.4;
+}
+.recorte-imp .recorte-cita{
+  font-family:"Caveat",cursive; font-size:11.5pt; color:#2b4a8b; margin-top:.04in;
+}

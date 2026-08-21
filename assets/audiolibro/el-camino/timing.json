@@ -1,0 +1,27 @@
+{
+ "id": "el-camino",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 148.02,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 1.78
+  },
+  {
+   "seg": "parte-0",
+   "inicio": 2.78,
+   "fin": 16.6
+  },
+  {
+   "seg": "parte-1",
+   "inicio": 17.15,
+   "fin": 82.41
+  },
+  {
+   "seg": "parte-2",
+   "inicio": 82.96,
+   "fin": 148.02
+  }
+ ]
+}

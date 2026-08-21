@@ -1,0 +1,17 @@
+{
+ "id": "hoja-de-vida-cronologia-miranda",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 170.25,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 4.66
+  },
+  {
+   "seg": "contenido",
+   "inicio": 5.66,
+   "fin": 170.25
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "cumpleanos-de-marisabel",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 156.61,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.26
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.26,
+   "fin": 6.69
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.69,
+   "fin": 23.29
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.84,
+   "fin": 38.19
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 38.74,
+   "fin": 53.88
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 54.43,
+   "fin": 70.59
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 71.14,
+   "fin": 85.94
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 86.49,
+   "fin": 101.09
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 101.64,
+   "fin": 117.91
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 118.46,
+   "fin": 134.15
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 134.7,
+   "fin": 150.78
+  },
+  {
+   "seg": "cierre",
+   "inicio": 151.33,
+   "fin": 156.61
+  }
+ ]
+}

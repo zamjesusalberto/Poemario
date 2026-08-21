@@ -1,0 +1,72 @@
+{
+ "id": "pandemia-coronavirus-i",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 173.58,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.72
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 4.72,
+   "fin": 8.97
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 9.97,
+   "fin": 24.75
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 25.3,
+   "fin": 40.59
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 41.14,
+   "fin": 56.12
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.67,
+   "fin": 72.46
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 73.01,
+   "fin": 88.54
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 89.09,
+   "fin": 104.45
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 105.0,
+   "fin": 121.08
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 121.63,
+   "fin": 136.79
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 137.34,
+   "fin": 152.49
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 153.04,
+   "fin": 168.21
+  },
+  {
+   "seg": "cierre",
+   "inicio": 168.76,
+   "fin": 173.58
+  }
+ ]
+}

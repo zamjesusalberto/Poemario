@@ -1,0 +1,62 @@
+{
+ "id": "el-hombre-cuando-es-padre",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 135.18,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.28
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.28,
+   "fin": 5.61
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 6.61,
+   "fin": 21.54
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.09,
+   "fin": 36.7
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 37.25,
+   "fin": 52.23
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 52.78,
+   "fin": 67.83
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 68.38,
+   "fin": 84.14
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 84.69,
+   "fin": 100.03
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 100.58,
+   "fin": 115.58
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 116.13,
+   "fin": 130.82
+  },
+  {
+   "seg": "cierre",
+   "inicio": 131.37,
+   "fin": 135.18
+  }
+ ]
+}

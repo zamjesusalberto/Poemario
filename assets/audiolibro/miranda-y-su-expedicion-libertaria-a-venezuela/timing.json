@@ -1,0 +1,87 @@
+{
+ "id": "miranda-y-su-expedicion-libertaria-a-venezuela",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 248.69,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.6
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 4.6,
+   "fin": 10.89
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 11.89,
+   "fin": 28.59
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 29.14,
+   "fin": 47.31
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 47.86,
+   "fin": 64.06
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 64.61,
+   "fin": 80.5
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 81.05,
+   "fin": 98.62
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 99.17,
+   "fin": 118.17
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 118.72,
+   "fin": 135.43
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 135.98,
+   "fin": 153.23
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 153.78,
+   "fin": 170.06
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 170.61,
+   "fin": 187.48
+  },
+  {
+   "seg": "estrofa-XI",
+   "inicio": 188.03,
+   "fin": 205.16
+  },
+  {
+   "seg": "estrofa-XII",
+   "inicio": 205.71,
+   "fin": 225.23
+  },
+  {
+   "seg": "estrofa-XIII",
+   "inicio": 225.78,
+   "fin": 243.68
+  },
+  {
+   "seg": "cierre",
+   "inicio": 244.23,
+   "fin": 248.69
+  }
+ ]
+}

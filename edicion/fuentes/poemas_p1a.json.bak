@@ -1,0 +1,1034 @@
+{
+  "seccion": "poemas_parte_1",
+  "rango_paginas_pdf": [1, 30],
+  "elementos": [
+    {
+      "tipo": "poema",
+      "id": "homenaje-a-un-amigo",
+      "titulo": "Homenaje a un amigo",
+      "titulo_original": "HOMENAJE A UN AMIGO",
+      "epigrafe": "A Pío Gil en su trágica muerte",
+      "paginas_pdf": [1],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Viajábamos a celebrar, su graduación de Perito",
+            "Que lo habíamos acordado, en los meses anteriores.",
+            "Y lo encontramos \"difunto\", por accidente imprevisto",
+            "Que nos originó tristeza, y en el corazón dolores"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "En la edad llamada tesoro, de sublime Juventud",
+            "Cuando ya había obtenido, el título por él deseado",
+            "Se le arrebató la vida, con una gran prontitud",
+            "En un brutal accidente, tan cruel como despiadado"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Allí me llegó a la mente, lo extraño que es la vida",
+            "Que del milagro en formarse, en el vientre de la madre",
+            "Y modelarse en el tiempo, con esfuerzo cuesta arriba",
+            "Se pierda en un instante, como el sol se pierde en la tarde"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Sin ser para nada poeta, ni tampoco algo parecido",
+            "Por primera vez en mi vida, quise escribir un poema",
+            "Para dejar por escrito, el recuerdo de un gran amigo",
+            "Que sin preguntar razones, ayudaba en cualquier problema"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "En la vida hay personas, que marcan un buen camino",
+            "Y Pío Gil marcó el suyo, por toda la línea del medio",
+            "Con la firmeza y altura, que llevaba siempre consigo",
+            "Haciendo el bien necesario, sin pedir a cambio dinero"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Chejendé, septiembre 1963",
+      "notas": [
+        {"pagina": 1, "original": "\"APIO GIL EN SU TRAGICA MUERTE\"", "editado": "A Pío Gil en su trágica muerte", "razon": "La imagen del manuscrito (pag_1_img_1.jpeg) muestra claramente 'A PIO GIL' con separación entre la A y el nombre; la estrofa V nombra 'Pio Gil' y el prólogo del autor habla de su amigo Raúl Gil Castellanos, apellido Gil. Se lee 'A Pío Gil' (dedicatoria), no 'Apio Gil'. Se conserva el nombre tal como lo escribió el autor, solo con acento ortográfico.", "confianza": "alta"},
+        {"pagina": 1, "original": "Viajabanos a celebrar", "editado": "Viajábamos a celebrar", "razon": "Errata de trazo manuscrito (n por m); contexto inequívoco de primera persona plural.", "confianza": "alta"},
+        {"pagina": 1, "original": "En la edad Llermada tesoro", "editado": "En la edad llamada tesoro", "razon": "Lectura del manuscrito: 'edad llamada tesoro de sublime juventud'; la imagen lee 'llamada'.", "confianza": "alta"},
+        {"pagina": 1, "original": "lo extraño qupes la es la vida", "editado": "lo extraño que es la vida", "razon": "Duplicación de trazo/OCR; la imagen lee 'lo extraño que es la vida'.", "confianza": "alta"},
+        {"pagina": 1, "original": "como el sol en la tarde", "editado": "como el sol se pierde en la tarde", "razon": "El manuscrito tiene una inserción interlineal del propio autor ('se pierde') sobre el verso, omitida en la extracción literal. Se restituye la palabra del autor.", "confianza": "alta"},
+        {"pagina": 1, "original": "ni tampoco algo porecido", "editado": "ni tampoco algo parecido", "razon": "Contexto inequívoco; la imagen lee 'porecido' como grafía de 'parecido'.", "confianza": "alta"},
+        {"pagina": 1, "original": "Por primera era vez en mi mi vida", "editado": "Por primera vez en mi vida", "razon": "Duplicaciones de trazo ('era', 'mi mi'); la imagen lee 'Por primera vez en mi vida'.", "confianza": "alta"},
+        {"pagina": 1, "original": "el recuerdo de en gron amigo", "editado": "el recuerdo de un gran amigo", "razon": "La imagen lee 'de un gran amigo'; contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 1, "original": "ayudaba en culquier problema", "editado": "ayudaba en cualquier problema", "razon": "Ortografía inequívoca (culquier → cualquier), caso previsto por los criterios editoriales.", "confianza": "alta"},
+        {"pagina": 1, "original": "que marcan un buen cammino", "editado": "que marcan un buen camino", "razon": "Duplicación de trazo (mm); contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 1, "original": "Pio Gil marcó el suyo, portoda la linea del medio", "editado": "Y Pío Gil marcó el suyo, por toda la línea del medio", "razon": "La imagen del manuscrito muestra la conjunción 'Y' inicial omitida en la extracción literal; 'portoda' es palabra pegada.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [2],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_2_img_1.jpeg",
+      "descripcion": "Fotografía antigua de un grupo de hombres sentados a una mesa en lo que parece ser una celebración o cena nocturna",
+      "asociado_a": "homenaje-a-un-amigo",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "poema",
+      "id": "entrenamiento-en-el-exterior",
+      "titulo": "Entrenamiento en el exterior",
+      "titulo_original": "ENTRENAMIENTO ENEL EXTERIOR",
+      "epigrafe": "Al crecimiento personal",
+      "paginas_pdf": [3, 4],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "En el año 1971, trabajando en el complejo Morón",
+            "Por parte de mantenimiento, me seleccionó la empresa",
+            "Junto a dos compañeros, para un curso en el exterior",
+            "En países diferentes, que nos causaría sorpresa."
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "La sorpresa ya nombrada, para el curso referido",
+            "Es que fueron los países, más desarrollados del planeta",
+            "Como son: China, Japón y Canadá, Méjico y Estados Unidos",
+            "Con programas elaborados, en una agenda completa"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "El primer lugar de entrenamiento, fue la isla de TAIWÁN",
+            "En la ciudad de \"SINCHU\", donde las plantas estaban",
+            "Haciéndole mantenimiento, en parada general",
+            "Para mejorar la producción, evitando las paradas"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "En las plantas de \"SINCHU\", pasamos meses de entrenamiento",
+            "Recibiendo teoría y práctica, en un buen aprendizaje",
+            "Para dirigir con eficiencia, la operación y el mantenimiento",
+            "De la nueva planta en Morón, que fue la razón del viaje"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Allí fue que me \"involucré\", en el mantenimiento \"PREDICTIVO\"",
+            "Con personal de experiencia, en programas de inspección",
+            "Para la planta en general, y equipos más selectuos",
+            "Y evitar paradas inoportunas, que afecten la producción"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Al continuar el entrenamiento, y visitar otros países",
+            "Se obtuvo información, de la experiencia de otras empresas",
+            "De los programas que tienen, y en nuestra empresa no existen",
+            "Para crear la inspección de equipos, y evitar paradas sorpresa"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Este provechoso curso, en los países más desarrollados",
+            "Además de técnicas nuevas, nos dio la oportunidad",
+            "De conocer nuevos métodos, y equipos más actualizados",
+            "Para implementar programas, de inspección como Prioridad"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Al regresar a nuestra empresa, después de aquella Travesía",
+            "Me asignaron la tarea, del informe respectivo",
+            "Y allí hicimos la sugerencia, a la gerencia de Tecnología",
+            "De implementar los equipos, para el mantenimiento Predictivo"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Pasados ya varios meses, de haber pasado el informe",
+            "Tuvimos la satisfacción, de ver en el complejo Morón",
+            "La unidad ya mencionada, lo que nos dejó conformes",
+            "De haber contribuido en algo, la empresa de la nación"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Morón, 01-12-1971",
+      "notas": [
+        {"pagina": 3, "original": "ENTRENAMIENTO ENEL EXTERIOR", "editado": "Entrenamiento en el exterior", "razon": "Separación de palabras pegadas (ENEL → EN EL); el título original se conserva tal cual en titulo_original.", "confianza": "alta"},
+        {"pagina": 3, "original": "trabasando en el complejo Moron", "editado": "trabajando en el complejo Morón", "razon": "Errata de grafía manuscrita confirmada por contexto; caso citado expresamente en los criterios (trabasando → trabajando).", "confianza": "alta"},
+        {"pagina": 3, "original": "Como lo son: China, Japon y canada", "editado": "Como son: China, Japón y Canadá", "razon": "La imagen del manuscrito lee 'Como son:' sin 'lo'; el borrador coincide.", "confianza": "alta"},
+        {"pagina": 3, "original": "pasamos meses de entramiento", "editado": "pasamos meses de entrenamiento", "razon": "El autor omitió la sílaba 'ren'; intención inequívoca por el contexto (el poema trata del entrenamiento).", "confianza": "alta"},
+        {"pagina": 3, "original": "Para dirigis con eficiencia", "editado": "Para dirigir con eficiencia", "razon": "La imagen del manuscrito lee 'dirigir'; error de la extracción literal.", "confianza": "alta"},
+        {"pagina": 3, "original": "y equipos mas selectuos", "editado": "y equipos más selectuos", "razon": "Palabra no estándar; el manuscrito y el borrador leen claramente 'selectuos' (¿'selectos'? ¿'selectivos'?). Se conserva la palabra original del autor; pendiente confirmar con Ramón.", "confianza": "revisar"},
+        {"pagina": 3, "original": "Y evitar paradas noportunas", "editado": "Y evitar paradas inoportunas", "razon": "La imagen del manuscrito lee 'inoportunas'; contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 4, "original": "Se octubo informacion, de la experiencia de otros empresas", "editado": "Se obtuvo información, de la experiencia de otras empresas", "razon": "Grafía del autor 'octubo' por 'obtuvo' (contexto inequívoco); la imagen lee 'otras empresas'.", "confianza": "alta"},
+        {"pagina": 4, "original": "y evitas paradas sorpresa", "editado": "y evitar paradas sorpresa", "razon": "Contexto inequívoco (infinitivo coordinado con 'crear'); el borrador coincide.", "confianza": "alta"},
+        {"pagina": 4, "original": "regresar a nucitia expresa, desperes de aquello Travesia / Me asignoron la torera, del simforme despectivo / allí hicinnos los sugerencia, a la gerencid de Trawlogía / ... poras mantenimiento Predictivo", "editado": "Al regresar a nuestra empresa, después de aquella Travesía / Me asignaron la tarea, del informe respectivo / Y allí hicimos la sugerencia, a la gerencia de Tecnología / De implementar los equipos, para el mantenimiento Predictivo", "razon": "La extracción literal de la estrofa VIII salió muy corrupta; se transcribió directamente de la imagen del manuscrito (pag_4_img_1.jpeg), cuya letra cursiva es legible y coincide con el borrador.", "confianza": "alta"},
+        {"pagina": 4, "original": "La unidad ya mencionoda, Loque nos deso conformes ... la empresa de la nocon", "editado": "La unidad ya mencionada, lo que nos dejó conformes ... la empresa de la nación", "razon": "Lectura directa de la imagen del manuscrito ('mencionada', 'dejó', 'nación'); errores de la extracción literal.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "cruce-al-meridiano-de-greenwich",
+      "titulo": "Cruce al meridiano de Greenwich",
+      "titulo_original": "CRUCE AL MERIDIANO DE GREENWICH",
+      "epigrafe": "Viaje digno de recordar",
+      "paginas_pdf": [5, 6],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "En un viaje al exterior, con el fin de entrenamiento",
+            "Y un memorable vuelo, entre Japón y Canadá",
+            "Hicimos escala en ALASKA, y aprovechando el momento",
+            "Nos bajamos del avión, para pasear la ciudad"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Después de pasear un poco, empezamos a notar",
+            "Que para seguir caminando, se requería un buen abrigo",
+            "Por la intensidad del frío, y poderlo soportar",
+            "Pues estábamos en lo más alto, de nuestro planeta amigo."
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Al regresar al avión, y al poco tiempo despegar",
+            "De pronto sonó el parlante, y habló el capitán Félix:",
+            "Perdonen que los moleste, pero les quiero comunicar",
+            "Que ya vamos a cruzar, el \"MERIDIANO DE GREENWICH\""
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "El MERIDIANO DE GREENWICH, es una línea imaginaria",
+            "Y que divide la tierra, en hemisferios oriental y occidental",
+            "Su importancia radica, en la adopción de husos horarios",
+            "Que se adoptó como referencia, en conferencia internacional"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Su nombre se debe a que atraviesa, una localidad de Inglaterra",
+            "Cuyo nombre es el de \"GREENWICH\", donde está el observatorio",
+            "Y que une los dos polos, de nuestro planeta tierra",
+            "Y la divide muy bien, en los dos conocidos hemisferios"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Y luego al continuar, nos dice un poco más pausado:",
+            "Al pasar la aeromoza, un diploma les entregará",
+            "Que les acreditará, como personas privilegiadas",
+            "Por haber cruzado el arco, que indica las horas de su cotidianidad"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Espero que lo conserven, como regalo inesperado",
+            "De este memorable viaje, algo como para recordar",
+            "Que lo muestren a sus hijos, y les quede como Legado",
+            "Y sepan que con los viajes, lo lejano no es difícil acercar"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "La razón de este poema, es para dejar por escrito",
+            "Que sobrevolamos el polo norte, y cruzamos el meridiano",
+            "Algo para mí novedoso, y también algo inaudito",
+            "Que no estaba en los planes, por ser algo muy lejano"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Morón, 11-12-71",
+      "notas": [
+        {"pagina": 5, "original": "En un viaje of exterior", "editado": "En un viaje al exterior", "razon": "La imagen del manuscrito lee 'al exterior'; error de la extracción literal.", "confianza": "alta"},
+        {"pagina": 5, "original": "empezamos a notas", "editado": "empezamos a notar", "razon": "La imagen lee 'notar'; rima con 'soportar'.", "confianza": "alta"},
+        {"pagina": 5, "original": "Por La intensidad deffrio", "editado": "Por la intensidad del frío", "razon": "Palabras pegadas en la extracción; la imagen lee 'del frio'.", "confianza": "alta"},
+        {"pagina": 5, "original": "yol poco tiempo despegar", "editado": "y al poco tiempo despegar", "razon": "La imagen lee 'y al poco tiempo despegar'.", "confianza": "alta"},
+        {"pagina": 5, "original": "ef \"HERIDIAND DE GREENWICH\"", "editado": "el \"MERIDIANO DE GREENWICH\"", "razon": "La imagen lee 'el MERIDIANO DE GREENWICH'; corrupción de OCR.", "confianza": "alta"},
+        {"pagina": 5, "original": "que divide la tierra, en emisferios orientalyoccidental", "editado": "Y que divide la tierra, en hemisferios oriental y occidental", "razon": "La imagen muestra la 'Y' inicial; 'emisferios' es grafía del autor por 'hemisferios' (ortografía estándar, también en estrofa V); palabras pegadas separadas.", "confianza": "alta"},
+        {"pagina": 5, "original": "en la adopcion de usos orarios", "editado": "en la adopción de husos horarios", "razon": "Contexto inequívoco (el meridiano de Greenwich y los husos horarios); grafía del autor sin h.", "confianza": "alta"},
+        {"pagina": 5, "original": "Y que ane los dos polos", "editado": "Y que une los dos polos", "razon": "La imagen lee 'une'; contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 5, "original": "la divide muy bien", "editado": "Y la divide muy bien", "razon": "La imagen muestra la 'Y' inicial omitida en la extracción literal.", "confianza": "alta"},
+        {"pagina": 6, "original": "AP pasar la aeromosa", "editado": "Al pasar la aeromoza", "razon": "La imagen lee 'Al pasar la aeromosa'; 'aeromosa' es grafía del autor por 'aeromoza' (ortografía estándar).", "confianza": "alta"},
+        {"pagina": 6, "original": "como personas privilegiadous", "editado": "como personas privilegiadas", "razon": "La imagen lee 'privilegiadas'; corrupción de OCR.", "confianza": "alta"},
+        {"pagina": 6, "original": "lor haber cruzado el arco, que indica los horas de su cotidianidad", "editado": "Por haber cruzado el arco, que indica las horas de su cotidianidad", "razon": "La imagen lee 'Por haber cruzado el arco' y 'las horas'; corrupción de OCR.", "confianza": "alta"},
+        {"pagina": 6, "original": "Qup lo muestren a sus hijos, Ples quede como Legato", "editado": "Que lo muestren a sus hijos, y les quede como Legado", "razon": "La imagen lee 'Que lo muestren a sus hijos, y les quede como Legado'; corrupción de OCR.", "confianza": "alta"},
+        {"pagina": 6, "original": "sepan que con los viajes", "editado": "Y sepan que con los viajes", "razon": "La imagen muestra la 'Y' inicial omitida en la extracción literal.", "confianza": "alta"},
+        {"pagina": 6, "original": "y tambien algo in audito", "editado": "y también algo inaudito", "razon": "Palabra partida en la extracción; la imagen lee 'inaudito'.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [7],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_7_img_1.jpeg",
+      "descripcion": "Fotografía de un grupo de personas en lo que parece ser una iglesia o evento formal. Texto superpuesto: CONCEJO MUNICIPAL Y DIRECCION DE RECURSOS HUMANOS DEL MUNICIPIO CANDELARIA",
+      "asociado_a": "municipio-candelaria",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "municipio-candelaria",
+      "titulo": "Municipio Candelaria",
+      "titulo_original": "MUNICIPIO CANDELARIA",
+      "epigrafe": "Al ser elevado a MUNICIPIO AUTÓNOMO",
+      "paginas_pdf": [8, 9],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Cuando se sube la cuesta, de la \"Loma de Durán\"",
+            "Se va apreciando el paisaje, que adorna el municipio",
+            "Al ver a su capital, y los llanos antes de Monay",
+            "Deleitándonos la belleza, que existe en aquellos sitios"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Cuando se llega a la cima, se aprecia de forma grata",
+            "Mirar cómo se deslizan, los ríos y las quebradas",
+            "Que avanzan en sus canales, como serpientes de plata",
+            "Quedándonos extasiados, en aquel lindo panorama"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Fueron \"INDÍGENAS KUICAS\", los originales de la zona",
+            "Que con orgullo hoy se llama, Municipio Candelaria",
+            "Los cerros que lo rodean, a su capital coronan",
+            "Y la sociedad que le da vida, es cordial y solidaria"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "El espacio que hoy ocupa, ha sido bien conformado",
+            "Con siete bellas Parroquias, en áreas muy competentes",
+            "Tres están en las llanuras, con ríos y climas templados",
+            "Y cuatro en las alturas, con brisas y frescos ambientes"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "La mayoría de su gente, son unos guerreros del campo",
+            "Que a diario se dirigen, a cumplir con sus faenas",
+            "Bregando el día con la tierra, donde es poco el descanso",
+            "Con el arado o tractor, y el surco dejando huella"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "La fábrica de Cemento, y abundancia de materia prima",
+            "Las fincas de Caña de azúcar, y las de café y ganado",
+            "Son su principal aval, al ser región productiva",
+            "Con queseras en producción, y productos exportados"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "En Chejendé, su capital, han nacido compositores",
+            "También le han escrito Libros, de historia y poesías",
+            "Se le han escrito poemas, resaltando sus valores",
+            "Y han premiado poetas, que hoy se tienen de guías"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "En el municipio se mantiene, la tradición y la fe",
+            "Con el día de la Candelaria, y la pasión de Jesucristo",
+            "La Procesión a San Isidro, y también la de San José",
+            "El bello canto a la cruz, y el velorio a San Benito."
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Chejendé, 22-02-2000",
+      "notas": [
+        {"pagina": 8, "original": "Delertandonos la belleza", "editado": "Deleitándonos la belleza", "razon": "La imagen del manuscrito lee 'Deleitandonos'; corrupción de OCR.", "confianza": "alta"},
+        {"pagina": 8, "original": "los rios y las quebrados", "editado": "los ríos y las quebradas", "razon": "La imagen lee 'las quebradas'; concordancia inequívoca.", "confianza": "alta"},
+        {"pagina": 8, "original": "INDIGENAS KUCAS", "editado": "INDÍGENAS KUICAS", "razon": "La imagen del manuscrito (pag_8_img_1.jpeg) lee claramente 'KUICAS'; los kuicas (cuicas) son la etnia indígena histórica de la zona de Trujillo, Venezuela.", "confianza": "alta"},
+        {"pagina": 8, "original": "la sociedad quele dá vida", "editado": "Y la sociedad que le da vida", "razon": "La imagen muestra la 'Y' inicial omitida en la extracción literal; 'quele' es palabra pegada.", "confianza": "alta"},
+        {"pagina": 8, "original": "Tres estan en los Lanceras", "editado": "Tres están en las llanuras", "razon": "La imagen del manuscrito lee 'en las Llanuras'; corrupción de OCR. Coincide con el sentido (tres parroquias en las llanuras, cuatro en las alturas).", "confianza": "alta"},
+        {"pagina": 8, "original": "Y La mayoria de su gente", "editado": "La mayoría de su gente", "razon": "La imagen del manuscrito no trae 'Y' inicial en este verso; la 'Y' fue añadida por la extracción literal.", "confianza": "alta"},
+        {"pagina": 8, "original": "Con el asado o tractor", "editado": "Con el arado o tractor", "razon": "Contexto agrícola inequívoco ('el surco dejando huella'); el borrador lee 'arado'.", "confianza": "alta"},
+        {"pagina": 9, "original": "yabundancia de materia prima", "editado": "y abundancia de materia prima", "razon": "Separación de palabras pegadas, caso citado en los criterios.", "confianza": "alta"},
+        {"pagina": 9, "original": "Las fineas de Caña de azucar, y las de café y ganodo", "editado": "Las fincas de Caña de azúcar, y las de café y ganado", "razon": "La imagen lee 'fincas' y 'ganado'; corrupciones de OCR.", "confianza": "alta"},
+        {"pagina": 9, "original": "Con queseros en produccions", "editado": "Con queseras en producción", "razon": "La imagen del manuscrito lee 'queseras en produccion'.", "confianza": "alta"},
+        {"pagina": 9, "original": "resaptando sus valores", "editado": "resaltando sus valores", "razon": "La imagen lee 'resaltando'; contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 9, "original": "y tambien la de Santose", "editado": "y también la de San José", "razon": "La imagen del manuscrito lee 'la de San José'; rima con 'fé' de la primera línea de la estrofa.", "confianza": "alta"},
+        {"pagina": 9, "original": "EP bello Canto ala cruz, el velorio a San Benito.", "editado": "El bello canto a la cruz, y el velorio a San Benito.", "razon": "La imagen lee 'El bello canto a la cruz, y el velorio a san Benito.'; la 'y' fue omitida por la extracción literal.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "pagina_blanca",
+      "paginas_pdf": [10]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [11],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_11_img_1.jpeg",
+      "descripcion": "Fotografía de un grupo de personas sentadas en una mesa larga de madera en un exterior",
+      "asociado_a": "crisis-y-migracion-venezolana",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [12],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_12_img_1.jpeg",
+      "descripcion": "Collage de fotos de migrantes caminando por trochas. Texto: Esta foto del pasado 19 de septiembre muestra a migrantes venezolanos ingresando a Colombia por trochas ilegales en la frontera común. El cierre fronterizo obligó a las personas a cruzar a pie.",
+      "asociado_a": "crisis-y-migracion-venezolana",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "crisis-y-migracion-venezolana",
+      "titulo": "Crisis y migración venezolana",
+      "titulo_original": "CRISIS Y MIGRACION VENEZOLANA",
+      "epigrafe": "En honor al sufrimiento de un Pueblo",
+      "paginas_pdf": [13, 14],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "En el vaivén de la vida, que los años nos permiten",
+            "No sabemos con certeza, dónde parará el trajín",
+            "Si salimos de nuestra tierra, por cosas que no se resisten",
+            "Nos volvemos hoja seca, que abandona su Jardín"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Los migrantes en el mundo, tiene siglos de vigencia",
+            "Y la mayoría han sido, por guerra entre países",
+            "Sin embargo en Venezuela, y sin haber ninguna guerra",
+            "Migraron miles de familia, dejando atrás sus raíces"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "La migración Venezolana, se originó por una crisis",
+            "Que azotó el país entero, por sanciones y el bloqueo",
+            "Que impuso los Estados Unidos, en unión con otros países",
+            "Y luego decirle al mundo, que era culpa del gobierno"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "La migración puede ser, obligada o por voluntad",
+            "Y cualquiera sea la razón, la vida cambia de rumbo",
+            "Al encontrar las dificultades, propias de la realidad",
+            "Las tiene que superar, y adaptarse a su nuevo mundo"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Cuando se deja el país, se debe Seleccionar el destino",
+            "Y Comprender muy bien, que el amigo está en la cartera",
+            "Que el círculo donde se formó, quedó atrás y en el olvido",
+            "Apreciando lo que encuentre, sin llorar por lo que quisiera"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Ser migrante sin destino fijo, ni un respaldo monetario",
+            "Es lo peor que le pasa, a un ciudadano en el mundo",
+            "Pues llegar a cualquier lugar, sin garantía de un salario",
+            "Sólo puede ser comparable, a un indigente sin rumbo"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Para saber lo que sufre, un migrante en su destierro",
+            "Hay que mirarlo de cerca, o vivirlo en carne propia",
+            "Por eso quiero escribirlo, y que permanezca en el recuerdo",
+            "Para que no se sufra de nuevo, situación tan desastrosa"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Nunca antes Venezuela, había sufrido una arremetida",
+            "Tan cruel y tan despiadada, que causó grandes dolores",
+            "Originando una crisis, en especial a los adultos mayores",
+            "Por querer cambiar un gobierno, elegido en elecciones"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Por las criminales sanciones, salen preguntas al aire:",
+            "¿Por qué los Estados Unidos, no respetan la soberanía?",
+            "¿Por qué la Unión Europea, no respeta normas internacionales?",
+            "¿Será que los países desarrollados, tienen derecho a la alevosía?"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Venezuela busca su rumbo, con propio esfuerzo y tecnología",
+            "O los países desarrollados, nos la quitan de las manos",
+            "Cuidemos nuestros recursos, que nos quedan todavía",
+            "Y busquemos el desarrollo, con nuestros recursos humanos"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito, 22-05-2021",
+      "notas": [
+        {"pagina": 13, "original": "donde parará el trasin", "editado": "dónde parará el trajín", "razon": "Grafía del autor 'trasin' por 'trajín' (mismo patrón que 'trabasando' → 'trabajando'); mantiene la rima con 'Jardín'. Confirmar con el autor si prefiere su forma 'trasín'.", "confianza": "media"},
+        {"pagina": 13, "original": "Nos volvemos hosa seca", "editado": "Nos volvemos hoja seca", "razon": "Contexto inequívoco ('hoja seca que abandona su Jardín'); el borrador coincide.", "confianza": "alta"},
+        {"pagina": 13, "original": "Que impuso las estados unidos", "editado": "Que impuso los Estados Unidos", "razon": "Error de trazo ('las' por 'los'); mayúsculas de nombre propio normalizadas.", "confianza": "alta"},
+        {"pagina": 13, "original": "Los migrantes en el mundo, tiene siglos de vigencia", "editado": "Los migrantes en el mundo, tiene siglos de vigencia", "razon": "Se conserva la concordancia original del autor ('tiene'); no es errata de trazo sino su sintaxis.", "confianza": "alta"},
+        {"pagina": 14, "original": "Por eso quieso escribirlo", "editado": "Por eso quiero escribirlo", "razon": "Errata de trazo; contexto inequívoco.", "confianza": "alta"},
+        {"pagina": 14, "original": "Tan cruel y tan despada", "editado": "Tan cruel y tan despiadada", "razon": "Contexto inequívoco (misma fórmula que en pág. 1: 'tan cruel como despiadado'); el borrador coincide.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [15],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_15_img_1.jpeg",
+      "descripcion": "Recortes de prensa sobre la migración. Texto: Me robaron, vi gente morirse, niños perdidos y hombres armados que violaban mujeres. PABLO, migrante ecuatoriano. Abajo: Foto de un campamento de refugiados con carpas de lona.",
+      "asociado_a": "crisis-y-migracion-venezolana",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "poema",
+      "id": "mi-primer-cumpleanos-en-el-exterior",
+      "titulo": "Mi primer cumpleaños en el exterior",
+      "titulo_original": "MI PRIMER CUMPLEAÑOS EN EL EXTERIOR",
+      "epigrafe": null,
+      "paginas_pdf": [16, 17],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Contemplando y disfrutando, un amanecer en Guayaquil",
+            "Cumplí con alegría, setenta y nueve primaveras",
+            "Con el vigor y la energía, de una etapa juvenil",
+            "Sintiendo gran deseo, de una noche parrandera"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Cuando se cumple y se disfruta, de vida un año más",
+            "Del creador se debe estar, grandemente agradecido",
+            "Pues es quien lo permite, con toda su bondad",
+            "Que luchemos siempre, hasta lograr lo requerido"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Hermoso es vivir bien, y tener a quien querer",
+            "Muchas veces con esfuerzo, sin llegar al sacrificio",
+            "Porque el humano se forma, para que logre vencer",
+            "Los entuertos que aparezcan, y estorban en su oficio"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Cuando el hombre en su visión, avizora tempestades",
+            "Se prepara para enfrentar, con valor lo que le viene",
+            "Con la fuerza y energía, la decisión y el coraje",
+            "Que Dios le ha concedido, y por formación la obtiene"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Pensativo y lejos de mi patria, que siempre ha sido amada",
+            "Los recuerdos del pasado, con nostalgia aparecieron",
+            "Pero las hijas como perlas, de las bellas cultivadas",
+            "La tristeza aparecida, con amor la disiparon"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Pero lo mejor del año, ya se había cumplido",
+            "Y de verdad no se puede, con nada comparar",
+            "Ya que fue un ángel, que llegó a nuestro nido",
+            "Y fue la bella \"ALANA\", que nos vino a acompañar"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Cuando Dios nos bendice, y nos envía un nuevo ser",
+            "Nos recuerda con cariño, el milagro que es la vida",
+            "Celebrar con entusiasmo, sin que olvidemos el deber",
+            "Que la lucha en donde sea, y debe de ser compartida"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Así pues, como un amigo, también paisano y compañero",
+            "Como el esposo y padre, el abuelo y también suegro",
+            "Gracias a todos les doy, por el momento tan ameno",
+            "Con este alegre \"Cumple\", festejado tan lejos de mi pueblo"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil, 22-02-2020",
+      "notas": [
+        {"pagina": 17, "original": "y debe de ser compartido", "editado": "y debe de ser compartida", "razon": "El referente es 'la lucha' y la rima de la estrofa es vida/compartida; el borrador (transcripción humana del manuscrito) lee 'compartida'. Confirmar con el manuscrito.", "confianza": "media"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "la-mujer-y-su-don-de-ser-madre",
+      "titulo": "La mujer y su \"DON\" de ser madre",
+      "titulo_original": "LA MUJER Y SU \"DON\" DE SER MADRE",
+      "epigrafe": "El manantial de amor que son las madres",
+      "paginas_pdf": [18, 19],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Cuando Dios decidió, Crear el universo",
+            "Decidió también, Crear a la mujer",
+            "Empleando para ella, lo mejor de su intelecto",
+            "Para dar a los humanos, el amor y el placer"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Cuando una mujer, en madre se convierte",
+            "Adquiere ese \"DON\", que dios le ha dado",
+            "De crear y traer al mundo un ser viviente",
+            "Para formar la familia, que es el núcleo más sagrado"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Al nacer el hijo, sus brazos lo reciben",
+            "Con su pecho le da vida, y también su fortaleza",
+            "Si cuando adulto se aleja, con un beso lo despide",
+            "Con un abrazo lo recibe, cuando al Hogar regresa"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Cuando en la vida se desea, un abrazo honesto y sincero",
+            "Que no tenga para nada, el sabor a hipocresía",
+            "Busque el cariño de su madre, que te lo da con un te quiero",
+            "Que te lo da con afecto, con amor y un desborde de alegría"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "A la madre dale amor, y compasión en tu mirada",
+            "No le causes esa angustia, que le origina el estrés y dan las penas",
+            "Cáusale alegría de vivir, que se sienta por ti amada",
+            "Conténtala con rosas, con malovares y azucenas"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "La madre en tu vida, es un manantial de amor",
+            "Que por sus hijos, no le importa ningún sacrificio",
+            "Merece que se le haga, una estatua en su honor",
+            "Y un arco de rosas rojas, que el olor llegue al infinito"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil, 10-05-2020",
+      "notas": [
+        {"pagina": 18, "original": "Contentalo con rosas", "editado": "Conténtala con rosas", "razon": "El referente de toda la estrofa es la madre ('que se sienta por ti amada'); el borrador lee 'Contentala'. Probable errata de trazo.", "confianza": "media"},
+        {"pagina": 18, "original": "con malovares y azucenas", "editado": "con malovares y azucenas", "razon": "Palabra no identificada en ambas fuentes ('malovares'); podría ser 'malvares' (campos de malvas) o el nombre popular de una flor. Se conserva tal cual; pendiente confirmar con el autor.", "confianza": "revisar"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [19],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_19_img_1.jpeg",
+      "descripcion": "Fotografía de una mujer cargando a un bebé en un portabebés (al pie de la última estrofa del poema)",
+      "asociado_a": "la-mujer-y-su-don-de-ser-madre",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [20],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_20_img_1.jpeg",
+      "descripcion": "Collage de ilustraciones y fotos sobre la maternidad, el cuidado de niños y la lectura en familia",
+      "asociado_a": "la-mujer-y-su-don-de-ser-madre",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "poema",
+      "id": "pandemia-coronavirus-i",
+      "titulo": "Pandemia coronavirus I (COVID-19)",
+      "titulo_original": "PANDEMIA CORONAVIRUZ I (COVID-19)",
+      "epigrafe": "Aparición del virus - primeros contagios - Pánico",
+      "paginas_pdf": [21, 22],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "En el año dos mil veinte, todo comenzó normal",
+            "La humanidad como siempre, en su oficio se afanaba",
+            "Y de pronto en el ambiente, apareció algo inusual",
+            "Que sin razón aparente, a la gente enfermaba"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Las personas sin control, llenaban los hospitales",
+            "Con quebrantos de salud, sin saber qué los causaba",
+            "Los médicos preocupados, sin poder curar los males",
+            "Hacían grandes esfuerzos, pero nada resultaba"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Sin que hubiese un aliciente, ni medicina apropiada",
+            "Los pacientes se agravaban, llegando hasta la agonía",
+            "Los familiares lloraban, la sanidad alarmada",
+            "No hallaban la solución, y los pacientes morían"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Pasadas unas semanas, pregonaban la información",
+            "\"Es un virus, es un virus\", grita alguien despavorido",
+            "Los médicos recomiendan, tener mucha precaución",
+            "Hasta ahora no hay remedio, su nombre es \"coronavirus\""
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Los contagiados aumentan, de manera exponencial",
+            "Las muertes también aumentan, sin nada que lo prevenga",
+            "El contagio se convierte, \"en Pandemia universal\"",
+            "La humanidad llora y sufre, encontrándose indefensa."
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Ante tal incertidumbre, y un inmenso desconcierto",
+            "El pánico aparece, y los comentarios aumentan",
+            "Sin medicina apropiada, y sin diagnóstico cierto",
+            "Sólo nos queda rezar, y pedir a dios clemencia"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "La sociedad en desespero, y el mundo en convulsión",
+            "Ni Gobiernos ni hospitales, dan respuesta razonable",
+            "Sólo se oye un comentario: \"pal virus no hay solución\"",
+            "Así la gente especula, comentando lo inimaginable"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "\"Es un castigo de dios, dicen algunos creyentes\"",
+            "Ya que la moral y la fe, en la gente se ha perdido",
+            "Hay abusos en el sexo, las drogas y el aguardiente",
+            "Avaricia y corrupción, es un mundo corrompido"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Otros dicen que fue creado, de manera intencional",
+            "Por la élite del mundo, que controla las finanzas",
+            "Ya que estiman que en el orbe, hay exceso poblacional",
+            "Y se ven amenazados, en su estatus y su bonanza"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Otros dicen que fue un escape, de manera accidental",
+            "Al fabricar un producto, para una futura guerra",
+            "Y al querer hacer la prueba, de la efectividad mortal",
+            "Un escape del producto, fue la causa de la pandemia"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil, 22-12-2021",
+      "notas": [
+        {"pagina": 21, "original": "coronaviruz / viruz", "editado": "coronavirus / virus", "razon": "El autor alterna las grafías 'viruz' y 'virus' (en pág. 25 escribe 'el virus inclemente'); se normaliza a la ortografía estándar en el texto editado y se conserva 'CORONAVIRUZ' en titulo_original. Se conserva intacta la forma coloquial 'pal' en la cita popular. Confirmar con el autor si prefiere mantener 'viruz'.", "confianza": "media"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [23],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_23_img_1.jpeg",
+      "descripcion": "Ilustración de una sala de urgencias de hospital con preguntas numeradas: 1. ¿Tiene Dios la culpa de nuestro sufrimiento? 2. ¿Tenemos los seres humanos la culpa de nuestro sufrimiento? 3. ¿Por qué sufren las personas buenas? 4. ¿Nos creó Dios para sufrir? 5. ¿Dejaremos de sufrir algún día?",
+      "asociado_a": "pandemia-coronavirus-i",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [24],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_24_img_1.jpeg",
+      "descripcion": "Recorte de prensa con infografía. Título: COVID: COMPARATIVOS NACIONALES 2020-2021. Muestra datos de población de Ecuador (12'689.206) y gráficos de barras sobre número de casos y muertes en exceso",
+      "asociado_a": "pandemia-coronavirus-ii",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "pandemia-coronavirus-ii",
+      "titulo": "Pandemia coronavirus II (COVID-19)",
+      "titulo_original": "PANDEMIA CORONAVIRUZ II (COVID-19)",
+      "epigrafe": "Contagios en aumento - investigación y muertes",
+      "paginas_pdf": [25, 26],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Ante la falta de medicinas, para el mal del coronavirus",
+            "Que mantiene a la sociedad, en incertidumbre total",
+            "Nos obliga a exigir, más investigación sobre dicho virus",
+            "Para encontrar el remedio, y así terminar con el criminal"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Algunos gritan con fuerza, expresando cierta ira",
+            "Que el desconocido virus, del murciélago proviene",
+            "Asegurando que todo, tuvo su origen en China",
+            "Pues allá y que se los comen, sin saber lo que contienen"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Mientras tanto a los contagios, se les cuenta por millones",
+            "Y los muertos que resultan, son centenares de miles",
+            "Siendo la gran mayoría, en los adultos mayores",
+            "Salvándose los encerrados, que no quieren ni que los miren"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "El tiempo avanza, muertes aumentan y el virus inclemente",
+            "La mundial de la salud, sólo dice a cada momento",
+            "Sólo tú podrás salvarte, cumpliendo con lo siguiente:",
+            "Mascarilla, encierro, y un buen distanciamiento"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Cerca de un año llevamos, sufriendo de la pandemia",
+            "No entendemos y mucho menos, nos explica la razón",
+            "Que científicos notables, de la industria y la academia",
+            "No hayan podido encontrar, la esperada solución"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "La \"ONU\" que lideriza, a las naciones del mundo",
+            "Ya han debido de convocar, con urgencia a los gobiernos",
+            "Para que unidos y sin ego, no descansen ni un segundo",
+            "Hasta vencer a este virus, que nos tiene en este infierno"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Así mismo la \"OMS\", que dirige la salud mundial",
+            "Que declare en emergencia, la salud en el planeta",
+            "Y que los países juntos, establezcan como prioridad",
+            "Salvar a la humanidad, y que sea la única meta"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Ya los muertos en el mundo, superan los cuatro millones",
+            "La vacuna no se logra, y ningún remedio tampoco",
+            "Si la mayoría que muere, son las personas más pobres",
+            "Para América Latina, el optimismo es muy poco."
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil, 22-12-2021",
+      "notas": [
+        {"pagina": 25, "original": "coronaviruz / viruz", "editado": "coronavirus / virus", "razon": "Normalización ortográfica; el propio autor escribe 'el virus inclemente' en la estrofa IV. Se conserva 'CORONAVIRUZ' en titulo_original. Se conserva la voz del autor 'lideriza' (estrofa VI) y el giro coloquial venezolano 'y que se los comen' (estrofa II).", "confianza": "media"},
+        {"pagina": 26, "original": "Para que unidos y sin egoismo descansen ni un segundo", "editado": "Para que unidos y sin ego, no descansen ni un segundo", "razon": "La imagen del manuscrito (pag_26_img_1.jpeg) lee claramente 'y sin ego, no descansen ni un segundo'; la extracción literal fundió 'ego, no' en 'egoismo' y perdió la negación. El borrador coincide con la imagen.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "pandemia-coronavirus-iii",
+      "titulo": "Pandemia coronavirus III (COVID-19)",
+      "titulo_original": "PANDEMIA CORONAVIRUZ III (COVID-19)",
+      "epigrafe": "Investigación - Fabricación y distribución de vacunas",
+      "paginas_pdf": [27, 28],
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Durante el primer semestre, del año dos mil veintiuno",
+            "Varias marcas de vacunas, se empezaron a probar",
+            "Con alegría y optimismo, esperaba todo el mundo",
+            "Que salieran eficientes, para el virus erradicar"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "La codiciada inyección, se fabricaba en varios países",
+            "En unos por el gobierno, en otros por la empresa privada",
+            "La población en general, aplaudía con alegría y felices",
+            "Dando gracias a la ciencia, por la investigación realizada"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Entre pruebas y contagios, muertes y cierta emoción",
+            "La vacuna fue aprobada, y el resultado parcial",
+            "Pero en vez de unir esfuerzos, pa' mejorar la inyección",
+            "Entre fábricas empezó, la competencia desleal"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "A pesar de los contratiempos, es plausible lo que se hacía",
+            "De haber logrado el remedio, para el virus desconocido",
+            "Pero si no llega al pueblo, que es donde está la agonía",
+            "De nada sirve el esfuerzo, y no se hace lo debido"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Los países desarrollados, controlan la total producción",
+            "Cada uno por su lado, según sus propios intereses",
+            "Sin ver que es de vida o muerte, la justa distribución",
+            "Se observa que hay preferencia, al priorizar los pacientes"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Sin ser crítica malsa, es bueno decirle al mundo",
+            "Que en una crisis global, donde mueren por millones",
+            "Gobiernos deben de ser solidarios, sin dudarlo un segundo",
+            "Pues salvar vidas humanas, es un deber que se impone"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Por lo observado hasta ahora, la distribución de vacunas",
+            "Se nota que hay deficiencia, o falta de voluntad",
+            "Pues llegan pocas o no llegan, donde no hay riqueza alguna",
+            "Sin importar la tragedia, en que está la humanidad"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Terminando este poema, y también el año dos mil veintiuno",
+            "Se renueva el comentario, que entretiene a mucha gente",
+            "Que las élites del dinero, que dominan este mundo",
+            "Son responsables del virus, al crearlo artificialmente"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Pues es mucha casualidad, que al disminuir los difuntos",
+            "Aparecen nuevos contagios, consecuencia de otra variante",
+            "Y en el tiempo de dos años, no ha dicho científico alguno",
+            "De dónde salió dicho virus, ni lo han curado pa' siempre"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil, 22-02-2022",
+      "notas": [
+        {"pagina": 27, "original": "coronaviruz / viruz", "editado": "coronavirus / virus", "razon": "Normalización ortográfica; se conserva 'CORONAVIRUZ' en titulo_original y la forma coloquial pa' en los versos.", "confianza": "media"},
+        {"pagina": 28, "original": "Sin ser crítica melosa (literal)", "editado": "Sin ser crítica malsa", "razon": "La extracción literal leyó 'melosa', pero la imagen del manuscrito (pag_28_img_1.jpeg) y el borrador leen 'malsa'. Se conserva la palabra del manuscrito; posible intención 'malsana'. Pendiente confirmar con el autor.", "confianza": "revisar"},
+        {"pagina": 28, "original": "Gobiernos deben ser solidarios", "editado": "Gobiernos deben de ser solidarios", "razon": "El manuscrito lee 'deben deser solidarios' (= deben de ser); la extracción literal omitió el 'de'. Es además la construcción habitual del autor ('debe de ser compartida', 'debe de aprender').", "confianza": "media"},
+        {"pagina": 28, "original": "(verso omitido en la extracción literal)", "editado": "Pues es mucha casualidad, que al disminuir los difuntos", "razon": "La estrofa IX tiene cuatro versos en el manuscrito (pag_28_img_1.jpeg); la extracción literal omitió el primero. Se restituye para no perder contenido (Regla de Oro). El borrador también lo registra.", "confianza": "alta"},
+        {"pagina": 28, "original": "Guayaquil 22-01-2.022", "editado": "Guayaquil, 22-02-2022", "razon": "La imagen del manuscrito lee '22-02-2.022'; la extracción literal leyó '22-01'. El borrador coincide con la imagen.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [29],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_29_img_1.jpeg",
+      "descripcion": "Recorte de prensa. Título: \"Si vuelve una pandemia, nos ocurrirá lo mismo\". Foto de Ximena Garzón, médica y exministra de Salud de Ecuador",
+      "asociado_a": "pandemia-coronavirus-iii",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [30],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_30_img_1.jpeg",
+      "descripcion": "Recorte de prensa. Título: Origen de la pandemia, el misterio tras cinco años. Wuhan, la ciudad donde inició la covid, retomó hace mucho su curso. El mundo aún reclama a China más información. Foto del mercado de Huanan sellado",
+      "asociado_a": "pandemia-coronavirus-iii",
+      "posicion": "despues"
+    }
+  ]
+}

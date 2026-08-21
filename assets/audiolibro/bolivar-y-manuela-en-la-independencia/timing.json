@@ -1,0 +1,102 @@
+{
+ "id": "bolivar-y-manuela-en-la-independencia",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 317.62,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.98
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 3.98,
+   "fin": 19.86
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 20.41,
+   "fin": 37.21
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 37.76,
+   "fin": 56.29
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.84,
+   "fin": 74.65
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 75.2,
+   "fin": 92.38
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 92.93,
+   "fin": 110.07
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 110.62,
+   "fin": 129.08
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 129.63,
+   "fin": 146.43
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 146.98,
+   "fin": 166.13
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 166.68,
+   "fin": 184.97
+  },
+  {
+   "seg": "estrofa-XI",
+   "inicio": 185.52,
+   "fin": 205.39
+  },
+  {
+   "seg": "estrofa-XII",
+   "inicio": 205.94,
+   "fin": 223.1
+  },
+  {
+   "seg": "estrofa-XIII",
+   "inicio": 223.65,
+   "fin": 240.54
+  },
+  {
+   "seg": "estrofa-XIV",
+   "inicio": 241.09,
+   "fin": 258.69
+  },
+  {
+   "seg": "estrofa-XV",
+   "inicio": 259.24,
+   "fin": 277.93
+  },
+  {
+   "seg": "estrofa-XVI",
+   "inicio": 278.48,
+   "fin": 295.14
+  },
+  {
+   "seg": "estrofa-XVII",
+   "inicio": 295.69,
+   "fin": 312.44
+  },
+  {
+   "seg": "cierre",
+   "inicio": 312.99,
+   "fin": 317.62
+  }
+ ]
+}

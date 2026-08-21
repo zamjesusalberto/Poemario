@@ -1,0 +1,67 @@
+{
+ "id": "la-vida-etapas-y-vivencias",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 175.0,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.93
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 3.93,
+   "fin": 20.08
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 20.63,
+   "fin": 35.46
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 36.01,
+   "fin": 52.33
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 52.88,
+   "fin": 69.35
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 69.9,
+   "fin": 85.52
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 86.07,
+   "fin": 102.17
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 102.72,
+   "fin": 118.85
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 119.4,
+   "fin": 136.63
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 137.18,
+   "fin": 152.42
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 152.97,
+   "fin": 169.2
+  },
+  {
+   "seg": "cierre",
+   "inicio": 169.75,
+   "fin": 175.0
+  }
+ ]
+}

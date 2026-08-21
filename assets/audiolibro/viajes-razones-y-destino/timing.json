@@ -1,0 +1,62 @@
+{
+ "id": "viajes-razones-y-destino",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 155.37,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.93
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 3.93,
+   "fin": 19.82
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 20.37,
+   "fin": 35.82
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 36.37,
+   "fin": 52.12
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 52.67,
+   "fin": 68.36
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 68.91,
+   "fin": 84.25
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 84.8,
+   "fin": 100.16
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 100.71,
+   "fin": 116.24
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 116.79,
+   "fin": 132.7
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 133.25,
+   "fin": 148.68
+  },
+  {
+   "seg": "cierre",
+   "inicio": 149.23,
+   "fin": 155.37
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "miranda-en-los-estados-unidos-y-europa",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 242.17,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.12
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 4.12,
+   "fin": 8.92
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 9.92,
+   "fin": 26.82
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 27.37,
+   "fin": 44.05
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 44.6,
+   "fin": 61.4
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 61.95,
+   "fin": 78.07
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 78.62,
+   "fin": 94.99
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 95.54,
+   "fin": 112.01
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 112.56,
+   "fin": 129.57
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 130.12,
+   "fin": 146.3
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 146.85,
+   "fin": 166.38
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 166.93,
+   "fin": 184.81
+  },
+  {
+   "seg": "estrofa-XI",
+   "inicio": 185.36,
+   "fin": 202.02
+  },
+  {
+   "seg": "estrofa-XII",
+   "inicio": 202.57,
+   "fin": 218.94
+  },
+  {
+   "seg": "estrofa-XIII",
+   "inicio": 219.49,
+   "fin": 235.93
+  },
+  {
+   "seg": "cierre",
+   "inicio": 236.48,
+   "fin": 242.17
+  }
+ ]
+}

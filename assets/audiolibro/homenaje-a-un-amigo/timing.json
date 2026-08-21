@@ -1,0 +1,47 @@
+{
+ "id": "homenaje-a-un-amigo",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 92.16,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.18
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.18,
+   "fin": 5.99
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 6.99,
+   "fin": 22.04
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.59,
+   "fin": 37.61
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 38.16,
+   "fin": 53.81
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 54.36,
+   "fin": 70.37
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 70.92,
+   "fin": 86.64
+  },
+  {
+   "seg": "cierre",
+   "inicio": 87.19,
+   "fin": 92.16
+  }
+ ]
+}

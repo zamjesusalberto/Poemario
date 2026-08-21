@@ -1,0 +1,62 @@
+{
+ "id": "el-silbon-i",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 144.64,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.22
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 4.22,
+   "fin": 6.81
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.81,
+   "fin": 23.67
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 24.22,
+   "fin": 39.77
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 40.32,
+   "fin": 56.48
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 57.03,
+   "fin": 73.03
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 73.58,
+   "fin": 89.5
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.05,
+   "fin": 105.65
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 106.2,
+   "fin": 122.01
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 122.56,
+   "fin": 138.69
+  },
+  {
+   "seg": "cierre",
+   "inicio": 139.24,
+   "fin": 144.64
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "el-ultimo-hielero-del-chimborazo",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 179.77,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.74
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.74,
+   "fin": 9.06
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 10.06,
+   "fin": 24.94
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 25.49,
+   "fin": 41.02
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 41.57,
+   "fin": 58.04
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 58.59,
+   "fin": 74.21
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.76,
+   "fin": 89.93
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.48,
+   "fin": 105.43
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 105.98,
+   "fin": 121.24
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 121.79,
+   "fin": 140.99
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 141.54,
+   "fin": 157.72
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 158.27,
+   "fin": 173.85
+  },
+  {
+   "seg": "cierre",
+   "inicio": 174.4,
+   "fin": 179.77
+  }
+ ]
+}

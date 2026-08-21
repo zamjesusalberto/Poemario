@@ -1,0 +1,62 @@
+{
+ "id": "el-volcan-cotopaxi",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 147.04,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.26
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.26,
+   "fin": 6.52
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.52,
+   "fin": 22.59
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.14,
+   "fin": 38.72
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.27,
+   "fin": 54.8
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 55.35,
+   "fin": 71.74
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 72.29,
+   "fin": 90.05
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.6,
+   "fin": 107.64
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 108.19,
+   "fin": 124.99
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 125.54,
+   "fin": 142.0
+  },
+  {
+   "seg": "cierre",
+   "inicio": 142.55,
+   "fin": 147.04
+  }
+ ]
+}

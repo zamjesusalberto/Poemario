@@ -1,0 +1,72 @@
+{
+ "id": "crisis-y-migracion-venezolana",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 177.95,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.69
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.69,
+   "fin": 6.57
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.57,
+   "fin": 22.98
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.53,
+   "fin": 39.1
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.65,
+   "fin": 55.92
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.47,
+   "fin": 72.0
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 72.55,
+   "fin": 88.58
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 89.13,
+   "fin": 105.12
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 105.67,
+   "fin": 121.34
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 121.89,
+   "fin": 138.45
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 139.0,
+   "fin": 156.06
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 156.61,
+   "fin": 173.01
+  },
+  {
+   "seg": "cierre",
+   "inicio": 173.56,
+   "fin": 177.95
+  }
+ ]
+}

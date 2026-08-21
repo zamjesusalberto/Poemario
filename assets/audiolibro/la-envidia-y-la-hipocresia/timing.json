@@ -1,0 +1,62 @@
+{
+ "id": "la-envidia-y-la-hipocresia",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 152.99,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.52
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.52,
+   "fin": 10.26
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 11.26,
+   "fin": 28.04
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 28.59,
+   "fin": 46.16
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 46.71,
+   "fin": 62.96
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 63.51,
+   "fin": 79.73
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 80.28,
+   "fin": 96.29
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 96.84,
+   "fin": 112.77
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 113.32,
+   "fin": 130.03
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 130.58,
+   "fin": 148.31
+  },
+  {
+   "seg": "cierre",
+   "inicio": 148.86,
+   "fin": 152.99
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "municipio-candelaria",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 140.92,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.26
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.26,
+   "fin": 6.23
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.23,
+   "fin": 22.69
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.24,
+   "fin": 38.62
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.17,
+   "fin": 54.41
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 54.96,
+   "fin": 71.31
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 71.86,
+   "fin": 87.22
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 87.77,
+   "fin": 103.53
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 104.08,
+   "fin": 120.38
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 120.93,
+   "fin": 136.27
+  },
+  {
+   "seg": "cierre",
+   "inicio": 136.82,
+   "fin": 140.92
+  }
+ ]
+}

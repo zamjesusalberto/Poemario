@@ -1,0 +1,67 @@
+{
+ "id": "entrenamiento-en-el-exterior",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 164.03,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.62
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.62,
+   "fin": 5.99
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 6.99,
+   "fin": 23.67
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 24.22,
+   "fin": 40.9
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 41.45,
+   "fin": 56.6
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 57.15,
+   "fin": 73.54
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.09,
+   "fin": 90.19
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.74,
+   "fin": 107.97
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 108.52,
+   "fin": 125.3
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 125.85,
+   "fin": 142.39
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 142.94,
+   "fin": 158.34
+  },
+  {
+   "seg": "cierre",
+   "inicio": 158.89,
+   "fin": 164.03
+  }
+ ]
+}

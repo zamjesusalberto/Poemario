@@ -1,0 +1,67 @@
+{
+ "id": "los-cuarenta-40-anos-de-edad",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 176.04,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.53
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 4.53,
+   "fin": 20.25
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 20.8,
+   "fin": 38.13
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 38.68,
+   "fin": 55.36
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 55.91,
+   "fin": 71.55
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 72.1,
+   "fin": 88.71
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 89.26,
+   "fin": 104.96
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 105.51,
+   "fin": 121.2
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 121.75,
+   "fin": 137.4
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 137.95,
+   "fin": 154.15
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 154.7,
+   "fin": 171.36
+  },
+  {
+   "seg": "cierre",
+   "inicio": 171.91,
+   "fin": 176.04
+  }
+ ]
+}

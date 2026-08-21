@@ -1,0 +1,885 @@
+{
+  "seccion": "poemas_parte_1",
+  "rango_paginas_pdf": [31, 62],
+  "elementos": [
+    {
+      "tipo": "poema",
+      "id": "el-ultimo-hielero-del-chimborazo",
+      "titulo": "El último hielero del Chimborazo",
+      "titulo_original": "EL ULTIMO HIELERO DEL CHIMBORAZO",
+      "epigrafe": "En honor a \"BALTAZAR USHCA\" quien en la tercera edad aún extrae hielo del Chimborazo",
+      "paginas_pdf": [31, 32],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "El volcán el \"CHIMBORAZO\", famoso en el Ecuador",
+          "Ubicado y majestuoso, en el sector de Riobamba",
+          "Tiene historias en su haber, y turismo con fervor",
+          "Que llegan de todas partes, para ver su franja blanca"
+        ]},
+        {"numero": "II", "versos": [
+          "Dista cuatro horas de camino, desde la vía principal",
+          "Por una ruta difícil, por ser una vía rocosa",
+          "A donde todos los días, el hielero Baltazar",
+          "Viaja a sacar cubos de hielo, que luego bodegas negocia"
+        ]},
+        {"numero": "III", "versos": [
+          "A una altura de 4800 mts, está la mina de hielo",
+          "Y en forma rutinaria, con burro y pico al costal",
+          "Sube Baltazar al trabajo, que tiene como desvelo",
+          "Para obtener un salario, con un esfuerzo ejemplar"
+        ]},
+        {"numero": "IV", "versos": [
+          "La boca del famoso volcán, atrae todas las miradas",
+          "Pues el hielo que se forma, en todo su alrededor",
+          "Es una fuente de ingresos, de gente cerca instalada",
+          "Que suben a sacar los cubos, que tienen un gran valor"
+        ]},
+        {"numero": "V", "versos": [
+          "Con estos versos sencillos, es resaltar lo que quiero",
+          "La voluntad del hielero, que está en la tercera edad",
+          "Que de manera incansable y temperatura bajo cero",
+          "Sube a sacar los cubos, para cubrir su necesidad"
+        ]},
+        {"numero": "VI", "versos": [
+          "Se le califica como el último hielero del Chimborazo",
+          "Profesión casi extinta, en este siglo veintiuno",
+          "Que muy pocos hoy admiran, y menos es valorado",
+          "El esfuerzo de Baltazar, un ejemplo como ninguno"
+        ]},
+        {"numero": "VII", "versos": [
+          "Pero toda labor con esfuerzo, así como con constancia",
+          "En el trajinar de la vida, obtiene su recompensa",
+          "Ya la faena de Baltazar, alguien le dio su importancia",
+          "Y fue \"DMYTRO KOMAROV\", trabajador de la prensa"
+        ]},
+        {"numero": "VIII", "versos": [
+          "El señor \"BALTAZAR USHCA\", de 77 años de edad",
+          "Tiene 60 años continuos, en el oficio de hielero",
+          "Ha subido 21.900 veces, a la boca del volcán",
+          "Y ha sacado 216.000 cubos, con una voluntad de hierro"
+        ]},
+        {"numero": "IX", "versos": [
+          "El periodista ucraniano, atraído por aquel trabajo diario",
+          "Buscó a Baltazar Ushca, y le hizo un entrevistazo",
+          "Admirando la labor, de aquel hombre extraordinario",
+          "Y le habló de una \"FÁBRICA DE AGUA\", con hielo del Chimborazo"
+        ]},
+        {"numero": "X", "versos": [
+          "Por eso el volcán famoso, cuyo nombre es el Chimborazo",
+          "Daría la materia prima, para una fábrica de agua",
+          "Así el \"ÚLTIMO HIELERO\", lograría su gran paso",
+          "Como premio a sus esfuerzos, que para la historia quedaba"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 11-07-2.022",
+      "notas": [
+        {"pagina": 31, "original": "BALTAZAR USCHA", "editado": "BALTAZAR USHCA", "razon": "Apellido real del hielero (Ushca); el propio autor lo escribe USHCA en la pág. 32, estrofa VIII. El manuscrito de la pág. 31 trae USCHA.", "confianza": "media"},
+        {"pagina": 31, "original": "en toda su alrededor", "editado": "en todo su alrededor", "razon": "Lectura del manuscrito (pag_31_img_1.jpeg): se lee 'en todo su alrededor'; concordancia mínima sin cambiar palabra alguna.", "confianza": "media"},
+        {"pagina": 32, "original": "Sele califica", "editado": "Se le califica", "razon": "Separación de palabras pegadas, patrón frecuente del autor (cf. 'Sele arrebató').", "confianza": "alta"},
+        {"pagina": 32, "original": "A subido 21.900 veces", "editado": "Ha subido 21.900 veces", "razon": "Ortografía inequívoca: auxiliar 'haber' (ha subido).", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [33],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_33_img_1.jpeg",
+      "descripcion": "Recorte de periódico a color: 'BALTAZAR, EMPRESARIO DE AGUA'. Baltazar Ushca, a los 77 años, extrayendo hielo del Chimborazo con un pico; menciona al presentador ucraniano Dmytro Komarov y la fabricación de agua Baltazar. Nota manuscrita: EL UNIVERSO: 10-07-2.022.",
+      "asociado_a": "el-ultimo-hielero-del-chimborazo",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [34],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_34_img_1.jpeg",
+      "descripcion": "Collage de tres ilustraciones de erupciones volcánicas con el título 'ERUPCIÓN DEL COTOPAXI, SEGÚN IA': un grabado histórico (Ecuador - 1877) y dos representaciones generadas por IA.",
+      "asociado_a": "el-volcan-cotopaxi",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "el-volcan-cotopaxi",
+      "titulo": "El volcán Cotopaxi",
+      "titulo_original": "EL VOLCAN COTOPAXI",
+      "epigrafe": "\"Al coloso volcán más activo del Ecuador\"",
+      "paginas_pdf": [35, 36],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Era un hermoso Domingo Veintisiete de noviembre",
+          "Del año dos mil veintidós, cuando en Quito me encontraba",
+          "Extasiado en los recuerdos, de mi pasado reciente",
+          "Cuando vi caer cenizas, como una lluvia embrujada"
+        ]},
+        {"numero": "II", "versos": [
+          "Eran gotas grisáceas, acompañadas de gases",
+          "Causándome preocupación, al pensar en un accidente",
+          "Pero al mirar el horizonte, y ver una columna gigante",
+          "Me enteré que era un volcán, con emisión imponente"
+        ]},
+        {"numero": "III", "versos": [
+          "A Veces la naturaleza, nos envía las noticias",
+          "De regiones insondables, como el centro de la tierra",
+          "A Través de los volcanes, por ser una vía propicia",
+          "Para entender movimientos, que en la tierra se fomentan"
+        ]},
+        {"numero": "IV", "versos": [
+          "Empezando el año 2023, continuaban las cenizas",
+          "Y los expertos manifiestan, que es fase hidrotermal",
+          "Y eso es algo natural, antes de la fase eruptiva",
+          "Y prevenirse es lo mejor, para enfrentar algo anormal"
+        ]},
+        {"numero": "V", "versos": [
+          "En el Ecuador existen 84 volcanes, definidos y registrados",
+          "Y veintisiete de ellos, son potencialmente activos",
+          "Y el volcán \"COTOPAXI\", en el planeta es considerado",
+          "Como el \"coloso\" del país, y entre todos el más agresivo"
+        ]},
+        {"numero": "VI", "versos": [
+          "El peligro del COTOPAXI, es que cerca tiene la población",
+          "De LATACUNGA y PUERTO NAPO, la del norte y la del Oriente",
+          "Donde llegarían flujos LAHÁRICOS, en caso de una erupción",
+          "Arrastrando y destruyendo todo, lo que cubra la corriente"
+        ]},
+        {"numero": "VII", "versos": [
+          "Para evitar este riesgo, lo apropiado son obras de \"MITIGACIÓN\"",
+          "Para desviar dicho flujo, lo más cercano del volcán",
+          "Y lograr que lodos volcánicos, no le lleguen a la población",
+          "Para salvar la arquitectura, vidas humanas y la animal"
+        ]},
+        {"numero": "VIII", "versos": [
+          "Theofilos Toulperidis, doctor e investigador universitario",
+          "Opina y recomienda, que hacer obras de MITIGACIÓN",
+          "Es lo más recomendable, para evitar que flujos laháricos",
+          "Se expandan y destruyan, totalmente la población"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "QUITO 27-11-2022",
+      "notas": [
+        {"pagina": 35, "original": "Estaciado en los recuerdos", "editado": "Extasiado en los recuerdos", "razon": "Grafía del autor de 'extasiado' (escribe 'extaciados' en pág. 8 del mismo PDF); el contexto lo hace inequívoco.", "confianza": "media"},
+        {"pagina": 35, "original": "antes de la face eruptiva", "editado": "antes de la fase eruptiva", "razon": "Ortografía inequívoca: el propio autor escribe 'fase hidrotermal' en el verso anterior.", "confianza": "alta"},
+        {"pagina": 36, "original": "Donde llegarian flujos LAHARES", "editado": "Donde llegarían flujos LAHÁRICOS", "razon": "El manuscrito (pag_36_img_1.jpeg) muestra 'LAHARI-OS' y el autor usa 'flujos laharicos' en la estrofa VIII; el borrador también lee LAHARICOS.", "confianza": "media"},
+        {"pagina": 36, "original": "no le lleguen la poblacion", "editado": "no le lleguen a la población", "razon": "El manuscrito muestra 'ala poblacion' (palabras pegadas); separación conforme a criterios.", "confianza": "alta"},
+        {"pagina": 36, "original": "Theofilos Toulperidis", "editado": "Theofilos Toulperidis", "razon": "Se conserva la grafía del autor. El vulcanólogo real se llama Theofilos Toulkeridis; decidir con el editor humano si se corrige el apellido.", "confianza": "revisar"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "la-chilintosa-y-la-virgen-del-volcan",
+      "titulo": "La Chilintosa y la Virgen del Volcán",
+      "titulo_original": "LA CHILINTOSA Y LA VIRGEN DEL VOLCAN",
+      "epigrafe": "\"Dos nombres asociados al Volcán COTOPAXI\"",
+      "paginas_pdf": [37, 38],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "El volcán COTOPAXI, uno de los más activos",
+          "Está ubicado en el Ecuador, a 45 Kmts de Quito",
+          "Y en el año 1877, fue su despertar más nocivo",
+          "Arrojando una piedra gigante, que asustó al país todito"
+        ]},
+        {"numero": "II", "versos": [
+          "La piedra mide 6 mts de alto, y 20 mts de ancho",
+          "Causándole a la población, alarma y un susto inmenso",
+          "Y a su \"VIRGEN DE LA MERCED\", le suplicaron con llanto",
+          "Que le calmara la ira, al coloso en aquel momento"
+        ]},
+        {"numero": "III", "versos": [
+          "El nombre de \"LA CHILINTOSA\", se le dio a la piedra gigante",
+          "Por oírse ruidos extraños, en el interior de la Roca",
+          "Por haberse tragado un gato, dijeron los habitantes",
+          "Y fue convertida en lienzo, de la virgen milagrosa"
+        ]},
+        {"numero": "IV", "versos": [
+          "El nombre de \"VIRGEN DEL VOLCÁN\" se le dio a la virgen de la Merced",
+          "A quien los pobladores, le rogaron con gran devoción",
+          "Y fue quien le aplacó la ira, que mostraba el coloso aquel",
+          "Que vomitaba fuego, como si fuera un dragón"
+        ]},
+        {"numero": "V", "versos": [
+          "El día que se aplacó el volcán, Realizaron una Procesión",
+          "Los habitantes de Latacunga, con la virgen de la Merced",
+          "Llevando y alabando a la virgen, en hombros de la población",
+          "Agradecidos por haber intercedido, en aplacar el coloso aquel"
+        ]},
+        {"numero": "VI", "versos": [
+          "Desde entonces en Latacunga, en septiembre de cada año",
+          "Peregrinan 32 Kilómetros, desde el centro de la ciudad",
+          "Hasta el lugar de la piedra, y la virgen del milagro",
+          "Donde rezan y le ponen flores, pidiéndole prosperidad"
+        ]},
+        {"numero": "VII", "versos": [
+          "La virgen del Volcán, y la piedra la chilintosa",
+          "Con la población de Latacunga, y la erupción del volcán",
+          "TIENEN SU PROPIA HISTORIA, con los ruidos de la Roca",
+          "El milagro de la virgen, y sucesos que no volverán"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 27-11-2.022",
+      "notas": [
+        {"pagina": 37, "original": "a 45 mts de Quito", "editado": "a 45 Kmts de Quito", "razon": "El manuscrito (pag_37_img_1.jpeg) dice claramente '45 Kmts'; el borrador coincide. La extracción literal omitió la K.", "confianza": "alta"},
+        {"pagina": 37, "original": "Y fue quien le calmó la ira", "editado": "Y fue quien le aplacó la ira", "razon": "Lectura del manuscrito ('aplacó') confirmada por el borrador; el autor usa 'aplacó/aplacar' en la estrofa V con el mismo motivo.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [38],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_38_img_1.jpeg",
+      "descripcion": "Recorte de periódico incluido al pie de la página 38: 'El Cotopaxi, a merced DE LA VIRGEN'. Quienes viven cerca del coloso ponen su fe en la 'miche'; la patrona de los cotopaxenses aplaca la furia del volcán. Anotación manuscrita: 19-02-2023.",
+      "asociado_a": "la-chilintosa-y-la-virgen-del-volcan",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [39],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_39_img_1.jpeg",
+      "descripcion": "Fotografía de la piedra La Chilintosa con la imagen pintada de la Virgen de la Merced ('Virgen del Volcán') y recorte con la leyenda 'LA CHILINTOSA, la piedra que se tragó al gato' (roca de 6 m de alto y 20 de ancho cerca de Mulaló, erupción de 1877). Nota manuscrita: JUNIO - 1877.",
+      "asociado_a": "la-chilintosa-y-la-virgen-del-volcan",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "poema",
+      "id": "bolivar-el-guerrero-mas-importante",
+      "titulo": "Bolívar: el guerrero más importante en la historia universal",
+      "titulo_original": "BOLIVAR: EL GUERRERO MAS IMPORTANTE EN LA HISTORIA UNIVERSAL",
+      "epigrafe": null,
+      "paginas_pdf": [40, 41],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Bolívar debe ser reconocido, en la historia universal",
+          "Como el único gran guerrero, que luchó por la libertad",
+          "Pues otros guerreros, en la historia de fama mundial",
+          "Lucharon para conquistar países, y su propio bienestar"
+        ]},
+        {"numero": "II", "versos": [
+          "El nombre de \"Libertador\", fue por los pueblos concedido",
+          "Al guerrero más respetado, de toda la América hispana",
+          "Por libertar con su espada, cinco naciones invadidas",
+          "Desde la España imperial, que las tenía esclavizadas"
+        ]},
+        {"numero": "III", "versos": [
+          "Bolívar planeó, organizó y dirigió 472 batallas",
+          "Y sólo salió derrotado, en seis de los enfrentamientos",
+          "Con un ejército improvisado, con armas viejas y usadas",
+          "Derrotando al ejército, más poderoso de ese momento"
+        ]},
+        {"numero": "IV", "versos": [
+          "Fueron 123.000 Kilómetros, que Bolívar recorrió a caballo",
+          "Proeza no igualada por guerreros de fama mundial",
+          "Y si hacemos comparación, con el gran Alejandro Magno",
+          "Vemos que Bolívar recorrió, el doble del famoso universal"
+        ]},
+        {"numero": "V", "versos": [
+          "Si analizamos mejor, las campañas de Napoleón Bonaparte",
+          "Bolívar recorrió tres veces, la distancia de este emperador",
+          "Que organizó y logró las victorias, que todas fueron brillantes",
+          "Pero para coronarse, mientras que Bolívar fue como Libertador"
+        ]},
+        {"numero": "VI", "versos": [
+          "Si seguimos comparando, y lo hacemos con el gran Aníbal",
+          "Este en campañas anduvo, diez veces menos que Bolívar",
+          "sin embargo es famoso, y su historia bien conocida",
+          "Pero fue superior Simón, en batallas y victorias obtenidas"
+        ]},
+        {"numero": "VII", "versos": [
+          "El mundo debe dar mérito a Bolívar, en la historia universal",
+          "Como ese gran guerrero, que sólo luchó por la libertad",
+          "Pues los demás guerreros, sólo lucharon para conquistar",
+          "Países y fortunas ajenas, para sus imperios progresar"
+        ]},
+        {"numero": "VIII", "versos": [
+          "Sus ideales fueron plasmados, en 92 proclamas",
+          "Y en 2.632 cartas, históricas y pertinentes",
+          "La BBC de Londres, lo reconoce y aclama",
+          "Como el hombre más prominente, de todo el siglo veinte."
+        ]},
+        {"numero": "IX", "versos": [
+          "Joven lo favoreció la fortuna, y no se corrompió",
+          "Su ambición fue la gloria, y su gloria hacer el bien",
+          "Fue grande en el pensamiento y su juramento cumplió",
+          "Fue un gigante en la acción, y en el honor también."
+        ]},
+        {"numero": "X", "versos": [
+          "Fue guerrero, político y estadista, dedicado a su deber",
+          "Aportó su bienestar y fortuna, a la guerra por la libertad",
+          "Por todas estas cualidades, reconocido merece ser",
+          "El Guerrero más importante, de la historia universal"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": null,
+      "notas": [
+        {"pagina": 40, "original": "Recorrió 123.000 Kilometros, que Bolivar recorrió a caballo", "editado": "Fueron 123.000 Kilómetros, que Bolívar recorrió a caballo", "razon": "El manuscrito (pag_40_img_1.jpeg) dice 'Fueron 123.000 kilometros'; el borrador coincide. La extracción literal duplicó 'Recorrió'.", "confianza": "alta"},
+        {"pagina": 40, "original": "las compañias de Napoleon Bonaparte", "editado": "las campañas de Napoleón Bonaparte", "razon": "El manuscrito muestra 'campañas'; el borrador coincide y el contexto militar lo confirma.", "confianza": "alta"},
+        {"pagina": 41, "original": "Este en compañias andubo", "editado": "Este en campañas anduvo", "razon": "El manuscrito (pag_41_img_1.jpeg) muestra 'campañas'; 'andubo'→'anduvo' es ortografía inequívoca.", "confianza": "alta"},
+        {"pagina": 40, "original": "Por liberar con su espada", "editado": "Por libertar con su espada", "razon": "Lectura del manuscrito ('Libertar'), coincidente con el borrador; vocabulario propio del autor.", "confianza": "media"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [42],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_42_img_1.jpeg",
+      "descripcion": "Portada del libro 'LOS CAMINOS DEL LIBERTADOR. GLORIA, OCASO, ENFERMEDAD Y MUERTE', con Simón Bolívar montado a caballo.",
+      "asociado_a": "bolivar-el-guerrero-mas-importante",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [43],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_43_img_1.jpeg",
+      "descripcion": "Lámina 'Soledad no deseada': silueta de una mujer de espaldas sentada en un columpio mirando al horizonte, con un columpio vacío al lado.",
+      "asociado_a": "soliloquio-con-la-soledad",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "soliloquio-con-la-soledad",
+      "titulo": "Soliloquio con la soledad",
+      "titulo_original": "SOLILOQUIO CON LA SOLEDAD",
+      "epigrafe": "Al cumplir los ochenta años de edad",
+      "paginas_pdf": [44, 45],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Soledad, soledad, te veo venir soledad",
+          "Miro el horizonte, y te veo como quimera",
+          "No sé si quieres establecer una amistad",
+          "O es que buscas una charla pasajera"
+        ]},
+        {"numero": "II", "versos": [
+          "Veo como te acercas, poco a poco sin alarma",
+          "Como queriendo una amistad de compañero",
+          "Pero aunque estés entre la vida cotidiana",
+          "Por ahora tu compañía para mí no es lo primero"
+        ]},
+        {"numero": "III", "versos": [
+          "Te conozco soledad, no solo por referencia",
+          "Porque sé que es agradable, estar en tu compañía",
+          "Pues ayudas a pensar bien, y que sea en convivencia",
+          "Para evitar los errores, y concluir con alegría"
+        ]},
+        {"numero": "IV", "versos": [
+          "Cumplí en bienestar, mis ochenta primaveras",
+          "Y disfruto con \"soledad\", las experiencias vividas",
+          "Me satisface el alma, y pienso en las venideras",
+          "Y si de nuevo es \"con soledad\", será un honor a la vida"
+        ]},
+        {"numero": "V", "versos": [
+          "El andar en tu compañía, \"soledad\", y analizar el futuro",
+          "Pienso en lo beneficioso, que ha sido el andar contigo",
+          "Recordándome a mí mismo, lo malo de andar oscuro",
+          "Porque la luz que te alumbra, no tiene fuerza ni brillo"
+        ]},
+        {"numero": "VI", "versos": [
+          "Soledad, así como tienes cosas malas, en algunos días",
+          "También sé que tienes, muchas cosas buenas",
+          "Por ejemplo el acompañarme, a escribir mis poesías",
+          "Me ayudas a inspirarme, en pensar con mente plena"
+        ]},
+        {"numero": "VII", "versos": [
+          "Soy consciente que a mi edad, no es para nada raro",
+          "Que busques el rodearme, con tu silencio abrumador",
+          "Pero tú sabes que soy, como un juguete caro",
+          "Que lo lanzas y golpeas, sin lograr su destrucción"
+        ]},
+        {"numero": "VIII", "versos": [
+          "Si me llegas a cubrir, como el aire a la tierra",
+          "Como he visto que rodeas, el ambiente a mayores",
+          "Trataré de protegerme, con un manto como Piedra",
+          "Donde no entre la nostalgia, ni el vivir sin ilusiones"
+        ]},
+        {"numero": "IX", "versos": [
+          "Recuerda soledad, que la vida es ser útil, amar y compartir",
+          "la vida es tener al lado, un ser a quien querer",
+          "la vida es tener fe y crear, disfrutar y sonreír",
+          "La vida es tener dignidad, valor, grandeza y deber"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 22-02-2021",
+      "notas": [
+        {"pagina": 44, "original": "Vee como te acercas, y poco a poco sin alarma", "editado": "Veo como te acercas, poco a poco sin alarma", "razon": "Lectura del manuscrito (pag_44_img_1.jpeg): 'Veo como te acercas, poco a poco sin alarma'; el borrador coincide en 'Veo'. Todo el poema está en primera persona.", "confianza": "alta"},
+        {"pagina": 45, "original": "el hambientes a mayores", "editado": "el ambiente a mayores", "razon": "'hambiente' es grafía repetida del autor por 'ambiente' (págs. 8 y 21 del mismo PDF); la -s final es trazo. Corrección ortográfica con ajuste mínimo.", "confianza": "media"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "el-hombre-cuando-es-padre",
+      "titulo": "El hombre cuando es padre",
+      "titulo_original": "EL HOMBRE CUANDO ES PADRE",
+      "epigrafe": "\"A los padres en su día\"",
+      "paginas_pdf": [46, 47],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Cuando se nace varón, el destino es el de ser Padre",
+          "Y cuando se convierte en padre, tiende a ser hombre completo",
+          "Y para esta creación, debe ir Junto a la madre",
+          "A mejorar la humanidad, y poblar el universo"
+        ]},
+        {"numero": "II", "versos": [
+          "Cuando pasa de soltero, a ser un hombre casado",
+          "Aprende a dar los pasos, para enfrentarse a la vida",
+          "Como hombre responsable, y también más preocupado",
+          "De aumentar la población, en mejor senda de vida"
+        ]},
+        {"numero": "III", "versos": [
+          "Al formar un nuevo Hogar, con la escogida pareja",
+          "Emprende nueva tarea, por su dios encomendada",
+          "Ya no busca a quien plantear, las buenas o malas quejas",
+          "las tiene que consultar, en la noche con la almohada"
+        ]},
+        {"numero": "IV", "versos": [
+          "Desde el día en que se estrena, en el hogar como padre",
+          "A su hijo y a su esposa, su vida les consagra",
+          "Con el cariño y amor, que le da su propia sangre",
+          "Y a enseñarles el valor, que debe tener su palabra"
+        ]},
+        {"numero": "V", "versos": [
+          "Al estrenarse como padre, y como esposo competente",
+          "Busca metas, organiza, y dedica con cuidado",
+          "Y por sus hijos comienza, en todo a ser coherente",
+          "Tratando de ser un ejemplo, como un buen ciudadano"
+        ]},
+        {"numero": "VI", "versos": [
+          "Comprende que para cumplir, con el tiempo necesita",
+          "superar dificultades, y también las tempestades",
+          "Con fuerza y seguridad, y Jamás perder de vista",
+          "La Armonía con su esposa, los hijos y las amistades"
+        ]},
+        {"numero": "VII", "versos": [
+          "El buen padre comprende, que el hijo debe de aprender",
+          "De cultura general, y conocer bien su país",
+          "Para conocer su historia, y los héroes del ayer",
+          "El acontecer mundial, y lo necesario para producir"
+        ]},
+        {"numero": "VIII", "versos": [
+          "Cuando la pareja le da, al hombre varios hijos",
+          "A su hogar lo convierte, en el templo de su vida",
+          "Donde ambos se consagran, en adoración prolijo",
+          "Que con esfuerzo y el tiempo, forman la sagrada familia."
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 10-06-2020",
+      "notas": [
+        {"pagina": 46, "original": "Ya enseñarles el valor", "editado": "Y a enseñarles el valor", "razon": "Separación de palabras pegadas (patrón 'Yen'→'Y en' del autor); sigue a 'su vida les consagra... y a enseñarles'.", "confianza": "alta"},
+        {"pagina": 47, "original": "Para conoces su historia", "editado": "Para conocer su historia", "razon": "Trazo manuscrito r/s, mismo patrón que 'De conoces nuevos metodos' (pág. 4); infinitivo inequívoco por contexto.", "confianza": "alta"},
+        {"pagina": 47, "original": "en adoracion prolijo", "editado": "en adoración prolijo", "razon": "Se conserva 'prolijo' aunque la concordancia sugiere 'prolija' (el borrador lee 'prolija'); rima con 'hijos'. Decidir con el autor.", "confianza": "revisar"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [47],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_47_img_1.jpeg",
+      "descripcion": "Collage de recortes al pie de la página 47: ilustraciones de vida familiar y valores (disfrutar lo que uno tiene, ser generoso, tener esperanza), con fotos de personas compartiendo comidas y en exteriores.",
+      "asociado_a": "el-hombre-cuando-es-padre",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [48],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_48_img_1.jpeg",
+      "descripcion": "Ilustración en blanco y negro de estilo clásico: un hombre abraza y acoge a un niño en un balcón con escalinatas y un árbol; sugiere protección y afecto paternal.",
+      "asociado_a": "el-hombre-cuando-es-padre",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [49],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_49_img_1.jpeg",
+      "descripcion": "Collage de fotos a color de la vida cotidiana: una mujer bajando de un bus escolar, personas conversando en una oficina y gente compartiendo en una mesa.",
+      "asociado_a": "la-vida-etapas-y-vivencias",
+      "posicion": "antes"
+    },
+    {
+      "tipo": "poema",
+      "id": "la-vida-etapas-y-vivencias",
+      "titulo": "La vida: etapas y vivencias",
+      "titulo_original": "LA VIDA: ETAPAS Y VIVENCIAS",
+      "epigrafe": null,
+      "paginas_pdf": [50, 51],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "La vida es un proceso, y sabemos cómo se origina",
+          "siendo lo más milagroso, que se ha creado en la tierra",
+          "NO se sabe cuánto durará, ni tampoco cómo termina",
+          "Pero se hace todo para conservarla, y todos a ella se aferran"
+        ]},
+        {"numero": "II", "versos": [
+          "Sabemos que todo comienza, con el amor y el placer",
+          "En la pareja que decide, ser parte de la creación",
+          "Y aumentar la humanidad, con lo mejor de su ser",
+          "Para que a una nueva vida, dios le dé su bendición"
+        ]},
+        {"numero": "III", "versos": [
+          "La vida se nutre y se modela, con la existencia misma",
+          "Y se califica en etapas, con características propias",
+          "Donde cada una a sus años, va buscando su alternativa",
+          "Y todas Juntas en el proceso, hacen su vida grandiosa"
+        ]},
+        {"numero": "IV", "versos": [
+          "Las etapas mencionadas, fácilmente se identifican:",
+          "El nacimiento y la niñez, la infantil y la pubertad",
+          "Adolescencia y Juventud, adultez y tercera edad",
+          "Las primeras cinco dependientes, y las otras tres de libertad"
+        ]},
+        {"numero": "V", "versos": [
+          "Las etapas de la niñez, así como la de la infancia",
+          "Con arroyos y caricias, desaparecen Jugando",
+          "la etapa de la pubertad, así como la de adolescencia",
+          "son fugaces pero provechosas, generalmente estudiando"
+        ]},
+        {"numero": "VI", "versos": [
+          "La etapa de la Juventud, así como la del adulto",
+          "son las más productivas, y la de las épocas doradas",
+          "Que casi siempre son placenteras y la mayoría dan sus frutos",
+          "Y si se desperdician, la vida sirve de poco o de nada"
+        ]},
+        {"numero": "VII", "versos": [
+          "Estas dos últimas etapas, son claves para ser feliz",
+          "Y te marcan el camino, por donde debes marchar",
+          "Para que dejes huella positiva, y no la de una cicatriz",
+          "Que sirva de ejemplo a tus hijos, y que dé brillo a tu hogar"
+        ]},
+        {"numero": "VIII", "versos": [
+          "También en esta etapa, hay que empezar a mirar la vejez",
+          "Pues al dejar de producir, porque la edad no lo permita",
+          "Puede ser que a nadie le importe, el esfuerzo que hicistes una vez",
+          "Y si no has previsto recursos, te pueden arrumar como basurita"
+        ]},
+        {"numero": "IX", "versos": [
+          "Llegar a la tercera edad, con cuerpo y mente sana",
+          "Es una guerra ganada, en el proceso de la vida",
+          "Es como un premio al esfuerzo, que se hizo en edad temprana",
+          "Pero es mejor con ahorros, para que sea bienvenida"
+        ]},
+        {"numero": "X", "versos": [
+          "Llegar a adulto mayor, tiene un mérito invaluable",
+          "Y debería ser la mejor, por ser la última compartiendo",
+          "Pero la vida a veces ingrata, que aunque estés bien saludable",
+          "La sociedad te va aislando, si no hay buenos sentimientos"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 22-12-2.021",
+      "notas": [
+        {"pagina": 50, "original": "y las de mas de libertad", "editado": "y las otras tres de libertad", "razon": "El manuscrito (pag_50_img_1.jpeg) lee 'las otras tres'; el borrador coincide y la aritmética del autor cierra: 8 etapas = 5 dependientes + 3 de libertad.", "confianza": "alta"},
+        {"pagina": 50, "original": "Con arroyos y caricias", "editado": "Con arroyos y caricias", "razon": "Se conserva 'arroyos' (literal y borrador coinciden), aunque el contexto sugiere 'arrullos'; el manuscrito no es concluyente. Consultar al autor.", "confianza": "revisar"},
+        {"pagina": 51, "original": "el esfuerzo que hastes una vez", "editado": "el esfuerzo que hicistes una vez", "razon": "Lectura del manuscrito (pag_51_img_1.jpeg): 'hicistes'; forma coloquial en -stes propia del autor (cf. 'tuvistes', 'ahorrastes').", "confianza": "media"},
+        {"pagina": 51, "original": "Y si no haz previsto recursos", "editado": "Y si no has previsto recursos", "razon": "Ortografía inequívoca: auxiliar 'haber' (has previsto).", "confianza": "alta"},
+        {"pagina": 51, "original": "como vasurita", "editado": "como basurita", "razon": "Ortografía inequívoca (b/v); se conserva el diminutivo coloquial del autor.", "confianza": "alta"},
+        {"pagina": 51, "original": "Por es mejor con ahorros", "editado": "Pero es mejor con ahorros", "razon": "El manuscrito (pag_51_img_1.jpeg) lee 'Pero es mejor con ahorros'; trazo incompleto en la extracción literal.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "cumpleanos-de-marisabel",
+      "titulo": "Cumpleaños de Marisabel",
+      "titulo_original": "CUMPLEAÑOS DE MARISABEL",
+      "epigrafe": "\"En el \"CUMPLE\" 42 de mi hija Marisabel\"",
+      "paginas_pdf": [52, 53],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Con cariño lo recuerdo, el hermoso quince de julio",
+          "Cuando el llanto de una niña, embravecido se escuchó",
+          "siendo inmensa la alegría, que ese llanto me produjo",
+          "Y en el grupo familiar, que con calma allí operó"
+        ]},
+        {"numero": "II", "versos": [
+          "¿De quién es ese llanto, que por aquí se oye...?",
+          "Preguntó una señora, que en ese momento llegó",
+          "Ese llanto angelical, del amor de mis amores",
+          "Respondí al instante, sin saber quién preguntó"
+        ]},
+        {"numero": "III", "versos": [
+          "Es amiga de la casa, contestó el tío José",
+          "Que con amor maternal, quiere conocer lo acontecido",
+          "Es mi primera hija que nace, su nombre es Marisabel",
+          "Respondí emocionado, y saludando agradecido"
+        ]},
+        {"numero": "IV", "versos": [
+          "Con la alegría de estar Juntos, en el país del Ecuador",
+          "Disfruto el día maravilloso, de tu cumple en estos lares",
+          "Al saber que tienes tu hogar, y también alrededor",
+          "Felicidad, hijos y esposo, y unas bellas amistades"
+        ]},
+        {"numero": "V", "versos": [
+          "Hoy es propio traer, los recuerdos del ayer",
+          "Cuando al nacer llorando, un ángel parecías",
+          "Y hoy al celebrar con amor, tu cumpleaños de mujer",
+          "Me llena el alma al verte, con felicidad y armonía"
+        ]},
+        {"numero": "VI", "versos": [
+          "Tú naciste con la fuerza, y vigor que da tu signo",
+          "Y el coraje que la vida, requiere al batallar",
+          "Con los ángeles de guía, que te indicarán el camino",
+          "Para no desviar la senda, que tomastes al andar"
+        ]},
+        {"numero": "VII", "versos": [
+          "Si hoy por necesidad te encuentras, lejos de tu amado Terruño",
+          "NO te enfades ni denigres, que hoy nada está lejos",
+          "Lo que importa es la salud, que tienes junto a los tuyos",
+          "Que lo demás se logrará, con fe y buen desempeño"
+        ]},
+        {"numero": "VIII", "versos": [
+          "Bueno es recordar, que en cada año que se cumple",
+          "Es un año más de vida, que dios Te da con sabiduría",
+          "Que las cosas del pasado, que allí quedan en sombras",
+          "Y empieza un nuevo año, para vivir en felicidad y armonía"
+        ]},
+        {"numero": "IX", "versos": [
+          "Sigue tu vida con acierto, que con los tuyos has trazado",
+          "Junto a los hijos y esposo, y con la gente que te quiere",
+          "Tienes luz propia para andar, el camino cuando está nublado",
+          "Mira siempre el horizonte, pensando que sí se puede."
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 15-07-2.020",
+      "notas": [
+        {"pagina": 52, "original": "que por aqui se olle...?", "editado": "que por aquí se oye...?", "razon": "Ortografía inequívoca (ll/y): el manuscrito escribe 'olle' por 'oye'; el contexto ('¿De quién es ese llanto...?') es unívoco.", "confianza": "alta"},
+        {"pagina": 52, "original": "quire conocer lo acontecido", "editado": "quiere conocer lo acontecido", "razon": "El manuscrito (pag_52_img_1.jpeg) lee 'quiere'; omisión de letra en la extracción literal.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "el-silbon-i",
+      "titulo": "El Silbón I: su apodo y su leyenda",
+      "titulo_original": "EL SILBON I: su apodo y su leyenda",
+      "epigrafe": "\"Cuento del FOLCLOR venezolano\"",
+      "paginas_pdf": [54, 55],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "La leyenda del \"SILBÓN\" se originó, en los llanos Venezolanos",
+          "Y también los colombianos, como era de esperarse",
+          "En especial campesinos, alejados de los urbanos",
+          "Donde es común la leyenda, y por siglos escucharse"
+        ]},
+        {"numero": "II", "versos": [
+          "De silbón ganó el apodo, por pasársela silbando",
+          "sin tener trabajo alguno, su lugar era la cantina",
+          "Y como muy caprichoso, pasaba el tiempo tomando",
+          "Y al salir del bar preferido, se paraba en una esquina"
+        ]},
+        {"numero": "III", "versos": [
+          "Siendo yo muy jovencito, me contaron en una ocasión",
+          "Que no caminara de noche, por lugares solitarios",
+          "Porque salía algo terrible, que llamaban \"EL SILBÓN\"",
+          "Con silbidos a las doce, que decían, como algo temerario"
+        ]},
+        {"numero": "IV", "versos": [
+          "Por eso me daba temor, andar con trasnochadores",
+          "Pensando que podía aparecerse, el temible personaje",
+          "Que mataba a quien encontrara, sin importar edad o colores",
+          "Echándoselos a la espalda, haciéndoles el último viaje"
+        ]},
+        {"numero": "V", "versos": [
+          "La leyenda manifiesta, que fue un joven muy mimado",
+          "Que los padres aceptaban, el comportamiento exigente",
+          "Desde pequeño consentido, y como tal muy malcriado",
+          "Ya los padres no encontraban, cómo hacerlo obediente"
+        ]},
+        {"numero": "VI", "versos": [
+          "Algunas personas cuentan, que el cuento es verdadero",
+          "Que el personaje existió, y el silbido era aterrador",
+          "Que perseguía trasnochadores, y también a mujeriegos",
+          "Con su figura siniestra, y su fama de estripador"
+        ]},
+        {"numero": "VII", "versos": [
+          "Un día almorzando en su casa, la comida no fue de su agrado",
+          "Y lanzando el plato al piso, se paró con rabia gritando",
+          "Que no quería esa porquería, sino asadura de venado",
+          "Que fuera a la pampa, para seguir almorzando"
+        ]},
+        {"numero": "VIII", "versos": [
+          "El padre para complacerlo, buscó la escopeta guardada",
+          "Y dirigiéndose hacia el bosque, salió a cazar el venado",
+          "Pero como no lo encontró, no tuvo éxito en la jornada",
+          "Y al regresar sin la cacería, halló el hijo tomado"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 26-06-2.022",
+      "notas": [
+        {"pagina": 55, "original": "su fama de estropador", "editado": "su fama de estripador", "razon": "El autor usa 'estripó' en El Silbón II (pág. 58) y el borrador lee 'estripador'; vocablo coloquial por 'destripador', propio de la leyenda.", "confianza": "media"},
+        {"pagina": 54, "original": "Ya los padres no encontraban", "editado": "Ya los padres no encontraban", "razon": "Se conserva 'Ya'; lectura alternativa 'Y a los padres' (borrador). Ambas son gramaticalmente posibles; el manuscrito no desambigua.", "confianza": "revisar"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [56],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_56_img_1.jpeg",
+      "descripcion": "Ilustración de El Silbón: figura esquelética, alargada, con sombrero de ala ancha y un saco a la espalda, en un entorno boscoso.",
+      "asociado_a": "el-silbon-i",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [57],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_57_img_1.jpeg",
+      "descripcion": "Recorte de prensa: '¡TERRORÍFICO! La terrible leyenda de El Silbón. Persigue a los borrachos y mujeriegos. Es un alma en pena que lleva un saco donde carga huesos y sus miserias.'",
+      "asociado_a": "el-silbon-i",
+      "posicion": "despues"
+    },
+    {
+      "tipo": "poema",
+      "id": "el-silbon-ii",
+      "titulo": "El Silbón II",
+      "titulo_original": "EL SILBON II",
+      "epigrafe": "\"Asesinato del Padre y Maldición de su Abuela\"",
+      "paginas_pdf": [58, 59],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Al ver que el padre no traía el venado, y llegaba sin la comida",
+          "El Joven en un acto de rabia, como loco golpeó a su padre",
+          "Tomando la escopeta, de un tiro lo mató en seguida",
+          "Con el cuchillo de cacería, lo estripó como animal salvaje"
+        ]},
+        {"numero": "II", "versos": [
+          "De inmediato agarró las vísceras, y las envolvió en una camisa",
+          "Se las llevó a su abuela, lanzándolas de forma grosera",
+          "Para que las preparara, y que fuera muy de prisa",
+          "Porque se las quería comer, fritas en una cazuela"
+        ]},
+        {"numero": "III", "versos": [
+          "Su abuela lo cuestionó, que de dónde las había encontrado",
+          "Y sin remordimiento alguno, le dijo que eran de su padre",
+          "Que se las había sacado, porque no había cazado el venado",
+          "Y al no haberlo complacido, permitió que pasara hambre"
+        ]},
+        {"numero": "IV", "versos": [
+          "La familia quedó horrorizada, por la terrible locura",
+          "Y por órdenes de su abuela, lo ataron a un palo en el patio",
+          "Donde luego de torturarlo, a latigazos en la cintura",
+          "Le untaron ají en la cintura, pa' que sufriera despacio"
+        ]},
+        {"numero": "V", "versos": [
+          "Al retorcerse del dolor, lo soltaron de sus amarras",
+          "Y al ver que se marchaba, le echaron el perro \"Tureco\"",
+          "La abuela que lo observaba, al oír cómo se quejaba",
+          "Le lanzó la maldición, \"de que vagara sin regreso\""
+        ]},
+        {"numero": "VI", "versos": [
+          "La maldición consistía, en \"que viviera por la eternidad\"",
+          "Vagando por todo el mundo, sin descanso ni sosiego",
+          "Cargando sobre sus espaldas, un saco con el peso de su maldad",
+          "Con los huesos de su padre, como carga en su destierro"
+        ]},
+        {"numero": "VII", "versos": [
+          "Para mayor suplicio, el perro tureco lo perseguiría",
+          "Le mordería los talones, cada vez que le diera alcance",
+          "Para que no descansara, ni en la noche ni en el día",
+          "Y la maldición de su abuela, fuera su mayor percance"
+        ]},
+        {"numero": "VIII", "versos": [
+          "El joven para cumplir su condena, pasó por el lugar del suceso",
+          "Donde había descuartizado, el cadáver del progenitor",
+          "Al encontrar sólo los huesos, los metió dentro del saco",
+          "Partiendo montaña adentro, para cumplir la maldición"
+        ]},
+        {"numero": "IX", "versos": [
+          "La leyenda del silbón, cierta, falsa o del folclor",
+          "Envía mensaje a los padres, para formar a los hijos",
+          "Que no es lo mismo mimar, que demostrarles amor",
+          "Con cariño y educación, formar un adulto con regocijo"
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 26-06-2.022",
+      "notas": [
+        {"pagina": 58, "original": "Su abuelo lo cuestionó", "editado": "Su abuela lo cuestionó", "razon": "El manuscrito (pag_58_img_1.jpeg) dice 'Su abuela'; coincide con el borrador, el epígrafe ('Maldicion de su Abuela') y la estrofa V.", "confianza": "alta"},
+        {"pagina": 58, "original": "por ordenes de su abuelo", "editado": "por órdenes de su abuela", "razon": "El manuscrito dice 'de su abuela'; coincide con el borrador y con la estrofa VII ('la maldicion de su abuela').", "confianza": "alta"},
+        {"pagina": 58, "original": "selas llevó a su abuela / selas quería comer", "editado": "Se las llevó a su abuela / se las quería comer", "razon": "Separación de palabras pegadas, patrón habitual del autor ('Sele', 'selas').", "confianza": "alta"},
+        {"pagina": 58, "original": "Le untaron así en la cintura", "editado": "Le untaron ají en la cintura", "razon": "'untar' exige una sustancia y el detalle del ají es parte de la leyenda del Silbón; trazo a-j-í/a-s-í indistinguible en el manuscrito. 'untaron así' carece de sentido.", "confianza": "media"},
+        {"pagina": 58, "original": "pal que sufriera despacio", "editado": "pa' que sufriera despacio", "razon": "El manuscrito (pag_58_img_1.jpeg) escribe \"pa' que sufriera despacio\"; el borrador coincide.", "confianza": "alta"},
+        {"pagina": 58, "original": "Al retrocerse del dolor", "editado": "Al retorcerse del dolor", "razon": "Metátesis de trazo; 'retorcerse del dolor' es inequívoco por contexto.", "confianza": "alta"},
+        {"pagina": 58, "original": "al ir como se quejaba", "editado": "al oír cómo se quejaba", "razon": "Lectura del manuscrito y del borrador ('al oir'); 'la abuela que lo observaba, al oír cómo se quejaba' es la única lectura con sentido.", "confianza": "alta"},
+        {"pagina": 59, "original": "para formar a las hijos", "editado": "para formar a los hijos", "razon": "Duplicación/trazo inequívoco de concordancia; el borrador lee 'los hijos'.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "la-feliz-o-ingrata-vejez",
+      "titulo": "La feliz o ingrata vejez",
+      "titulo_original": "LA FELIZ O INGRATA VEJEZ",
+      "epigrafe": "\"A los adultos que han cumplido los 70 años\"",
+      "paginas_pdf": [60, 61],
+      "estrofas": [
+        {"numero": "I", "versos": [
+          "Desde el día en que se nace, se empieza a luchar por la vida",
+          "Y durante el tiempo que dura, en varias etapas se divide",
+          "siendo un esfuerzo continuo, para la felicidad perseguida",
+          "Con la esperanza en la mente, que más adelante se consigue"
+        ]},
+        {"numero": "II", "versos": [
+          "Como es lógico, deseamos, vivir hasta llegar a viejos",
+          "Enfrentando los caminos, con decisión y valor",
+          "Formar una familia, para construir con ellos un templo",
+          "Con energía y solidez, hasta el final que es de dios"
+        ]},
+        {"numero": "III", "versos": [
+          "Lo más deseado y apreciado, son los hijos que se tienen",
+          "Con ellos y la pareja, el hogar se fortalece la vida",
+          "Se enfrenta la diversidad, hasta lograr lo que quieren",
+          "Y con ellos es que se aprende, a administrar la riqueza conseguido"
+        ]},
+        {"numero": "IV", "versos": [
+          "Pero la vida te da sorpresas, dice un dicho muy popular",
+          "Ya que los hijos crecen y se van, a construir su propio nido",
+          "Amigos que marcaron la vida, desaparecen del lugar",
+          "Y cuando menos lo esperas, se destruye tu propio nido"
+        ]},
+        {"numero": "V", "versos": [
+          "Aquí bueno es meditar, la incongruencia de la vida",
+          "Pues desde joven se desea, llegar a ser adulto mayor",
+          "Y cuando llegas a edad de jubilación, por tu lucha conseguida",
+          "Te das cuenta que allí no todo es bueno, y que a veces te va peor"
+        ]},
+        {"numero": "VI", "versos": [
+          "Si cuando eres adulto y activo, no piensas en el ahorro",
+          "Y sin preocupación alguna, dices \"que luego veremos\"",
+          "si con el paso del tiempo, no previenes para la vejez un apoyo",
+          "En vez de una \"FELIZ VEJEZ\", puedes encontrar un infierno"
+        ]},
+        {"numero": "VII", "versos": [
+          "Si llegas a jubilación sin ahorros, o con algo productivo",
+          "Empiezas a enfrentar, la soledad de los compañeros",
+          "Y de los más allegados, que en general eran los amigos",
+          "Y a veces hasta de la familia, como recibiendo castigo"
+        ]},
+        {"numero": "VIII", "versos": [
+          "La etapa del adulto mayor, debería ser la más feliz",
+          "Por haber llegado allí, y por ser de la vida el final",
+          "Pero si no ahorrastes dinero, suficiente para vivir",
+          "Cada día de tu existencia, más difícil será el bienestar"
+        ]},
+        {"numero": "IX", "versos": [
+          "Por eso quiero decirte, que cuando adulto medites",
+          "Y antes de llegar a jubilación, inviertas en lo que puedas",
+          "Para que sigas viviendo, el bienestar que tuvistes",
+          "De lo contrario tendrás, trastornos hasta que mueras"
+        ]},
+        {"numero": "X", "versos": [
+          "Si así lo hicieres temprano, tendrás \"Jubilación FELIZ\"",
+          "No tendrás que depender de otros, para más años tal vez",
+          "Tus hijos vivirán más tranquilos, y amigos nuevos podrán salir",
+          "Pero si no lo hicieres, tendrás \"UNA INGRATA VEJEZ\""
+        ]}
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 22-02-2.024",
+      "notas": [
+        {"pagina": 60, "original": "Se enfrenta la diversidad", "editado": "Se enfrenta la diversidad", "razon": "Se conserva 'diversidad' (literal y borrador coinciden), aunque el contexto sugiere 'adversidad'. Consultar al autor.", "confianza": "revisar"},
+        {"pagina": 61, "original": "Ya veces hasta de la familia", "editado": "Y a veces hasta de la familia", "razon": "Separación de palabras pegadas (patrón 'Yen'→'Y en'); el borrador coincide.", "confianza": "alta"},
+        {"pagina": 61, "original": "mas difícil será el vivir", "editado": "más difícil será el bienestar", "razon": "El manuscrito (pag_61_img_1.jpeg) lee 'el vienestar' (grafía del autor por 'bienestar'); el borrador coincide y evita la repetición vivir/vivir que introdujo la extracción literal.", "confianza": "alta"}
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [62],
+      "archivo": "assets/extraccion_poemas_p1/images/pag_62_img_1.jpeg",
+      "descripcion": "Dos recortes de revista sobre la vejez: 'SALUDABLE Y FELIZ VEJEZ - Relaciones Familiares' (pareja de ancianos abrazados) y 'LA INGRATA VEJEZ - PSICOLOGÍA DEL ADULTO MAYOR: PARA UNA VEJEZ SALUDABLE', con texto sobre regresión afectiva y situaciones negativas en el anciano.",
+      "asociado_a": "la-feliz-o-ingrata-vejez",
+      "posicion": "despues"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "vida-de-manuela-despues-de-la-muerte-de-bolivar",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 183.98,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.29
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 4.29,
+   "fin": 22.12
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.67,
+   "fin": 38.97
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.52,
+   "fin": 56.63
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 57.18,
+   "fin": 73.57
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.12,
+   "fin": 90.73
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 91.28,
+   "fin": 107.98
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 108.53,
+   "fin": 125.16
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 125.71,
+   "fin": 141.67
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 142.22,
+   "fin": 160.25
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 160.8,
+   "fin": 179.11
+  },
+  {
+   "seg": "cierre",
+   "inicio": 179.66,
+   "fin": 183.98
+  }
+ ]
+}

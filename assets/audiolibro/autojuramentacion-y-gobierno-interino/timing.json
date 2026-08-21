@@ -1,0 +1,67 @@
+{
+ "id": "autojuramentacion-y-gobierno-interino",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 179.97,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.1
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 4.1,
+   "fin": 20.73
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 21.28,
+   "fin": 37.81
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 38.36,
+   "fin": 54.42
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 54.97,
+   "fin": 72.54
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 73.09,
+   "fin": 89.53
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.08,
+   "fin": 106.47
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 107.02,
+   "fin": 123.99
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 124.54,
+   "fin": 141.31
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 141.86,
+   "fin": 158.78
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 159.33,
+   "fin": 175.44
+  },
+  {
+   "seg": "cierre",
+   "inicio": 175.99,
+   "fin": 179.97
+  }
+ ]
+}

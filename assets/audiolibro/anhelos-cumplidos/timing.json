@@ -1,0 +1,72 @@
+{
+ "id": "anhelos-cumplidos",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 185.83,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.14
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 3.14,
+   "fin": 18.04
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 18.59,
+   "fin": 34.29
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 34.84,
+   "fin": 50.92
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 51.47,
+   "fin": 67.16
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 67.71,
+   "fin": 82.66
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 83.21,
+   "fin": 99.73
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 100.28,
+   "fin": 115.71
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 116.26,
+   "fin": 132.05
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 132.6,
+   "fin": 147.96
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 148.51,
+   "fin": 164.85
+  },
+  {
+   "seg": "estrofa-XI",
+   "inicio": 165.4,
+   "fin": 180.31
+  },
+  {
+   "seg": "cierre",
+   "inicio": 180.86,
+   "fin": 185.83
+  }
+ ]
+}

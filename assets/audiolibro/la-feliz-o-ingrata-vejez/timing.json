@@ -1,0 +1,72 @@
+{
+ "id": "la-feliz-o-ingrata-vejez",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 183.11,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.59
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.59,
+   "fin": 7.22
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 8.22,
+   "fin": 24.7
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 25.25,
+   "fin": 41.36
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 41.91,
+   "fin": 58.42
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 58.97,
+   "fin": 75.34
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 75.89,
+   "fin": 92.23
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 92.78,
+   "fin": 109.49
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 110.04,
+   "fin": 126.36
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 126.91,
+   "fin": 143.06
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 143.61,
+   "fin": 159.35
+  },
+  {
+   "seg": "estrofa-X",
+   "inicio": 159.9,
+   "fin": 176.97
+  },
+  {
+   "seg": "cierre",
+   "inicio": 177.52,
+   "fin": 183.11
+  }
+ ]
+}

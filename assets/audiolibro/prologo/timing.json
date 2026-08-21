@@ -1,0 +1,627 @@
+{
+ "id": "prologo",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 2525.72,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 1.78
+  },
+  {
+   "seg": "parrafo-0",
+   "inicio": 2.78,
+   "fin": 14.18
+  },
+  {
+   "seg": "parrafo-1",
+   "inicio": 14.73,
+   "fin": 27.95
+  },
+  {
+   "seg": "parrafo-2",
+   "inicio": 28.5,
+   "fin": 40.72
+  },
+  {
+   "seg": "parrafo-3",
+   "inicio": 41.27,
+   "fin": 53.58
+  },
+  {
+   "seg": "parrafo-4",
+   "inicio": 54.13,
+   "fin": 86.41
+  },
+  {
+   "seg": "parrafo-5",
+   "inicio": 86.96,
+   "fin": 107.98
+  },
+  {
+   "seg": "parrafo-6",
+   "inicio": 108.53,
+   "fin": 111.39
+  },
+  {
+   "seg": "parrafo-7",
+   "inicio": 111.94,
+   "fin": 133.9
+  },
+  {
+   "seg": "parrafo-8",
+   "inicio": 134.45,
+   "fin": 153.43
+  },
+  {
+   "seg": "parrafo-9",
+   "inicio": 153.98,
+   "fin": 172.56
+  },
+  {
+   "seg": "parrafo-10",
+   "inicio": 173.11,
+   "fin": 192.5
+  },
+  {
+   "seg": "parrafo-11",
+   "inicio": 193.05,
+   "fin": 206.35
+  },
+  {
+   "seg": "parrafo-12",
+   "inicio": 206.9,
+   "fin": 218.49
+  },
+  {
+   "seg": "parrafo-13",
+   "inicio": 219.04,
+   "fin": 227.61
+  },
+  {
+   "seg": "parrafo-14",
+   "inicio": 228.16,
+   "fin": 239.05
+  },
+  {
+   "seg": "parrafo-15",
+   "inicio": 239.6,
+   "fin": 248.99
+  },
+  {
+   "seg": "parrafo-16",
+   "inicio": 249.54,
+   "fin": 271.64
+  },
+  {
+   "seg": "parrafo-17",
+   "inicio": 272.19,
+   "fin": 279.27
+  },
+  {
+   "seg": "parrafo-18",
+   "inicio": 279.82,
+   "fin": 291.6
+  },
+  {
+   "seg": "parrafo-19",
+   "inicio": 292.15,
+   "fin": 303.79
+  },
+  {
+   "seg": "parrafo-20",
+   "inicio": 304.34,
+   "fin": 316.63
+  },
+  {
+   "seg": "parrafo-21",
+   "inicio": 317.18,
+   "fin": 348.53
+  },
+  {
+   "seg": "parrafo-22",
+   "inicio": 349.08,
+   "fin": 368.56
+  },
+  {
+   "seg": "parrafo-23",
+   "inicio": 369.11,
+   "fin": 391.39
+  },
+  {
+   "seg": "parrafo-24",
+   "inicio": 391.94,
+   "fin": 407.2
+  },
+  {
+   "seg": "parrafo-25",
+   "inicio": 407.75,
+   "fin": 422.85
+  },
+  {
+   "seg": "parrafo-26",
+   "inicio": 423.4,
+   "fin": 439.84
+  },
+  {
+   "seg": "parrafo-27",
+   "inicio": 440.39,
+   "fin": 451.33
+  },
+  {
+   "seg": "parrafo-28",
+   "inicio": 451.88,
+   "fin": 461.98
+  },
+  {
+   "seg": "parrafo-29",
+   "inicio": 462.53,
+   "fin": 502.11
+  },
+  {
+   "seg": "parrafo-30",
+   "inicio": 502.66,
+   "fin": 517.73
+  },
+  {
+   "seg": "parrafo-31",
+   "inicio": 518.28,
+   "fin": 526.75
+  },
+  {
+   "seg": "parrafo-32",
+   "inicio": 527.3,
+   "fin": 558.24
+  },
+  {
+   "seg": "parrafo-33",
+   "inicio": 558.79,
+   "fin": 581.45
+  },
+  {
+   "seg": "parrafo-34",
+   "inicio": 582.0,
+   "fin": 602.52
+  },
+  {
+   "seg": "parrafo-35",
+   "inicio": 603.07,
+   "fin": 629.27
+  },
+  {
+   "seg": "parrafo-36",
+   "inicio": 629.82,
+   "fin": 642.76
+  },
+  {
+   "seg": "parrafo-37",
+   "inicio": 643.31,
+   "fin": 665.68
+  },
+  {
+   "seg": "parrafo-38",
+   "inicio": 666.23,
+   "fin": 678.44
+  },
+  {
+   "seg": "parrafo-39",
+   "inicio": 678.99,
+   "fin": 698.7
+  },
+  {
+   "seg": "parrafo-40",
+   "inicio": 699.25,
+   "fin": 734.38
+  },
+  {
+   "seg": "parrafo-41",
+   "inicio": 734.93,
+   "fin": 750.01
+  },
+  {
+   "seg": "parrafo-42",
+   "inicio": 750.56,
+   "fin": 768.03
+  },
+  {
+   "seg": "parrafo-43",
+   "inicio": 768.58,
+   "fin": 808.23
+  },
+  {
+   "seg": "parrafo-44",
+   "inicio": 808.78,
+   "fin": 816.6
+  },
+  {
+   "seg": "parrafo-45",
+   "inicio": 817.15,
+   "fin": 829.29
+  },
+  {
+   "seg": "parrafo-46",
+   "inicio": 829.84,
+   "fin": 844.08
+  },
+  {
+   "seg": "parrafo-47",
+   "inicio": 844.63,
+   "fin": 865.65
+  },
+  {
+   "seg": "parrafo-48",
+   "inicio": 866.2,
+   "fin": 888.69
+  },
+  {
+   "seg": "parrafo-49",
+   "inicio": 889.24,
+   "fin": 912.69
+  },
+  {
+   "seg": "parrafo-50",
+   "inicio": 913.24,
+   "fin": 926.94
+  },
+  {
+   "seg": "parrafo-51",
+   "inicio": 927.49,
+   "fin": 964.4
+  },
+  {
+   "seg": "parrafo-52",
+   "inicio": 964.95,
+   "fin": 972.06
+  },
+  {
+   "seg": "parrafo-53",
+   "inicio": 972.61,
+   "fin": 994.3
+  },
+  {
+   "seg": "parrafo-54",
+   "inicio": 994.85,
+   "fin": 1008.17
+  },
+  {
+   "seg": "parrafo-55",
+   "inicio": 1008.72,
+   "fin": 1024.8
+  },
+  {
+   "seg": "parrafo-56",
+   "inicio": 1025.35,
+   "fin": 1047.31
+  },
+  {
+   "seg": "parrafo-57",
+   "inicio": 1047.86,
+   "fin": 1074.02
+  },
+  {
+   "seg": "parrafo-58",
+   "inicio": 1074.57,
+   "fin": 1095.5
+  },
+  {
+   "seg": "parrafo-59",
+   "inicio": 1096.05,
+   "fin": 1136.95
+  },
+  {
+   "seg": "parrafo-60",
+   "inicio": 1137.5,
+   "fin": 1151.61
+  },
+  {
+   "seg": "parrafo-61",
+   "inicio": 1152.16,
+   "fin": 1179.11
+  },
+  {
+   "seg": "parrafo-62",
+   "inicio": 1179.66,
+   "fin": 1186.12
+  },
+  {
+   "seg": "parrafo-63",
+   "inicio": 1186.67,
+   "fin": 1221.59
+  },
+  {
+   "seg": "parrafo-64",
+   "inicio": 1222.14,
+   "fin": 1231.06
+  },
+  {
+   "seg": "parrafo-65",
+   "inicio": 1231.61,
+   "fin": 1266.34
+  },
+  {
+   "seg": "parrafo-66",
+   "inicio": 1266.89,
+   "fin": 1289.96
+  },
+  {
+   "seg": "parrafo-67",
+   "inicio": 1290.51,
+   "fin": 1308.55
+  },
+  {
+   "seg": "parrafo-68",
+   "inicio": 1309.1,
+   "fin": 1331.11
+  },
+  {
+   "seg": "parrafo-69",
+   "inicio": 1331.66,
+   "fin": 1344.62
+  },
+  {
+   "seg": "parrafo-70",
+   "inicio": 1345.17,
+   "fin": 1368.04
+  },
+  {
+   "seg": "parrafo-71",
+   "inicio": 1368.59,
+   "fin": 1384.96
+  },
+  {
+   "seg": "parrafo-72",
+   "inicio": 1385.51,
+   "fin": 1395.88
+  },
+  {
+   "seg": "parrafo-73",
+   "inicio": 1396.43,
+   "fin": 1429.79
+  },
+  {
+   "seg": "parrafo-74",
+   "inicio": 1430.34,
+   "fin": 1440.54
+  },
+  {
+   "seg": "parrafo-75",
+   "inicio": 1441.09,
+   "fin": 1473.63
+  },
+  {
+   "seg": "parrafo-76",
+   "inicio": 1474.18,
+   "fin": 1486.54
+  },
+  {
+   "seg": "parrafo-77",
+   "inicio": 1487.09,
+   "fin": 1559.24
+  },
+  {
+   "seg": "parrafo-78",
+   "inicio": 1559.79,
+   "fin": 1575.05
+  },
+  {
+   "seg": "parrafo-79",
+   "inicio": 1575.6,
+   "fin": 1594.99
+  },
+  {
+   "seg": "parrafo-80",
+   "inicio": 1595.54,
+   "fin": 1616.3
+  },
+  {
+   "seg": "parrafo-81",
+   "inicio": 1616.85,
+   "fin": 1636.68
+  },
+  {
+   "seg": "parrafo-82",
+   "inicio": 1637.23,
+   "fin": 1673.06
+  },
+  {
+   "seg": "parrafo-83",
+   "inicio": 1673.61,
+   "fin": 1707.62
+  },
+  {
+   "seg": "parrafo-84",
+   "inicio": 1708.17,
+   "fin": 1741.86
+  },
+  {
+   "seg": "parrafo-85",
+   "inicio": 1742.41,
+   "fin": 1768.72
+  },
+  {
+   "seg": "parrafo-86",
+   "inicio": 1769.27,
+   "fin": 1780.81
+  },
+  {
+   "seg": "parrafo-87",
+   "inicio": 1781.36,
+   "fin": 1800.99
+  },
+  {
+   "seg": "parrafo-88",
+   "inicio": 1801.54,
+   "fin": 1812.06
+  },
+  {
+   "seg": "parrafo-89",
+   "inicio": 1812.61,
+   "fin": 1840.37
+  },
+  {
+   "seg": "parrafo-90",
+   "inicio": 1840.92,
+   "fin": 1856.19
+  },
+  {
+   "seg": "parrafo-91",
+   "inicio": 1856.74,
+   "fin": 1878.34
+  },
+  {
+   "seg": "parrafo-92",
+   "inicio": 1878.89,
+   "fin": 1907.28
+  },
+  {
+   "seg": "parrafo-93",
+   "inicio": 1907.83,
+   "fin": 1927.05
+  },
+  {
+   "seg": "parrafo-94",
+   "inicio": 1927.6,
+   "fin": 1940.76
+  },
+  {
+   "seg": "parrafo-95",
+   "inicio": 1941.31,
+   "fin": 1963.82
+  },
+  {
+   "seg": "parrafo-96",
+   "inicio": 1964.37,
+   "fin": 1992.45
+  },
+  {
+   "seg": "parrafo-97",
+   "inicio": 1993.0,
+   "fin": 2010.16
+  },
+  {
+   "seg": "parrafo-98",
+   "inicio": 2010.71,
+   "fin": 2040.9
+  },
+  {
+   "seg": "parrafo-99",
+   "inicio": 2041.45,
+   "fin": 2052.03
+  },
+  {
+   "seg": "parrafo-100",
+   "inicio": 2052.58,
+   "fin": 2083.93
+  },
+  {
+   "seg": "parrafo-101",
+   "inicio": 2084.48,
+   "fin": 2100.32
+  },
+  {
+   "seg": "parrafo-102",
+   "inicio": 2100.87,
+   "fin": 2115.99
+  },
+  {
+   "seg": "parrafo-103",
+   "inicio": 2116.54,
+   "fin": 2124.58
+  },
+  {
+   "seg": "parrafo-104",
+   "inicio": 2125.13,
+   "fin": 2152.15
+  },
+  {
+   "seg": "parrafo-105",
+   "inicio": 2152.7,
+   "fin": 2191.1
+  },
+  {
+   "seg": "parrafo-106",
+   "inicio": 2191.65,
+   "fin": 2212.15
+  },
+  {
+   "seg": "parrafo-107",
+   "inicio": 2212.7,
+   "fin": 2219.49
+  },
+  {
+   "seg": "parrafo-108",
+   "inicio": 2220.04,
+   "fin": 2236.82
+  },
+  {
+   "seg": "parrafo-109",
+   "inicio": 2237.37,
+   "fin": 2256.71
+  },
+  {
+   "seg": "parrafo-110",
+   "inicio": 2257.26,
+   "fin": 2265.73
+  },
+  {
+   "seg": "parrafo-111",
+   "inicio": 2266.28,
+   "fin": 2283.9
+  },
+  {
+   "seg": "parrafo-112",
+   "inicio": 2284.45,
+   "fin": 2313.15
+  },
+  {
+   "seg": "parrafo-113",
+   "inicio": 2313.7,
+   "fin": 2327.6
+  },
+  {
+   "seg": "parrafo-114",
+   "inicio": 2328.15,
+   "fin": 2342.81
+  },
+  {
+   "seg": "parrafo-115",
+   "inicio": 2343.36,
+   "fin": 2356.66
+  },
+  {
+   "seg": "parrafo-116",
+   "inicio": 2357.21,
+   "fin": 2394.5
+  },
+  {
+   "seg": "parrafo-117",
+   "inicio": 2395.05,
+   "fin": 2419.29
+  },
+  {
+   "seg": "parrafo-118",
+   "inicio": 2419.84,
+   "fin": 2441.76
+  },
+  {
+   "seg": "parrafo-119",
+   "inicio": 2442.31,
+   "fin": 2452.29
+  },
+  {
+   "seg": "parrafo-120",
+   "inicio": 2452.84,
+   "fin": 2490.23
+  },
+  {
+   "seg": "parrafo-121",
+   "inicio": 2490.78,
+   "fin": 2504.01
+  },
+  {
+   "seg": "parrafo-122",
+   "inicio": 2504.56,
+   "fin": 2525.72
+  }
+ ]
+}

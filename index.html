@@ -1,69 +1,99 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poemario - Ramón López</title>
-    
-    <!-- SEO & Meta -->
-    <meta name="description" content="Digitalización premium del poemario de Ramón López. Un viaje a través de los caminos y acontecimientos vividos.">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Por los caminos y acontecimientos vividos — Ramón López</title>
+<meta name="description" content="Edición digital de las memorias y poemas manuscritos de Ramón López, verificados palabra por palabra contra su cuaderno original.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){
+  var guardado = localStorage.getItem('poemario-tema');
+  var tema = guardado || (matchMedia('(prefers-color-scheme: dark)').matches ? 'noche' : 'dia');
+  document.documentElement.setAttribute('data-theme', tema);
+  var escala = localStorage.getItem('poemario-escala');
+  if (escala) document.documentElement.style.setProperty('--escala', escala);
+})();
+</script>
 </head>
-
 <body>
 
-    <div id="book-container">
-        <!-- Cover Section -->
-        <header id="cover" class="book-cover">
-            <div class="cover-content">
-                <p id="meta-subtitle" class="book-subtitle">Por los caminos y acontecimientos vividos</p>
-                <h1 id="meta-title" class="book-title">Poemario</h1>
-                <p id="meta-author" class="book-author">Ramón López</p>
-                <div class="cover-actions">
-                    <button id="start-reading" class="cta-button">Comenzar Lectura</button>
-                    <button id="go-to-print" class="pdf-button" title="Versión para imprimir">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                            <path fill-rule="evenodd" d="M7.875 1.5C6.839 1.5 6 2.34 6 3.375v2.99c-.405.03-.813.066-1.218.107a2.25 2.25 0 0 0-2.032 2.243v4.44c0 1.078.764 2.015 1.829 2.176a48.555 48.555 0 0 0 3.171.369v3.926c0 1.035.84 1.875 1.875 1.875h7.5c1.035 0 1.875-.84 1.875-1.875v-3.926c1.07-.105 2.127-.23 3.171-.369 1.065-.16 1.829-1.098 1.829-2.176v-4.44a2.25 2.25 0 0 0-2.032-2.243 47.153 47.153 0 0 0-1.218-.107V3.375c0-1.036-.84-1.875-1.875-1.875h-9Zm6.625 2.99a2.25 2.25 0 0 1 2.25 2.25v1.323a48.281 48.281 0 0 0-4.5 0V6.75a2.25 2.25 0 0 1 2.25-2.25Zm-3 12h3a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-.75.75h-3a.75.75 0 0 1-.75-.75V17.25a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
-                        </svg>
-                    </button>
-                </div>
-            </div>
-        </header>
-
-        <!-- Dynamic Content Section -->
-        <main id="book-viewport" class="hidden">
-            <div id="pages-container">
-                <!-- Pages will be rendered here dynamically -->
-            </div>
-            
-            <!-- Navigation UI -->
-            <nav class="nav-controls">
-                <div class="nav-main-controls">
-                    <button id="prev-btn" class="nav-btn" disabled>Anterior</button>
-                    <div class="slider-wrapper">
-                        <input type="range" id="page-slider" min="0" max="0" value="0">
-                        <span id="page-info" class="page-info">0 / 0</span>
-                    </div>
-                    <button id="next-btn" class="nav-btn">Siguiente</button>
-                </div>
-            </nav>
-        </main>
-
-        <!-- Print/PDF View Shell -->
-        <main id="print-view" class="hidden">
-            <div id="print-pages-container"></div>
-        </main>
+<header id="barra">
+  <button class="barra-btn" id="btn-toc" aria-label="Índice" aria-expanded="false">
+    <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+  <div id="barra-titulo">Por los caminos y acontecimientos vividos</div>
+  <div class="barra-derecha">
+    <div id="tipografia" aria-label="Tamaño de letra">
+      <button id="letra-menos" aria-label="Reducir letra">A−</button>
+      <button id="letra-mas" aria-label="Aumentar letra">A+</button>
     </div>
+    <button class="barra-btn" id="btn-tema" aria-label="Cambiar tema de lectura">
+      <svg id="icono-tema" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+    </button>
+    <button class="barra-btn" id="btn-musica" aria-label="Música de ambiente">
+      <svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+    </button>
+    <a class="barra-btn" id="btn-descarga" href="assets/descarga/Por-los-caminos-y-acontecimientos-vividos.pdf" download aria-label="Descargar el libro en PDF">
+      <svg viewBox="0 0 24 24"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+    </a>
+  </div>
+  <div class="barra-progreso" id="barra-progreso" style="transform:scaleX(0)"></div>
+</header>
 
-    <script src="data/book_data.js"></script>
-    <script src="script.js"></script>
+<div id="toc-fondo"></div>
+<nav id="toc" aria-label="Índice del libro">
+  <div class="toc-cab">
+    <h2>Índice</h2>
+    <button class="barra-btn" id="btn-toc-cerrar" aria-label="Cerrar índice">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <button class="toc-portada" id="toc-portada" data-ir="apertura">
+    <svg viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5M6 9v10a1 1 0 001 1h3v-6h4v6h3a1 1 0 001-1V9"/></svg>
+    <span>Volver a la portada</span>
+  </button>
+  <div class="toc-lista" id="toc-lista"></div>
+</nav>
+
+<div id="musica-fondo"></div>
+<section id="musica" aria-label="Reproductor de música ambiente">
+  <p class="musica-cab">Música para acompañar la lectura</p>
+  <div id="pistas"></div>
+  <div class="musica-volumen">
+    <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4z"/></svg>
+    <input type="range" id="volumen" min="0" max="1" step="0.01" value="0.5" aria-label="Volumen">
+  </div>
+</section>
+
+<main id="lienzo"></main>
+
+<section id="narrador" aria-label="Narración del capítulo">
+  <div class="narrador-fila">
+    <button class="narrador-play" id="narrador-play" aria-label="Reproducir narración">
+      <svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4z"/></svg>
+    </button>
+    <div class="narrador-info">
+      <div class="narrador-titulo" id="narrador-titulo">Voz de Ramón López</div>
+      <div class="narrador-tiempos">
+        <span id="narrador-t0">0:00</span>
+        <div class="narrador-barra" id="narrador-barra"><div class="narrador-barra-relleno" id="narrador-relleno"></div></div>
+        <span id="narrador-t1">0:00</span>
+      </div>
+    </div>
+    <button class="narrador-vel" id="narrador-vel">1×</button>
+    <button class="narrador-cerrar" id="narrador-cerrar" aria-label="Cerrar narración">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</section>
+
+<audio id="audio" loop></audio>
+<audio id="audio-narracion" preload="none"></audio>
+
+<script src="data/libro_final.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>

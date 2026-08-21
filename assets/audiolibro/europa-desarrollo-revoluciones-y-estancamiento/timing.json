@@ -1,0 +1,57 @@
+{
+ "id": "europa-desarrollo-revoluciones-y-estancamiento",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 150.22,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 4.32
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 5.32,
+   "fin": 22.46
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 23.01,
+   "fin": 39.11
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.66,
+   "fin": 56.56
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 57.11,
+   "fin": 73.5
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.05,
+   "fin": 90.34
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.89,
+   "fin": 109.01
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 109.56,
+   "fin": 126.39
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 126.94,
+   "fin": 144.46
+  },
+  {
+   "seg": "cierre",
+   "inicio": 145.01,
+   "fin": 150.22
+  }
+ ]
+}

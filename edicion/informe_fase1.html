@@ -1,0 +1,445 @@
+<title>Edición Maestra del Poemario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&family=IBM+Plex+Sans:wght@400;500;600&family=Caveat:wght@500;600&display=swap">
+<style>
+  :root{
+    --papel:#f7f3e9;
+    --papel-alzado:#fdfaf2;
+    --renglon:#d9d2bf;
+    --tinta:#2b4a8b;
+    --tinta-titulo:#1c2a4a;
+    --texto:#33322c;
+    --lapiz:#6d6a61;
+    --margen-rojo:#a8503c;
+    --ok:#4a6d4f;
+    --borde:#e0d9c6;
+    --sombra:0 1px 2px rgba(28,42,74,.06), 0 8px 24px rgba(28,42,74,.07);
+  }
+  :root:not([data-theme="light"]){
+    @media (prefers-color-scheme: dark){
+      --papel:#171a22;
+      --papel-alzado:#1e222d;
+      --renglon:#2a2f3d;
+      --tinta:#8fa8d8;
+      --tinta-titulo:#dce4f5;
+      --texto:#c9c8c0;
+      --lapiz:#8a8880;
+      --margen-rojo:#c97a63;
+      --ok:#86ab8b;
+      --borde:#2c3140;
+      --sombra:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --papel:#171a22;
+    --papel-alzado:#1e222d;
+    --renglon:#2a2f3d;
+    --tinta:#8fa8d8;
+    --tinta-titulo:#dce4f5;
+    --texto:#c9c8c0;
+    --lapiz:#8a8880;
+    --margen-rojo:#c97a63;
+    --ok:#86ab8b;
+    --borde:#2c3140;
+    --sombra:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--papel);
+    color:var(--texto);
+    font-family:"Literata",Georgia,serif;
+    font-size:1.02rem;
+    line-height:1.65;
+  }
+  .hoja{
+    max-width:46rem;
+    margin:0 auto;
+    padding:0 1.25rem 5rem;
+  }
+  /* ——— héroe: página de cuaderno ——— */
+  header.cuaderno{
+    position:relative;
+    margin:2.5rem auto 3rem;
+    max-width:46rem;
+    background:
+      repeating-linear-gradient(to bottom, transparent 0 1.9rem, var(--renglon) 1.9rem calc(1.9rem + 1px)),
+      var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-radius:4px;
+    box-shadow:var(--sombra);
+    padding:3.2rem 2.5rem 2.6rem 4.4rem;
+  }
+  header.cuaderno::before{
+    content:"";
+    position:absolute;
+    top:0; bottom:0; left:3.1rem;
+    width:1px;
+    background:var(--margen-rojo);
+    opacity:.55;
+  }
+  .eyebrow{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.72rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--margen-rojo);
+    margin:0 0 .6rem;
+  }
+  h1{
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:560;
+    font-size:clamp(1.9rem, 4.6vw, 2.9rem);
+    line-height:1.14;
+    color:var(--tinta-titulo);
+    margin:0 0 .4rem;
+    text-wrap:balance;
+  }
+  .lema{
+    font-family:"Caveat",cursive;
+    font-size:1.45rem;
+    color:var(--tinta);
+    margin:.4rem 0 0;
+  }
+  .firma-informe{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.8rem;
+    color:var(--lapiz);
+    margin-top:1.6rem;
+  }
+  /* ——— cifras ——— */
+  .cifras{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(8.5rem, 1fr));
+    gap:.75rem;
+    margin:0 0 3rem;
+  }
+  .cifra{
+    background:var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-radius:4px;
+    padding:.9rem 1rem .8rem;
+  }
+  .cifra b{
+    display:block;
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:600;
+    font-size:1.7rem;
+    color:var(--tinta);
+    font-variant-numeric:tabular-nums;
+    line-height:1.1;
+  }
+  .cifra span{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.72rem;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    color:var(--lapiz);
+  }
+  h2{
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:560;
+    font-size:1.45rem;
+    color:var(--tinta-titulo);
+    margin:2.8rem 0 .9rem;
+    text-wrap:balance;
+  }
+  h2 .num{
+    color:var(--margen-rojo);
+    font-feature-settings:"tnum";
+    margin-right:.45rem;
+  }
+  p{margin:.75rem 0; max-width:68ch}
+  /* ——— cadena de fidelidad ——— */
+  ol.cadena{
+    list-style:none;
+    margin:1.2rem 0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:.55rem;
+  }
+  ol.cadena li{
+    display:flex;
+    gap:.85rem;
+    align-items:baseline;
+    background:var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-left:3px solid var(--tinta);
+    border-radius:3px;
+    padding:.65rem .95rem;
+  }
+  ol.cadena .paso{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.72rem;
+    font-weight:600;
+    letter-spacing:.08em;
+    color:var(--tinta);
+    white-space:nowrap;
+  }
+  /* ——— rescates: tachado y reescrito ——— */
+  .rescate{
+    background:var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-radius:4px;
+    padding:1rem 1.2rem;
+    margin:.85rem 0;
+    box-shadow:var(--sombra);
+  }
+  .rescate .donde{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.72rem;
+    letter-spacing:.07em;
+    text-transform:uppercase;
+    color:var(--lapiz);
+    margin-bottom:.35rem;
+  }
+  .enmienda{
+    font-size:1.05rem;
+    line-height:1.8;
+  }
+  .enmienda del{
+    color:var(--lapiz);
+    text-decoration-color:var(--margen-rojo);
+    text-decoration-thickness:2px;
+  }
+  .enmienda ins{
+    font-family:"Caveat",cursive;
+    font-size:1.35rem;
+    text-decoration:none;
+    color:var(--tinta);
+    padding-left:.25rem;
+  }
+  .rescate .porque{
+    font-size:.88rem;
+    color:var(--lapiz);
+    margin-top:.4rem;
+  }
+  /* ——— voz conservada ——— */
+  .voces{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.5rem;
+    margin:1rem 0;
+  }
+  .voz{
+    font-family:"Caveat",cursive;
+    font-size:1.3rem;
+    color:var(--tinta);
+    background:var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-radius:999px;
+    padding:.15rem .85rem .2rem;
+  }
+  /* ——— preguntas para Ramón ——— */
+  .preguntas{
+    counter-reset:preg;
+    list-style:none;
+    padding:0;
+    margin:1.2rem 0;
+    display:flex;
+    flex-direction:column;
+    gap:.6rem;
+  }
+  .preguntas li{
+    counter-increment:preg;
+    position:relative;
+    background:var(--papel-alzado);
+    border:1px solid var(--borde);
+    border-radius:4px;
+    padding:.75rem 1rem .75rem 3rem;
+  }
+  .preguntas li::before{
+    content:counter(preg);
+    position:absolute;
+    left:1rem; top:.78rem;
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:600;
+    color:var(--margen-rojo);
+    font-variant-numeric:tabular-nums;
+  }
+  .preguntas .ctx{
+    display:block;
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.72rem;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    color:var(--lapiz);
+    margin-bottom:.15rem;
+  }
+  .preguntas .ms{font-family:"Caveat",cursive; font-size:1.25rem; color:var(--tinta)}
+  /* ——— siguiente ——— */
+  .fases{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));
+    gap:.75rem;
+    margin:1.2rem 0 0;
+  }
+  .fase{
+    border:1px solid var(--borde);
+    border-radius:4px;
+    padding:.9rem 1rem;
+    background:var(--papel-alzado);
+  }
+  .fase b{
+    display:block;
+    font-family:"Fraunces",Georgia,serif;
+    font-weight:600;
+    color:var(--tinta-titulo);
+    margin-bottom:.25rem;
+  }
+  .fase span{font-size:.88rem; color:var(--lapiz)}
+  .estado{
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.68rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    border-radius:999px;
+    padding:.12rem .6rem;
+    border:1px solid var(--borde);
+  }
+  .estado.hecho{color:var(--ok); border-color:var(--ok)}
+  .estado.sigue{color:var(--margen-rojo); border-color:var(--margen-rojo)}
+  footer{
+    margin-top:3.5rem;
+    padding-top:1.2rem;
+    border-top:1px solid var(--borde);
+    font-family:"IBM Plex Sans",system-ui,sans-serif;
+    font-size:.78rem;
+    color:var(--lapiz);
+  }
+  @media (prefers-reduced-motion: no-preference){
+    header.cuaderno, .cifras, section{animation:aparece .5s ease-out both}
+    section:nth-of-type(2){animation-delay:.05s}
+    @keyframes aparece{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+  }
+</style>
+
+<header class="cuaderno">
+  <p class="eyebrow">Informe editorial · Fase 1 completada · 20 de agosto de 2026</p>
+  <h1>Por los caminos y acontecimientos vividos</h1>
+  <p class="lema">Siempre escuchando, siempre aprendiendo, siempre agradecido — Ramón López</p>
+  <p class="firma-informe">Edición maestra digital · verificada página por página contra el manuscrito fotografiado</p>
+</header>
+
+<div class="hoja">
+
+  <div class="cifras">
+    <div class="cifra"><b>158</b><span>páginas manuscritas</span></div>
+    <div class="cifra"><b>39</b><span>poemas</span></div>
+    <div class="cifra"><b>1.410</b><span>versos</span></div>
+    <div class="cifra"><b>123</b><span>párrafos de prólogo</span></div>
+    <div class="cifra"><b>489</b><span>decisiones documentadas</span></div>
+    <div class="cifra"><b>18</b><span>preguntas para Ramón</span></div>
+  </div>
+
+  <section>
+    <h2><span class="num">I.</span>La regla de oro se cumplió</h2>
+    <p>Ni una idea, ni un verso, ni el orden de nada fue alterado. Toda corrección se limitó a ortografía, acentuación y palabras pegadas por el trazo — y cada una quedó registrada con su original, su lectura final y el motivo. Donde el propio Ramón tachó una palabra y escribió otra encima, la edición respeta su última voluntad. Donde una palabra sigue siendo suya y solo suya (<em>lideriza</em>, <em>hicistes</em>, <em>SERVIA</em>), se conserva intacta.</p>
+    <ol class="cadena">
+      <li><span class="paso">Fuente real</span> Los 3 PDF fotográficos del manuscrito, auditados: 39 + 62 + 57 páginas, sin páginas perdidas ni orden alterado.</li>
+      <li><span class="paso">Foto exacta</span> Las 158 fotografías extraídas byte a byte de los PDF — el árbitro final de cada palabra.</li>
+      <li><span class="paso">Edición</span> Cinco editores revisaron línea por línea contra la extracción literal, corrigiendo solo ortografía.</li>
+      <li><span class="paso">Verificación</span> Siete verificadores cotejaron cada página fotografiada contra el texto editado, palabra por palabra.</li>
+      <li><span class="paso">Libro maestro</span> Un único archivo canónico con cobertura comprobada de las 158 páginas; de él nacerán el libro digital, el PDF de imprenta y el audiolibro.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="num">II.</span>Lo que la fotografía rescató</h2>
+    <p>La verificación visual corrigió errores que ninguna transcripción anterior había visto — incluidos algunos que cambiaban el relato:</p>
+
+    <div class="rescate">
+      <div class="donde">Prólogo, pág. 8 · el amigo que inspiró el primer poema</div>
+      <div class="enmienda">Mi gran amigo, cuyo nombre era <del>Raúl</del> <ins>Pío Gil Castellanos</ins></div>
+      <div class="porque">El manuscrito lo dice con claridad, y todo conecta: el poema inaugural es «Homenaje a un amigo — A Pío Gil en su trágica muerte», no «Apio Gil» como leyó el OCR.</div>
+    </div>
+
+    <div class="rescate">
+      <div class="donde">El Silbón II, pág. 58 · un personaje recuperado</div>
+      <div class="enmienda">por órdenes de su <del>abuelo</del> <ins>abuela</ins></div>
+      <div class="porque">Coincide con el epígrafe del propio autor: «Maldición de su Abuela». El OCR había invertido el personaje del relato.</div>
+    </div>
+
+    <div class="rescate">
+      <div class="donde">Pandemia III, pág. 28 · un verso que había desaparecido</div>
+      <div class="enmienda"><ins>Pues es mucha casualidad, que al disminuir los difuntos</ins></div>
+      <div class="porque">La extracción literal omitió el primer verso de la estrofa IX. Está en el manuscrito; volvió a su lugar.</div>
+    </div>
+
+    <div class="rescate">
+      <div class="donde">Cumpleaños de Marisabel, pág. 53 · la última voluntad del autor</div>
+      <div class="enmienda">que en cada año que se <del>cumple</del> <ins>logra</ins></div>
+      <div class="porque">Ramón tachó «cumple» y escribió «LOGRA» encima. La edición toma su capa final — igual que en «CRITICARÍA» (pág. 20) y «VALMI, su victoria» (pág. 42).</div>
+    </div>
+
+    <div class="rescate">
+      <div class="donde">Prólogo, pág. 20 · la palabra exacta</div>
+      <div class="enmienda">se <del>AUTOPROCLAMÓ</del> <ins>«AUTOJURAMENTÓ»</ins></div>
+      <div class="porque">Como también «JAQUEO» (no «saboteo»), «préstamos en el F.M.I.» (no «millones»), «pero creímos que se trataba de una broma» (el OCR había invertido el sentido), y los conspiradores «Santander, Córdoba, Carujo y Serena» con la fecha del 29 de julio.</div>
+    </div>
+
+    <div class="rescate">
+      <div class="donde">Municipio Candelaria, pág. 10 · una página que «no existía»</div>
+      <div class="enmienda"><del>[Página en blanco]</del> <ins>tres fotos pegadas por Ramón</ins></div>
+      <div class="porque">Los toros coleados, la iglesia del pueblo y una calle de Chejendé. Estaba clasificada como página vacía; sus fotos ya forman parte del libro.</div>
+    </div>
+
+    <p>En total: <strong>21 correcciones de gravedad alta</strong>, 40+ medianas y decenas de restituciones menores (comas, mayúsculas de énfasis y grafías del autor que ediciones previas habían «normalizado» sin permiso).</p>
+  </section>
+
+  <section>
+    <h2><span class="num">III.</span>La voz de Ramón, intacta</h2>
+    <p>Estas palabras son suyas y así se quedan — con nota al margen cuando conviene explicar la grafía:</p>
+    <div class="voces">
+      <span class="voz">lideriza</span>
+      <span class="voz">hicistes</span>
+      <span class="voz">entrevistazo</span>
+      <span class="voz">pa' vivirla</span>
+      <span class="voz">arrumar como vasurita</span>
+      <span class="voz">SERVIA</span>
+      <span class="voz">Mejico</span>
+      <span class="voz">HUZARES</span>
+      <span class="voz">COLICEO</span>
+      <span class="voz">harado en el mar</span>
+      <span class="voz">CABALLEREZA DEL SOL</span>
+      <span class="voz">Horoven</span>
+    </div>
+    <p>También se conserva la fecha «En Mayo de 1.812» para la batalla de Pichincha tal como él la escribió — con nota histórica al margen, porque la Regla de Oro manda: el relato es de Ramón.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">IV.</span>Preguntas para Ramón</h2>
+    <p>Dieciocho lecturas quedaron marcadas «revisar»: la palabra se conservó tal como se lee, y solo el autor puede confirmarla. Las principales, para conversar con él frente al manuscrito físico:</p>
+    <ol class="preguntas">
+      <li><span class="ctx">Bolívar y Manuela · folio 132</span>El cuarto verso de la estrofa XII quedó cortado por el encuadre de la foto: <span class="ms">«Hoy es la nación de Bolivia, que no h…»</span> — ¿cómo termina?</li>
+      <li><span class="ctx">Entrenamiento en el exterior · pág. 3</span><span class="ms">«equipos mas selectuos»</span> — ¿quiso decir «selectos», «selectivos», u otra palabra?</li>
+      <li><span class="ctx">La mujer y su «DON» de ser madre · pág. 18</span><span class="ms">«con malovares y azucenas»</span> — ¿qué flor es «malovares»? ¿«malvares»?</li>
+      <li><span class="ctx">Pandemia III · pág. 28</span><span class="ms">«Sin ser crítica melosa»</span> — ¿«melosa» o «malsana»?</li>
+      <li><span class="ctx">El volcán Cotopaxi · pág. 36</span>Escribió <span class="ms">«Touperidis»</span>; el vulcanólogo real se llama Toulkeridis — ¿conservamos su grafía o la corregimos?</li>
+      <li><span class="ctx">Soliloquio con la soledad · pág. 44</span>¿<span class="ms">«Y disfruto»</span> o <span class="ms">«Y disfrutar»</span> con «soledad»? El trazo tiene un borrón.</li>
+      <li><span class="ctx">El hombre cuando es padre · pág. 47</span><span class="ms">«en adoracion prolijo»</span> — ¿«prolijo» (rima con hijos) o «prolija»?</li>
+      <li><span class="ctx">El Silbón I · pág. 54</span>¿<span class="ms">«Ya los padres»</span> o <span class="ms">«Y a los padres»</span>?</li>
+      <li><span class="ctx">La feliz o ingrata vejez · pág. 60</span><span class="ms">«Se enfrenta la diversidad»</span> — ¿«diversidad» o «adversidad»? Y el epígrafe: ¿a los 40 o a los 70 años?</li>
+      <li><span class="ctx">La envidia y la hipocresía · pág. 102 del cuaderno</span><span class="ms">«mentes desuradas»</span> — ¿«desviadas»?</li>
+      <li><span class="ctx">Prólogo · pág. 9</span>La empresa petrolera <span class="ms">«Horoven»</span> — ¿así se llamaba? (¿Oroven? ¿Horowen?)</li>
+      <li><span class="ctx">Prólogo · pág. 22</span>Tras «(Nicolás Maduro)» hay una palabra retocada — ¿es «tuvo»?</li>
+      <li><span class="ctx">Viajes · pág. 120 del cuaderno</span><span class="ms">«a esos regiones»</span> — ¿lo dejamos con su concordancia original o «esas regiones»?</li>
+    </ol>
+    <p>Las cinco restantes son detalles de puntuación y tachaduras ambiguas, listadas en <code>edicion/notas_editoriales.md</code> — el registro completo de las 489 decisiones.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">V.</span>Lo que sigue</h2>
+    <div class="fases">
+      <div class="fase"><b>1 · Edición maestra <span class="estado hecho">Completada</span></b><span>Libro maestro canónico, verificado contra las 158 fotografías del manuscrito.</span></div>
+      <div class="fase"><b>2 · Libro digital <span class="estado sigue">Siguiente</span></b><span>Lectura inmersiva multi-dispositivo, con tipografía de libro, transiciones y tres atmósferas musicales.</span></div>
+      <div class="fase"><b>3 · PDF de imprenta</b><span>Interior 6×9″ estándar Amazon KDP, márgenes espejados, numeración real.</span></div>
+      <div class="fase"><b>4 · Audiolibro</b><span>Narración con voz neuronal en español, sincronizada con el texto — reemplazable por la voz de Ramón cuando él grabe.</span></div>
+    </div>
+  </section>
+
+  <footer>
+    Edición maestra digital de la obra manuscrita de Ramón López · Fase 1 · Los respaldos, reportes de verificación y el registro completo de decisiones viven en <code>C:\Poemario_digital\edicion\</code>.
+  </footer>
+</div>

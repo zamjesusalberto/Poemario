@@ -1,0 +1,67 @@
+{
+ "id": "soliloquio-con-la-soledad",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 150.21,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 2.47
+  },
+  {
+   "seg": "epigrafe",
+   "inicio": 3.47,
+   "fin": 6.52
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 7.52,
+   "fin": 20.43
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 20.98,
+   "fin": 33.82
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 34.37,
+   "fin": 49.08
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 49.63,
+   "fin": 64.83
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 65.38,
+   "fin": 81.41
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 81.96,
+   "fin": 97.73
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 98.28,
+   "fin": 113.08
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 113.63,
+   "fin": 128.61
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 129.16,
+   "fin": 145.31
+  },
+  {
+   "seg": "cierre",
+   "inicio": 145.86,
+   "fin": 150.21
+  }
+ ]
+}

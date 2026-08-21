@@ -1,0 +1,62 @@
+{
+ "id": "corrupcion-pdvsa-imperio-y-oposicion-extremista",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 160.85,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 4.44
+  },
+  {
+   "seg": "estrofa",
+   "inicio": 5.44,
+   "fin": 21.5
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.05,
+   "fin": 38.94
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 39.49,
+   "fin": 56.22
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.77,
+   "fin": 72.66
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 73.21,
+   "fin": 89.62
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 90.17,
+   "fin": 107.02
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 107.57,
+   "fin": 123.32
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 123.87,
+   "fin": 139.8
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 140.35,
+   "fin": 156.36
+  },
+  {
+   "seg": "cierre",
+   "inicio": 156.91,
+   "fin": 160.85
+  }
+ ]
+}

@@ -1,0 +1,1136 @@
+{
+  "seccion": "poemas_parte_2",
+  "rango_paginas_pdf": [1, 27],
+  "elementos": [
+    {
+      "tipo": "poema",
+      "id": "la-envidia-y-la-hipocresia",
+      "titulo": "La envidia y la hipocresía",
+      "titulo_original": "LAENVIDIA Y LA HIPOCRECIA",
+      "epigrafe": "\"Sencillo mensaje a las personas que demuestran en sus acciones o palabras, Lo que no sienten o lo que no son\"",
+      "paginas_pdf": [1, 2],
+      "pagina_manuscrita_inicio": 102,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "La envidia y la hipocresía, son enemigos peligrosos",
+            "Y son muchas las personas, que hoy conviven con ellas",
+            "Aunque son males muy diferentes, ambas son muy peligrosas",
+            "Y la felicidad de otros, los puede convertir en tragedia"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Unos psicólogos dicen, que la ENVIDIA, es un sentimiento negativo",
+            "Otros dicen que se adquiere, en la formación de los hogares.",
+            "Otros comentan que es herencia, y genético es el motivo",
+            "Pero sea como sea que se adquiere, causa problemas muy graves"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Hasta hoy no se conoce, que la HIPOCRESÍA se pueda curar",
+            "Tampoco es conocido, que la envidia tenga tratamiento",
+            "Menos se ha oído decir, que en la Iglesia los pueden ayudar",
+            "O que pedirán Perdón, porque sienten remordimiento"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Cuando tengas un amigo, y observes que es envidioso",
+            "Le puedes hablar de todo, menos contarle tus Logros",
+            "Porque les molestan tus éxitos, y dirán que no son valiosos",
+            "Buscará descalificarte, diciendo que eres un ogro"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Cuando en una persona, le observas la hipocresía",
+            "En su amistad no confíes, ni esperes nunca Lealtad",
+            "Si te felicita por un éxito, manifestando alegría",
+            "Seguro que todo es fingido, no lo tomes con sinceridad"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Por esta razón he decidido, escribir esta poesía",
+            "Y que las personas honestas, eso aspiren de sus amistades.",
+            "Que seleccionen a sus amigos, evitando la hipocresía",
+            "Que de manera silenciosa, ocasiona calamidades"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Todo lo aquí escrito, no ha sido nada inventado",
+            "Tampoco ha sido para rellenar, páginas que no dicen nada",
+            "Son mensajes para prevenir, personas bien intencionadas",
+            "Que se cuiden de mentes desuradas, ya que siempre son amargadas"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "A los hipócritas y los envidiosos, no los cura sino su conciencia",
+            "Sólo cuando son sinceros, con los amigos y los compañeros",
+            "Cuando con honestidad reconocen, a colegas por su eficiencia",
+            "Y que a su buen vecino felicite, por el estreno de su carro nuevo"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 22-02-2021",
+      "notas": [
+        { "pagina": 1, "original": "LAENVIDIA Y LA HIPOCRECIA", "editado": "LA ENVIDIA Y LA HIPOCRESÍA", "razon": "título: separación de palabras pegadas y ortografía inequívoca (HIPOCRECIA→HIPOCRESÍA); se conserva la grafía del autor en titulo_original", "confianza": "alta" },
+        { "pagina": 1, "original": "Cencillo mensaje", "editado": "Sencillo mensaje", "razon": "ortografía inequívoca en el epígrafe; el manuscrito escribe 'Cencillo'", "confianza": "alta" },
+        { "pagina": 1, "original": "la hipperecia", "editado": "la hipocresía", "razon": "error de OCR; el manuscrito dice 'hipocrecia' (grafía del autor), se aplica la misma corrección ortográfica que en el título", "confianza": "alta" },
+        { "pagina": 1, "original": "que hoy conviven con ellous", "editado": "que hoy conviven con ellas", "razon": "lectura del manuscrito (pag_1_img_1.jpeg): 'ellas'; coincide con el borrador", "confianza": "alta" },
+        { "pagina": 1, "original": "ambas son may peligrosas", "editado": "ambas son muy peligrosas", "razon": "error de OCR de trazo; manuscrito 'muy'", "confianza": "alta" },
+        { "pagina": 1, "original": "Unos psicologos dicer", "editado": "Unos psicólogos dicen", "razon": "error de OCR; manuscrito 'dicen'", "confianza": "alta" },
+        { "pagina": 1, "original": "en la formacion or los frogares", "editado": "en la formación de los hogares", "razon": "lectura del manuscrito: 'en la formacion de los hogares'; 'or' y 'frogares' son ruido de OCR", "confianza": "alta" },
+        { "pagina": 1, "original": "que es herencia, genetico es el motivo", "editado": "que es herencia, y genético es el motivo", "razon": "el manuscrito incluye la conjunción 'Y' que el OCR omitió", "confianza": "alta" },
+        { "pagina": 1, "original": "estrofa II terminaba en 'Pero sea como sea que se adquiere,' y la III comenzaba con 'Causa problemas muy graves'", "editado": "verso único 'Pero sea como sea que se adquiere, causa problemas muy graves' cerrando la estrofa II", "razon": "división de versos según el manuscrito: es un solo renglón al final de la estrofa II; la III comienza en 'Hasta hoy no se conoce'", "confianza": "alta" },
+        { "pagina": 1, "original": "quela HIPOGRECIA / quela envidia", "editado": "que la HIPOCRESÍA / que la envidia", "razon": "separación de palabras pegadas y ortografía inequívoca; se conserva el énfasis en mayúsculas del autor", "confianza": "alta" },
+        { "pagina": 1, "original": "Menos se ha ido dear", "editado": "Menos se ha oído decir", "razon": "lectura del manuscrito: 'se ha oido decir'; el OCR fragmentó la frase", "confianza": "alta" },
+        { "pagina": 1, "original": "que podiran Perdon", "editado": "O que pedirán Perdón", "razon": "lectura del manuscrito: 'O que pediran Perdon'; el OCR omitió la 'O' inicial y deformó 'pediran'; se conserva la mayúscula de 'Perdón'", "confianza": "alta" },
+        { "pagina": 1, "original": "ni esperes munca Lealtad", "editado": "ni esperes nunca Lealtad", "razon": "error de OCR; manuscrito 'nunca'; se conserva la mayúscula de 'Lealtad'", "confianza": "alta" },
+        { "pagina": 1, "original": "Si te felierta por un exito", "editado": "Si te felicita por un éxito", "razon": "lectura del manuscrito y borrador: 'felicita'", "confianza": "alta" },
+        { "pagina": 1, "original": "nolo tomes", "editado": "no lo tomes", "razon": "separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 1, "original": "IDEAL", "editado": "(línea descartada)", "razon": "descartada-por-OCR: membrete impreso de la marca del papel del cuaderno, visible al pie de la página; no es verso", "confianza": "alta" },
+        { "pagina": 2, "original": "escribir esto poesia", "editado": "escribir esta poesía", "razon": "lectura del manuscrito: 'esta poesia'", "confianza": "alta" },
+        { "pagina": 2, "original": "eso aspiren desus amistades", "editado": "eso aspiren de sus amistades", "razon": "separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 2, "original": "eurtando la hipocrecia", "editado": "evitando la hipocresía", "razon": "lectura del manuscrito y borrador: 'evitando'", "confianza": "alta" },
+        { "pagina": 2, "original": "ocaciona calamidades", "editado": "ocasiona calamidades", "razon": "ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 2, "original": "preginas que que no dicen nada", "editado": "páginas que no dicen nada", "razon": "'preginas' es error de OCR por 'paginas'; 'que que' es duplicación de OCR (el manuscrito escribe un solo 'que')", "confianza": "alta" },
+        { "pagina": 2, "original": "Qup se eviden de mentes desuradas", "editado": "Que se cuiden de mentes desuradas", "razon": "lectura del manuscrito (pag_2_img_1.jpeg): 'Que se cuiden'; coincide con el borrador", "confianza": "alta" },
+        { "pagina": 2, "original": "desuradas", "editado": "desuradas (conservada)", "razon": "revisar: palabra de lectura incierta en el manuscrito; podría ser 'desviadas' ('mentes desviadas'), pero la grafía no es inequívoca; se conserva tal cual pendiente de confirmar con el autor", "confianza": "revisar" },
+        { "pagina": 2, "original": "Alos hipocritas y los envidiosus, nolos curasino su conciencia", "editado": "A los hipócritas y los envidiosos, no los cura sino su conciencia", "razon": "separación de palabras pegadas y OCR ('envidiosus'); confirmado en el manuscrito", "confianza": "alta" },
+        { "pagina": 2, "original": "con honestidad rpconocen, colegas por su eficiencia", "editado": "con honestidad reconocen, a colegas por su eficiencia", "razon": "'rpconocen' error de trazo/OCR por 'reconocen'; el manuscrito muestra una partícula ('a') entre la coma y 'colegas', coincidente con el borrador", "confianza": "media" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [3],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_3_img_1.jpeg",
+      "descripcion": "Recorte de prensa (sección 'sociedad') incluido por el autor: ilustración de un monstruo sombrío exhalando fuego sobre una figura humana que huye, bajo el titular «'Armarse' contra la violencia». Folio manuscrito 105.",
+      "asociado_a": "la-violencia-y-la-seguridad",
+      "posicion": "antes",
+      "texto_acompanante": "'Armarse' contra la violencia. La emoción generalizada del momento es el miedo, pero podemos protegernos de esto mediante mecanismos de salud mental y de solidaridad entre familias e instituciones. Dos especialistas en psicología reflexionan en lo que nos preocupa."
+    },
+    {
+      "tipo": "poema",
+      "id": "la-violencia-y-la-seguridad",
+      "titulo": "La violencia y la seguridad",
+      "titulo_original": "LA VIOLENCIA YLA SEGURIDAD",
+      "epigrafe": "\"Dedicada a la violencia que tiene acosada a la sociedad\"",
+      "paginas_pdf": [4, 5],
+      "pagina_manuscrita_inicio": 106,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Estando residenciado en Quito, procedente de Guayaquil",
+            "Me he informado un poco, de la violencia en general",
+            "Que azota al Ecuador, por la actitud hamponil",
+            "En la mayoría de los estados, y también en la capital"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Cuando se revisa la prensa, en especial fines de semana",
+            "Se pueden apreciar los muertos, y se dice que por las drogas",
+            "Y por rencillas personales, que son difíciles de evitarlas",
+            "Los tiroteos son comunes, en las calles y especiales zonas"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "En esta última década, además de la pandemia",
+            "En la mayoría de países, de la América Latina",
+            "Ha surgido una angustia, que hace temblar a las piernas",
+            "Y es el miedo a la violencia, por las muertes que origina"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Si a la delincuencia común, y a las bandas de Narcotráfico",
+            "Se agrega la inseguridad, por deficiencia policial",
+            "Y si al comerciante y al ciudadano de a pie, son víctimas de los atracos",
+            "La sociedad en general, se ve indefensa ante el caos Infernal"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Como si esto fuera poco, hay algo peor que nos acosa",
+            "Y es que algunos agentes, son cómplices de los criminales.",
+            "Alquilan armas y los uniformes, para usarlas en otra \"Cosa\"",
+            "Y así se les facilita el crimen, y agentes ocultan los males"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Cuando el ciudadano común, es víctima de la violencia existente",
+            "Y cualquiera que sea el delito, que le está causando el mal",
+            "Le dejará una huella, que es muy profunda en su mente",
+            "Causándole depresión, y una herida sin igual."
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Los gobiernos tienen la obligación, de proteger a los ciudadanos",
+            "Y son responsables directos, de políticas de seguridad",
+            "Por eso es que las leyes, le ponen el poder en sus manos",
+            "Para establecer programas, que protejan la sociedad"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Como puede observarse, la sociedad pide clemencia",
+            "Ante el ataque constante, de la violencia que mata",
+            "Los gobiernos que no logran, superar la ineficiencia",
+            "Para que todos vivamos, en Paz y tranquilidad sensata"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Si la emoción generalizada es el miedo, y no hay acción contra la violencia",
+            "La sociedad como un todo, buscará por sus medios protegerse",
+            "Por mecanismos de salud mental, y de unión contra la delincuencia",
+            "Solidaridad para armarse, y entre familias defenderse."
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 07-03-2.023",
+      "notas": [
+        { "pagina": 4, "original": "LA VIOLENCIA YLA SEGURIDAD", "editado": "LA VIOLENCIA Y LA SEGURIDAD", "razon": "título: separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 4, "original": "procedente de Guayaquid", "editado": "procedente de Guayaquil", "razon": "error de OCR; manuscrito 'Guayaquil'", "confianza": "alta" },
+        { "pagina": 4, "original": "He he informado un poco", "editado": "Me he informado un poco", "razon": "el trazo inicial del manuscrito es ambiguo (M/H), pero el sentido en primera persona es inequívoco y el borrador lee 'Me he informado'", "confianza": "media" },
+        { "pagina": 4, "original": "Que azota of Ecuador", "editado": "Que azota al Ecuador", "razon": "error de OCR; manuscrito 'al Ecuador'", "confianza": "alta" },
+        { "pagina": 4, "original": "por la actitud amponil", "editado": "por la actitud hamponil", "razon": "ortografía: voz derivada de 'hampón' escrita sin h por el autor; se repone la h conservando el regionalismo", "confianza": "media" },
+        { "pagina": 4, "original": "Cuando se revisa la prensor", "editado": "Cuando se revisa la prensa", "razon": "error de OCR; manuscrito 'prensa'", "confianza": "alta" },
+        { "pagina": 4, "original": "Sepudden apreciar los muertos, y se dice que por lus drogas", "editado": "Se pueden apreciar los muertos, y se dice que por las drogas", "razon": "separación de palabras pegadas y OCR ('lus'→'las')", "confianza": "alta" },
+        { "pagina": 4, "original": "que son dificiles de entarlas", "editado": "que son difíciles de evitarlas", "razon": "lectura del manuscrito (pag_4_img_1.jpeg): 'de evitarlas'; coincide con el borrador", "confianza": "alta" },
+        { "pagina": 4, "original": "Siala deltevencia comien, yalas bandas de Narcotrafico", "editado": "Si a la delincuencia común, y a las bandas de Narcotráfico", "razon": "lectura del manuscrito: 'Si a la delincuencia común, y a las bandas'; el OCR fusionó y deformó las palabras", "confianza": "alta" },
+        { "pagina": 4, "original": "por deficienaa policial", "editado": "por deficiencia policial", "razon": "error de OCR", "confianza": "alta" },
+        { "pagina": 4, "original": "Y si al comerecante y of cuidadano de aple, son vietimas de los atracos", "editado": "Y si al comerciante y al ciudadano de a pie, son víctimas de los atracos", "razon": "errores de OCR; el manuscrito dice 'comerecante' (trazo por 'comerciante'), 'al ciudadano de a pie' y 'victimas'", "confianza": "alta" },
+        { "pagina": 4, "original": "se vé indepensa ante el caos Infernal", "editado": "se ve indefensa ante el caos Infernal", "razon": "'indepensa' error de trazo por 'indefensa'; en el manuscrito 'Infernal' es corrección del propio autor escrita sobre una palabra tachada; se retira la tilde incorrecta de 'vé'", "confianza": "alta" },
+        { "pagina": 4, "original": "Yası seles facilita el crimen, agentes ocultan los males", "editado": "Y así se les facilita el crimen, y agentes ocultan los males", "razon": "separación de palabras pegadas; el manuscrito incluye la conjunción 'y' ante 'agentes' que el OCR omitió", "confianza": "alta" },
+        { "pagina": 4, "original": "IDEAL", "editado": "(línea descartada)", "razon": "descartada-por-OCR: membrete impreso del papel del cuaderno al pie de la página", "confianza": "alta" },
+        { "pagina": 5, "original": "el cudadano comun, es victima dela violencio existente", "editado": "el ciudadano común, es víctima de la violencia existente", "razon": "errores de OCR y palabras pegadas", "confianza": "alta" },
+        { "pagina": 5, "original": "Y cualquiera que sea ef delito, que le esta causando et mal", "editado": "Y cualquiera que sea el delito, que le está causando el mal", "razon": "errores de OCR ('ef', 'et' por 'el')", "confianza": "alta" },
+        { "pagina": 5, "original": "que es muy profundo en su mente", "editado": "que es muy profunda en su mente", "razon": "lectura del manuscrito (pag_5_img_1.jpeg): 'profunda'; coincide con el borrador", "confianza": "alta" },
+        { "pagina": 5, "original": "Causandole depreción", "editado": "Causándole depresión", "razon": "ortografía inequívoca ('deprecion' por 'depresión')", "confianza": "alta" },
+        { "pagina": 5, "original": "son responsables directos", "editado": "Y son responsables directos", "razon": "el manuscrito incluye la conjunción 'Y' inicial que el OCR omitió", "confianza": "alta" },
+        { "pagina": 5, "original": "le poney el poder en sus manos", "editado": "le ponen el poder en sus manos", "razon": "error de OCR; manuscrito 'ponen'", "confianza": "alta" },
+        { "pagina": 5, "original": "que protejan ta sociedad", "editado": "que protejan la sociedad", "razon": "error de OCR ('ta' por 'la')", "confianza": "alta" },
+        { "pagina": 5, "original": "bomo puede observarse, la sociedad pide elemencia", "editado": "Como puede observarse, la sociedad pide clemencia", "razon": "errores de OCR ('bomo', 'elemencia'); manuscrito 'Como' y 'clemencia'", "confianza": "alta" },
+        { "pagina": 5, "original": "Ante el ataque costante, de la violencia que motor", "editado": "Ante el ataque constante, de la violencia que mata", "razon": "lectura del manuscrito: 'que mata' (el OCR leyó 'motor'); 'costante' se corrige a 'constante' por ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 5, "original": "que todos vivamos, en pazy Paz y tranquilidant senzato", "editado": "Para que todos vivamos, en Paz y tranquilidad sensata", "razon": "lectura del manuscrito: 'Para que todos vivamos, en Paz y tranquilidad senzato'; el OCR duplicó 'paz' y omitió 'Para'", "confianza": "alta" },
+        { "pagina": 5, "original": "senzato", "editado": "sensata", "razon": "palabra extraña resuelta por contexto y rima ('mata'/'sensata'): 'tranquilidad sensata'; la vocal final del manuscrito es ambigua", "confianza": "media" },
+        { "pagina": 5, "original": "LX", "editado": "IX", "razon": "numeración de estrofa: el manuscrito muestra 'IX' (el OCR leyó 'LX')", "confianza": "alta" },
+        { "pagina": 5, "original": "como untodo", "editado": "como un todo", "razon": "separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 5, "original": "I de union contra la delicuencia", "editado": "y de unión contra la delincuencia", "razon": "'I' error de OCR por 'y'; 'delicuencia' ortografía inequívoca por 'delincuencia'", "confianza": "alta" },
+        { "pagina": 5, "original": "Solaridad para armarse", "editado": "Solidaridad para armarse", "razon": "ortografía inequívoca: el manuscrito escribe 'Solaridad' por 'Solidaridad' (eco del recorte de prensa de la pág. 3 que habla de solidaridad)", "confianza": "alta" },
+        { "pagina": 5, "original": "RAMON Loper", "editado": "Ramón López", "razon": "firma: error de OCR ('Loper')", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [6],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_6_img_1.jpeg",
+      "descripcion": "Collage de tres recortes incluido por el autor: un hombre gesticulando airadamente en un restaurante, una multitud en protesta y una mujer en un escenario de destrucción (posible zona de guerra). Al pie, el membrete IDEAL del papel.",
+      "asociado_a": "la-violencia-y-la-seguridad",
+      "posicion": "despues",
+      "texto_acompanante": "¿Qué está pasando con el respeto por los demás?"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [7],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_7_img_1.jpeg",
+      "descripcion": "Recorte de prensa incluido por el autor: fotografía del monumento a la Mitad del Mundo en Quito con turistas en primer plano, fechado a mano 'SEPTIEMBRE 14 2.022'. Crédito de la foto: EFE.",
+      "asociado_a": "en-la-mitad-del-mundo",
+      "posicion": "antes",
+      "texto_acompanante": "SEPTIEMBRE 14 2.022 — El monumento a la Mitad del Mundo, en el norte de Quito, es uno de los sitios preferidos de turistas nacionales y foráneos. (La línea suelta 'INFORMACIÓN DEL' es un fragmento de cabecera del periódico recortado.)"
+    },
+    {
+      "tipo": "poema",
+      "id": "en-la-mitad-del-mundo",
+      "titulo": "En la mitad del mundo",
+      "titulo_original": "EN LA MITAD DEL MUNDO",
+      "epigrafe": "\"A mi hijo Carlos, en nuestra visita al monumento de la mitad del mundo en Quito - Ecuador\"",
+      "paginas_pdf": [8],
+      "pagina_manuscrita_inicio": 110,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Al mirar la foto tomada, de tu figura en el monumento",
+            "De la \"mitad del mundo\", en nuestro viaje reciente",
+            "Me inspiró para escribirte, estos versos en el momento",
+            "Del padre que se queda en casa, y el hijo que sigue Ausente"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "El mundo se mueve constante y nosotros junto a él",
+            "A veces causando sismos, y a veces con normalidad",
+            "Así mismo es nuestra vida, Cambiante como tropel",
+            "Que a veces causa alegría, y a veces contrariedad"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Pero a todo hay que hacerle frente, con fuerza y optimismo",
+            "Buscando un mejor nivel, que nos dé satisfacción",
+            "Con el esfuerzo constante, que siempre enseña el camino",
+            "Pa que los entuertos no logren, quitar el nivel superior"
+          ]
+        },
+        {
+          "numero": "P.D.",
+          "versos": [
+            "P. D. El monumento a la \"MITAD DEL MUNDO\" fue construido en homenaje a los sabios Franceses: Luis Godin, PEDRO BOUGER Y CARLOS LACONDOMINE, quienes entre los años 1736 y 1744, midiendo el arco del meridiano Ecuatorial, dedujeron la \"forma de la tierra\""
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 30-09-2.022",
+      "notas": [
+        { "pagina": 8, "original": "en Quito - Ecuador (sin comilla de cierre)", "editado": "en Quito - Ecuador\"", "razon": "puntuación mínima: cierre de las comillas abiertas del epígrafe", "confianza": "alta" },
+        { "pagina": 8, "original": "monumento dela mitad del mundo", "editado": "monumento de la mitad del mundo", "razon": "separación de palabras pegadas en el epígrafe", "confianza": "alta" },
+        { "pagina": 8, "original": "la foto tomoda, detu figura", "editado": "la foto tomada, de tu figura", "razon": "error de OCR ('tomoda') y palabras pegadas", "confianza": "alta" },
+        { "pagina": 8, "original": "el hijo que sigue Ausente", "editado": "y el hijo que sigue Ausente", "razon": "el manuscrito incluye la conjunción 'Y' que el OCR omitió (pag_8_img_1.jpeg); se conserva la mayúscula de 'Ausente'", "confianza": "alta" },
+        { "pagina": 8, "original": "A veces causando sismos, a veces con normalidad", "editado": "A veces causando sismos, y a veces con normalidad", "razon": "el manuscrito incluye 'y' que el OCR omitió", "confianza": "alta" },
+        { "pagina": 8, "original": "11 / 111", "editado": "II / III", "razon": "numeración de estrofas: el OCR leyó los números romanos como dígitos", "confianza": "alta" },
+        { "pagina": 8, "original": "un mejor nwel", "editado": "un mejor nivel", "razon": "error de OCR; manuscrito 'nivel'", "confianza": "alta" },
+        { "pagina": 8, "original": "Luis Gooin", "editado": "Luis Godin", "razon": "lectura del manuscrito: 'GODIN' (el sabio francés Louis Godin); el OCR leyó 'Gooin'", "confianza": "alta" },
+        { "pagina": 8, "original": "PEDRO BOUGER Y CARLOS LACONDOMINE", "editado": "PEDRO BOUGER Y CARLOS LACONDOMINE (conservado)", "razon": "revisar: nombres históricos castellanizados por el autor (Pierre Bouguer y Carlos María de La Condamine); se conserva su grafía y se deja constancia para el editor humano", "confianza": "revisar" },
+        { "pagina": 8, "original": "mi diendo el arco", "editado": "midiendo el arco", "razon": "palabra partida por salto de línea en el manuscrito", "confianza": "alta" },
+        { "pagina": 8, "original": "2", "editado": "(línea descartada)", "razon": "descartada-por-OCR: corresponde a un garabato/numeral tachado por el propio autor entre la estrofa III y la P.D.; no es verso ni folio", "confianza": "alta" },
+        { "pagina": 8, "original": "IDEAL", "editado": "(línea descartada)", "razon": "descartada-por-OCR: membrete impreso del papel del cuaderno", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [9],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_9_img_1.jpeg",
+      "descripcion": "Fotografía personal a color pegada por el autor: una pareja (mujer con chal blanco y hombre de traje claro y sombrero amarillo) ante una decoración de globos dorados que forman el número 40; celebración de un aniversario número cuarenta.",
+      "asociado_a": "los-cuarenta-40-anos-de-edad",
+      "posicion": "antes",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "poema",
+      "id": "los-cuarenta-40-anos-de-edad",
+      "titulo": "Los cuarenta (40) años de edad",
+      "titulo_original": "LOS CUARENTA (40) AÑOS DE EDAD",
+      "epigrafe": null,
+      "paginas_pdf": [10, 11],
+      "pagina_manuscrita_inicio": 112,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Este poema es dedicado, a trabajadores en general",
+            "En especial los adultos, cerca de cumplir cuarenta",
+            "Para informarlos mejor, de lo crucial de la edad",
+            "Para tomar precauciones, y no sufrir una vejez en Pobreza"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Al cumplir cuarenta años de edad, es el tiempo para analizar",
+            "Las metas que se han cumplido, y el resultado Logrado",
+            "Pues se ha ido la mitad de vida, y de tiempo para batallar",
+            "Y es la edad apropiada, para pensar, como será vivir retirado"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Los cuarenta es la edad, de mirar bien el horizonte",
+            "Porque después de los 50 años, no son nada fácil los empleos",
+            "Y es tiempo todavía, de ubicarse como corresponde",
+            "De buscar una inversión, y evitar los gastos sólo en paseos"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Se debe meditar con calma, pues ya se es adulto mayor",
+            "Y muy pronto se llegará, al medio siglo de vida",
+            "Donde el tiempo no perdona, ni se llora por amor",
+            "Y se deben evitar errores, porque saldrán cuesta arriba"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "No se trata de sacrificar, la juventud por la vejez",
+            "Sino de evitar lo superfluo, y pensar con madurez",
+            "De que la energía se aleja por la edad, y el trabajo por ley",
+            "Y hay que tratar que a la tercera edad no se sufra por escasez"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Que se disfrute la juventud, con felicidad y placer",
+            "Que el adulto se preocupe, por el hogar y los hijos",
+            "Que el adulto mayor analice, La Jubilación y vejez",
+            "Y la Tercera edad sea de paz, sin sufrimiento prolijo."
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Lo que se desea indicar, es que al pasar de los cuarenta",
+            "Para pasar una digna vejez, es que haya algo de producción",
+            "Elaborar un proyecto, para trabajar por tu cuenta",
+            "o asegurar un trabajo, donde den una Jubilación"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "El hombre que ha trabajado, durante 20 o 40 años",
+            "Pasando parte de su vida, en un duro batallar",
+            "Merece una tranquila vejez, y como tal respetarlo",
+            "Con una jubilación, que dignifique su etapa final"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Todo lo aquí señalado, es producto de la realidad",
+            "Proviene de la experiencia, vivida por varios amigos",
+            "A unos porque no los jubilaron, y otros por no meditar",
+            "Los sorprendió la vejez, sin ahorros y sin haber invertido."
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Al escribir este poema, en el corazón me nace una esperanza",
+            "Que el adulto tome a tiempo, precauciones para la vejez",
+            "Pues es la etapa final, donde ya no se espera bonanza",
+            "Y merece vivir dignamente, y no sufrir de escasez"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 20-12-2020",
+      "notas": [
+        { "pagina": 9, "original": "404", "editado": "(línea descartada)", "razon": "descartada-por-OCR: línea numérica suelta en la página de la fotografía; muy probablemente lectura errónea del folio manuscrito '111', incoherente como verso", "confianza": "alta" },
+        { "pagina": 10, "original": "no sufrir una vejez en Pobresa", "editado": "y no sufrir una vejez en Pobreza", "razon": "el manuscrito (pag_10_img_1.jpeg) incluye la conjunción 'y'; 'Pobresa'→'Pobreza' ortografía inequívoca conservando la mayúscula del autor", "confianza": "alta" },
+        { "pagina": 10, "original": "Las metas quese han cumplido, el resultado Logrado", "editado": "Las metas que se han cumplido, y el resultado Logrado", "razon": "separación de palabras pegadas; el manuscrito incluye 'y' que el OCR omitió", "confianza": "alta" },
+        { "pagina": 10, "original": "yes la edad apropiacta", "editado": "Y es la edad apropiada", "razon": "palabras pegadas y error de trazo ('apropiacta'); el manuscrito dice 'apropiada'", "confianza": "alta" },
+        { "pagina": 10, "original": "evitar los gastos sólo en paseas", "editado": "y evitar los gastos sólo en paseos", "razon": "el manuscrito dice 'paseos' e incluye 'y' tras la coma", "confianza": "alta" },
+        { "pagina": 10, "original": "pues you sees adulto mayor", "editado": "pues ya se es adulto mayor", "razon": "lectura del manuscrito: 'pues ya se es adulto mayor'; el OCR produjo 'you sees'", "confianza": "alta" },
+        { "pagina": 10, "original": "muy pronto se llegará, af medio siglo", "editado": "Y muy pronto se llegará, al medio siglo", "razon": "el manuscrito incluye 'Y' inicial; 'af' error de OCR por 'al'", "confianza": "alta" },
+        { "pagina": 10, "original": "Donde el tiempo no perdonou ni se llora por amer", "editado": "Donde el tiempo no perdona, ni se llora por amor", "razon": "lectura del manuscrito: 'no perdona, ni se llora por amor' (rima con 'mayor')", "confianza": "alta" },
+        { "pagina": 10, "original": "pensar con maderez", "editado": "pensar con madurez", "razon": "error de trazo/OCR; manuscrito 'madurez' (rima con 'vejez')", "confianza": "alta" },
+        { "pagina": 10, "original": "la energia se alea porla edad", "editado": "la energía se aleja por la edad", "razon": "lectura del manuscrito: 'se aleja'; palabras pegadas separadas", "confianza": "alta" },
+        { "pagina": 10, "original": "que ala tercera ed. edod nose sufra por escases", "editado": "que a la tercera edad no se sufra por escasez", "razon": "duplicación de trazo ('ed. edod' por 'edad'), palabras pegadas y ortografía inequívoca ('escases'→'escasez')", "confianza": "alta" },
+        { "pagina": 10, "original": "Que se disfoute la juvented", "editado": "Que se disfrute la juventud", "razon": "errores de OCR; manuscrito 'disfrute la juventud'", "confianza": "alta" },
+        { "pagina": 10, "original": "La Tercera edad sea de paz", "editado": "Y la Tercera edad sea de paz", "razon": "el manuscrito incluye la conjunción 'Y' inicial que el OCR omitió", "confianza": "alta" },
+        { "pagina": 10, "original": "IDEAL", "editado": "(línea descartada)", "razon": "descartada-por-OCR: membrete impreso del papel del cuaderno", "confianza": "alta" },
+        { "pagina": 11, "original": "al pasar deloseuarenta", "editado": "al pasar de los cuarenta", "razon": "separación de palabras pegadas con ruido de OCR", "confianza": "alta" },
+        { "pagina": 11, "original": "Elabor un proyecto", "editado": "Elaborar un proyecto", "razon": "el manuscrito escribe 'Elabor' (pag_11_img_1.jpeg); se completa como infinitivo por paralelismo con 'o asegurar un trabajo'; conviene confirmar con el autor", "confianza": "media" },
+        { "pagina": 11, "original": "trabajar portu cuenta / parte desuvida", "editado": "trabajar por tu cuenta / parte de su vida", "razon": "separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 11, "original": "sufrir de escazes", "editado": "sufrir de escasez", "razon": "ortografía inequívoca (rima con 'vejez')", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "cumpleanos-setenta-y-ocho",
+      "titulo": "Cumpleaños \"setenta y ocho\"",
+      "titulo_original": "CUMPLEAÑOS \"SETENTAYOCHO\"",
+      "epigrafe": "\"A mi esposa EDILIA con el cariño de siempre\"",
+      "paginas_pdf": [12, 13],
+      "pagina_manuscrita_inicio": 114,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Hoy que cumples un nuevo año, y rodeada de todos los tuyos",
+            "No te importe el lugar, ni tampoco cuál es la edad",
+            "Sólo es más interesante, que tú sientas el orgullo",
+            "De saber que estamos Juntos, deseándote felicidad"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Como una rosa en capullo, en un Jardín florecido",
+            "La vi pasar con elegancia, una tarde dominguera",
+            "Allí en silencio me propuse, a seguirla sin hacer ruido",
+            "Para hablarle con dulzura, para lograr que me atendiera"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Un cuatro de septiembre, como un día cualquiera",
+            "Fue una fecha especial, que el creador seleccionó",
+            "Para que la niña Edilia, como un ángel naciera",
+            "Y con la gracia que salió, sólo a ella se lo concedió"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Así fue como empezó, el feliz romance Juvenil",
+            "Que terminó en el altar, de fino y blanco velo",
+            "Queriendo el señor que allí, Jurara con todo mi sentir",
+            "Que sigue siendo hasta hoy, la razón de mi desvelo"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Hoy recuerdo con agrado, su ondulada cabellera",
+            "Que a sus hombros muy erguidos, caía como una cascada",
+            "Que con su porte al caminar, como Joven quinceañera",
+            "Entre todas la hacía, la Joven más codiciada"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Al cumplir un año más, de tu maravillosa existencia",
+            "Lo festejo Junto a ti, con cariño desbordado",
+            "Por ser un año más, de una feliz convivencia",
+            "Que la vida en su afán, con amor nos ha brindado"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Es hermoso recordar, bellos tiempos dorados",
+            "Cuando a la mente nos llegan, historias que dejan huella",
+            "Es revivir un pasado, que el tiempo y dios te ha dado",
+            "El honor de ser hoy, esposa, madre y abuela"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 04-09-2.020",
+      "notas": [
+        { "pagina": 12, "original": "211", "editado": "(línea descartada)", "razon": "descartada-por-OCR: línea numérica suelta bajo el folio 114; no es folio coherente con la secuencia (102-129) ni verso", "confianza": "alta" },
+        { "pagina": 12, "original": "CUMPLEAÑOS \"SETENTAYOCHO\"", "editado": "Cumpleaños \"setenta y ocho\" (título editorial)", "razon": "separación de palabras pegadas solo en la capitalización editorial; titulo_original conserva la grafía del manuscrito", "confianza": "alta" },
+        { "pagina": 12, "original": "Note importe el lugar", "editado": "No te importe el lugar", "razon": "separación de palabras pegadas", "confianza": "alta" },
+        { "pagina": 12, "original": "La vi a ser con elegancia", "editado": "La vi pasar con elegancia", "razon": "lectura del manuscrito (pag_12_img_1.jpeg): 'La vi pasar'; el OCR leyó 'a ser'; coincide con el borrador", "confianza": "alta" },
+        { "pagina": 12, "original": "Para hablarle con dulsura", "editado": "Para hablarle con dulzura", "razon": "ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 12, "original": "Juntos / Jardin / Jurara / Joven / Junto", "editado": "(conservadas las J mayúsculas)", "razon": "rasgo caligráfico habitual del autor; se conserva como parte de su voz gráfica", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [13],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_13_img_1.jpeg",
+      "descripcion": "Fotografía pegada por el autor al pie de la página 13 (folio bajo el cierre del poema): una mujer abrigada con chaqueta azul y gorro, sentada en la nieve, sonriendo; sobre la foto se lee un rótulo tipo 'Our Year'. Retrato de la esposa del autor en el viaje a Europa.",
+      "asociado_a": "cumpleanos-setenta-y-ocho",
+      "posicion": "despues",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "poema",
+      "id": "anhelos-cumplidos",
+      "titulo": "Anhelos cumplidos",
+      "titulo_original": "ANHELOS CUMPLIDOS",
+      "epigrafe": null,
+      "paginas_pdf": [14, 15],
+      "pagina_manuscrita_inicio": 116,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Cuando algo es anhelado, va más allá del deseo",
+            "Y fue lo que me ocurrió, estudiando secundaria",
+            "Al anhelar conocer, el continente europeo",
+            "Por información que obtenía, de Televisión y prensa diaria"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "El anhelo tuvo su origen, al leer sobre Inglaterra",
+            "De su poderío naval, y su desarrollo industrial",
+            "Sobre la tecnología Alemana, y sus equipos de guerra",
+            "Sobre la revolución francesa, y la monarquía imperial"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Sobre el terrible holocausto, y el abuso de los nazis",
+            "Sobre la ambición de Hitler, en la II guerra mundial",
+            "Sobre la derrota de Alemania, que no fue nada fácil",
+            "Y la recuperación de europa, de su destrucción total"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Al leer sobre Napoleón, y sobre el imperio romano",
+            "El Libro de los \"Miserables\", del escritor Victor Hugo",
+            "Sobre la \"cuna\" de los \"papas\", y el estado del vaticano",
+            "Sobre Cristóbal Colón, y el triste final que tuvo"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Pero pasaba la Juventud, y la ocasión no llegaba",
+            "Llegó el adulto mayor, y también la tercera edad",
+            "Se borraba la esperanza, y el anhelo se marchitaba",
+            "Pero seguía una ilusión, quizás como necedad"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Con el pasar de los años, llegaron cambios en Venezuela",
+            "Y el hijo Carlos me dice: papá, me marcho para europa",
+            "Tengo alguna información, de una oportunidad muy buena",
+            "Ya tengo todo arreglado, incluida la maleta de ropa."
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "La información me sorprendió, y me causó cierto coraje",
+            "Pero me trajo el recuerdo, del anhelo de mi Juventud",
+            "De inmediato le pregunté: para cuándo es el viaje.",
+            "Respondiéndome que pronto, pues tenía gran inquietud"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Ubicado ya en europa, con residencia fija y trabajo",
+            "El hijo me envía una nota: invitándome a viajar",
+            "Al continente europeo, que tanto yo había anhelado",
+            "Satisfaciendo el anhelo, que yo no creía realizar"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Fue así como viajé, hacia el viejo continente",
+            "Que otrora marcó la pauta, en tecnología y desarrollo",
+            "Cuna de grandes hombres, que cambiaron para siempre",
+            "El modo de hacer las cosas, que se movían en su entorno"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Cumplir este deseo, después de cumplir 80 años de edad",
+            "Es algo no muy común, en la vida cotidiana",
+            "Por lo que doy gracias al hijo, y al creador de la humanidad",
+            "Junto a mi compañera y esposa, que compartió esta velada"
+          ]
+        },
+        {
+          "numero": "XI",
+          "versos": [
+            "Por eso quiero dejar por escrito esta vivencia",
+            "Pues tiene un significado, inmenso para la vida",
+            "Que cuando se tiene un anhelo, con fe y con persistencia",
+            "El creador Universal, ayuda a ser conseguida"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Bergen - Noruega 04-08-2023",
+      "notas": [
+        { "pagina": 14, "original": "El anhelo tubo su origen / el triste final que tubo", "editado": "El anhelo tuvo su origen / el triste final que tuvo", "razon": "ortografía inequívoca (b/v)", "confianza": "alta" },
+        { "pagina": 14, "original": "la ocacion no llegaba", "editado": "la ocasión no llegaba", "razon": "ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 14, "original": "incluida la maleta de ropa. IDEAL", "editado": "incluida la maleta de ropa.", "razon": "descartada-por-OCR la palabra 'IDEAL': membrete impreso del papel del cuaderno adherido al final del verso", "confianza": "alta" },
+        { "pagina": 15, "original": "Que otrosa marcó la pauta", "editado": "Que otrora marcó la pauta", "razon": "'otrosa' no existe; el contexto ('el viejo continente que otrora marcó la pauta') hace inequívoca la lectura 'otrora'", "confianza": "alta" },
+        { "pagina": 15, "original": "con fé y con persistencia", "editado": "con fe y con persistencia", "razon": "acentuación: 'fe' no lleva tilde", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [16],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_16_img_1.jpeg",
+      "descripcion": "Fotografía personal incluida por el autor: su esposa Edilia y su hijo Carlos abrigados con ropa de invierno, posando en un paisaje nevado de Bergen, Noruega. Lleva leyenda manuscrita del autor.",
+      "asociado_a": "anhelos-cumplidos",
+      "posicion": "despues",
+      "texto_acompanante": "MI ESPOSA EDILIA Y MI HIJO CARLOS EN UN PASEO POR EUROPA - BERGEN - NORUEGA - 2024"
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [17],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_17_img_1.jpeg",
+      "descripcion": "Recorte (portada de revista fechada '2020. NUMERO 1') con primer plano del rostro de una persona con una lágrima cayendo, sobre el que el autor pegó una cuarteta manuscrita propia a modo de presentación del poema siguiente.",
+      "asociado_a": "viajes-razones-y-destino",
+      "posicion": "antes",
+      "texto_acompanante": "DEJAR FAMILIA Y DEJAR AMORES / ES LO QUE DUELE CUANDO SE VIAJA / LLEVAR EL ALMA CON MIL DOLORES / DEJANDO ATRAS LO QUE LE CONSAGRA"
+    },
+    {
+      "tipo": "poema",
+      "id": "viajes-razones-y-destino",
+      "titulo": "Viajes - razones y destino",
+      "titulo_original": "VIAJES - RAZONES Y DESTINO",
+      "epigrafe": null,
+      "paginas_pdf": [18, 19],
+      "pagina_manuscrita_inicio": 120,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "No hay duda de que viajando, se conoce mejor el mundo",
+            "Y se conocen otras culturas, diferentes a la nuestra",
+            "Que nos dejan sorprendidos, muchas veces en segundos",
+            "Indicando que en la vida, pa vivirla hay varias muestras"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Al ver nuevos horizontes, se renuevan pensamientos",
+            "Dejando en el pasado, amarguras y resquemores",
+            "Y que la mente se nutra, de nuevos requerimientos",
+            "Y con el tiempo se encuentran, nuevos y grandes amores"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Cuando se viaja a un país, lejos de donde nacemos",
+            "Se llega con la esperanza, de encontrar algo mejor",
+            "Conocer nuevas personas, y que sean buenos amigos",
+            "Que compartan bien la vida, entre la alegría y el amor"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Se viaja por varios motivos, hacia un país Lejano",
+            "Unas veces para disfrutar, tiempos más placenteros",
+            "Otros para adquirir, conocimientos más avanzados",
+            "Y otros por necesidad, de conseguir más dinero"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "A veces se viaja obligado, por diferencia política",
+            "Otras por tener que huir, por cometer algún delito",
+            "Otras queriendo encontrar, la oportunidad que necesita",
+            "Otras por querer realizar, el oficio favorito."
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Cualquiera sea la razón, el viajar te da otro rumbo",
+            "Y se debe de enfrentar, con voluntad y optimismo",
+            "Con coraje para entender, que la vida en este mundo",
+            "Es mejor si entre todos, armonizan sin pesimismo"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Cuando el viaje es para vivir, por un tiempo indefinido",
+            "El país seleccionado, debe de ser su nueva patria",
+            "Y se debe de respetar, por ser el lugar escogido",
+            "Adquiriendo sus costumbres, Leyes e idiosincrasia"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Cuando fijas tu residencia, y aparecen los recuerdos",
+            "De compañeros de estudio, y los primeros amores",
+            "De las fiestas en el terruño, y los momentos de ensueño",
+            "Piensa en las prioridades, que te llevó a esos regiones"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Si trabajas con voluntad, y aprendes cosas nuevas",
+            "si te adaptas con interés, a las nuevas realidades",
+            "Haciendo el gran esfuerzo, en las rutas que te mueves",
+            "Verás que si se puede, obtener lo que deseares"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Bergen - Noruega 15-07-2.023",
+      "notas": [
+        { "pagina": 18, "original": "el viajar te dá otro rumbo", "editado": "el viajar te da otro rumbo", "razon": "acentuación: 'da' no lleva tilde", "confianza": "alta" },
+        { "pagina": 18, "original": "armonizan sin pesimismo IDEAL", "editado": "armonizan sin pesimismo", "razon": "descartada-por-OCR la palabra 'IDEAL': membrete impreso del papel del cuaderno adherido al final del verso", "confianza": "alta" },
+        { "pagina": 19, "original": "el lugar escojido", "editado": "el lugar escogido", "razon": "ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 19, "original": "Leyes e idiosincracia", "editado": "Leyes e idiosincrasia", "razon": "ortografía inequívoca; se conserva la mayúscula de 'Leyes'", "confianza": "alta" },
+        { "pagina": 19, "original": "que te llevó a esos regiones", "editado": "que te llevó a esos regiones (conservado)", "razon": "revisar: posible 'esas regiones' (concordancia), pero manuscrito y borrador coinciden en 'esos'; se conserva la voz del autor pendiente de confirmación", "confianza": "revisar" },
+        { "pagina": 19, "original": "en la rutas que te mueves", "editado": "en las rutas que te mueves", "razon": "trazo incompleto evidente ('la rutas'); la concordancia hace inequívoca la lectura 'las rutas'; conviene confirmar con el autor", "confianza": "media" }
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "corrupcion-pdvsa-imperio-y-oposicion-extremista",
+      "titulo": "Corrupción: PDVSA, imperio y oposición extremista",
+      "titulo_original": "CORRUPCION: PDVSA, IMPERIO Y OPOSICION EXTREMISTA",
+      "epigrafe": null,
+      "paginas_pdf": [20, 21],
+      "pagina_manuscrita_inicio": 122,
+      "estrofas": [
+        {
+          "numero": null,
+          "versos": [
+            "Hoy escribo este poema, con la intención de desahogarme",
+            "De la presión que siento en el pecho, por el robo en PDVSA",
+            "Por el hambre que sufrimos, que apreta como para ahogarme",
+            "o por el bloqueo del imperio, que nos origina esta pobreza"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Lo más abominable del caso, fue que al hacer la investigación",
+            "salió a la luz la \"tramoya\", que al más alto nivel se hacía",
+            "Resultando que el ministro, era el jefe de la corrupción",
+            "En un acto despreciable, que todo el país lo CRITICARÍA"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Estando Venezuela asediada, y en una total bancarrota",
+            "El pueblo sin medicinas, y sufriendo calamidades",
+            "sucedió que dentro de PDVSA, había un grupo de antipatriotas",
+            "En un acto de corrupción, que sorprendió a las autoridades"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Al profundizar la investigación, la sorpresa fue mayor",
+            "Pues los corruptos se unieron, a la oposición extremista",
+            "Y por supuesto al imperio, quien dirige la operación",
+            "Lo que completa la complicidad, para derrocar a los chavistas"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "Para derrocar al gobierno, la estrategia estaba clara:",
+            "Por parte del imperio se hacía, el bloqueo y las sanciones",
+            "Por la corrupción se haría, que al fisco no llegara nada",
+            "Y por dentro de la empresa, la complicidad en operaciones"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "La fiscalía en su deber, publicó la lista de los cabecillas",
+            "De la trama \"Cripto-PDVSA\", y los demás implicados",
+            "Donde aparece el ministro, que fingía de maravilla",
+            "Y el jefe de criptomonedas, el enlace entre los nombrados."
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "También hay un diputado, del partido oficialista",
+            "sesenta y siete trabajadores, de la industria PDVSA",
+            "Los principales dirigentes, de la oposición extremista",
+            "Que si llegan al poder, al imperio entregarían la empresa"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Un ministro de esas condiciones y un diputado de esa calaña",
+            "Con todo el peso de la ley, deben de ser castigados",
+            "Por traidores a la patria, y corruptos de mala maña",
+            "Por delincuentes comunes y con el país desalmados"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "A una Venezuela herida, de gravedad y sangrando",
+            "Al tratar de recuperarse, le dan un tiro en la espalda",
+            "Para que la sangre que le queda, en el corazón palpitando",
+            "Le salga pronto del cuerpo, y quede como esqueleto sin alma."
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 01-05-24",
+      "notas": [
+        { "pagina": 20, "original": "(primera estrofa sin numeral)", "editado": "numero: null", "razon": "el manuscrito no lleva numeral 'I' sobre la primera estrofa (pag_20_img_1.jpeg); se respeta la numeración del autor, que arranca en 'II'", "confianza": "alta" },
+        { "pagina": 20, "original": "que apreta como para ahogarme", "editado": "que apreta como para ahogarme (conservado)", "razon": "'apreta' es forma coloquial del autor por 'aprieta'; se conserva su voz", "confianza": "alta" },
+        { "pagina": 20, "original": "que todo el pais lo CRITICARIA", "editado": "que todo el país lo CRITICARÍA", "razon": "enmienda del propio autor en el manuscrito: tachó 'padecía' y escribió 'CRITICARIA' encima, en mayúsculas; se conserva su corrección y su énfasis, añadiendo solo la tilde", "confianza": "alta" },
+        { "pagina": 20, "original": "Por parte del imperio se hacía el bloqueo y las sanciones", "editado": "Por parte del imperio se hacía, el bloqueo y las sanciones", "razon": "puntuación mínima: la coma figura en el manuscrito y el OCR la omitió", "confianza": "alta" },
+        { "pagina": 20, "original": "Por la corrupcion se hacía, que el fisco no llegara nada", "editado": "Por la corrupción se haría, que al fisco no llegara nada", "razon": "lectura del manuscrito: 'se haría' (coincide con el borrador); la vocal de 'el/al fisco' es ambigua en el trazo, pero el sentido ('que al fisco no llegara nada') y el borrador apoyan 'al'", "confianza": "media" },
+        { "pagina": 20, "original": "Y por parte de la empresa, la complicidad en administración y operaciones", "editado": "Y por dentro de la empresa, la complicidad en operaciones", "razon": "enmiendas del propio autor en el manuscrito: tachó 'parte' y escribió 'dentro'; tachó 'administración' y escribió 'complicidad' con 'en' intercalado, tachando la 'y'; el OCR mezcló texto tachado y texto nuevo", "confianza": "alta" },
+        { "pagina": 21, "original": "los nonbrados (manuscrito)", "editado": "los nombrados", "razon": "ortografía inequívoca (n→m ante b); el jefe 'de las criptomonedas' del OCR incluía un 'las' que el autor tachó en el manuscrito", "confianza": "alta" },
+        { "pagina": 21, "original": "Por delicuentes comunes", "editado": "Por delincuentes comunes", "razon": "ortografía inequívoca", "confianza": "alta" },
+        { "pagina": 20, "original": "IDEAL", "editado": "(línea descartada)", "razon": "descartada-por-OCR: membrete impreso del papel del cuaderno al pie de la página", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [22],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_22_img_1.jpeg",
+      "descripcion": "Recorte de prensa incluido por el autor: una migrante ecuatoriana come junto a sus hijos en la selva mientras esperan ser trasladados en canoa desde la Quebrada del León; ilustra el drama migratorio que enmarca los poemas sobre Venezuela.",
+      "asociado_a": "autojuramentacion-y-gobierno-interino",
+      "posicion": "antes",
+      "texto_acompanante": "Realidad. Una migrante ecuatoriana come junto a sus hijos en la selva, mientras esperan ser trasladados en canoa desde la Quebrada del León. Esta aventura es muy desgarradora para los migrantes, quienes huyen de su país, en busca de una mejor vida para su familia."
+    },
+    {
+      "tipo": "poema",
+      "id": "autojuramentacion-y-gobierno-interino",
+      "titulo": "Autojuramentación y gobierno interino",
+      "titulo_original": "AUTOJURAMENTACION Y GOBIERNO INTERINO",
+      "epigrafe": null,
+      "paginas_pdf": [23, 24],
+      "pagina_manuscrita_inicio": 126,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Increíble pero cierto, lo que les quiero contar",
+            "Que en pleno siglo XXI, en Venezuela salió algo impertinente",
+            "Y lo quiero dejar por escrito, para siempre recordar",
+            "El irrespeto de imponer al país, un interino presidente"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "En el año 2.015, por ley, se efectuaron elecciones",
+            "Para la asamblea Nacional y las ganó la oposición",
+            "Por mayoría abrumadora, lo que le dio las opciones",
+            "De nombrar su presidente, para el período en cuestión"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "La asamblea Nacional, como indica la constitución",
+            "Nombró como su presidente, al diputado Juan Guaidó",
+            "Quien de manera \"ilegal y abusiva\", en un programa de televisión",
+            "\"Presidente interino de Venezuela\", se autojuramentó."
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Aquel acto parecía una \"broma\", pero era un acto bien planeado",
+            "Alegando que la elección de Maduro, fue un fraude completo",
+            "Y con el apoyo de la oposición, que ya había todo organizado",
+            "En complot con el imperio, reconocieron al interino insurrecto"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "El complot salió a la luz, cuando Juan Guaidó es reconocido",
+            "Por los estados Unidos, europa y el reino unido",
+            "Por los del Grupo de lima, que ya se habían reunido",
+            "Para dar el apoyo internacional, al autojuramentado interino"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "Lo más indigno de este episodio, es que la asamblea nacional",
+            "Sea cómplice del extranjero, para derrocar al presidente",
+            "Burlándose de su pueblo, que la eligió de forma legal",
+            "Violando la soberanía, de una manera insolente"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "A la empresa \"CITGO\", la expropiaron en estados unidos",
+            "Y le entregaron la administración, a los del gobierno interino",
+            "De las reservas de oro, se apropiaron en el reino unido",
+            "Le bloquearon las finanzas, que Venezuela en los bancos manejaron"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "El interino logra que no vendan, los aditivos necesarios",
+            "Para producir gasolina, y lubricantes indispensables",
+            "Vacunas contra la pandemia, y males rutinarios",
+            "Así como medicinas especiales, para casos terminales"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "En voz alta se los digo, a todos los venezolanos",
+            "De todas las ideologías y todas las clases sociales",
+            "O nos unimos y nos defendemos, como buenos Bolivarianos",
+            "O a este país nos lo quitan, quedándonos sin petróleo y sin reales"
+          ]
+        },
+        {
+          "numero": "X",
+          "versos": [
+            "Se intentó invadir el país, por la frontera colombiana",
+            "Se atentó contra el presidente, y su gabinete en pleno",
+            "Se disfrazó una invasión, como ayuda humanitaria",
+            "Fracasó una invasión armada, en desembarco guaireño"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Quito 18-11-22",
+      "notas": [
+        { "pagina": 23, "original": "los estados Unidos, europa, el reino unido, Grupo de lima, asamblea nacional", "editado": "(conservados tal cual)", "razon": "usos de mayúsculas y minúsculas propios del autor en nombres propios; se conservan como voz gráfica del manuscrito", "confianza": "alta" },
+        { "pagina": 24, "original": "los aditivos necesarios indispensables / Para producir gasolina, y lubricantes indispensables", "editado": "los aditivos necesarios / Para producir gasolina, y lubricantes indispensables", "razon": "enmienda del propio autor en el manuscrito (pag_24_img_1.jpeg): en el segundo verso tachó 'necesarios' y escribió 'indispensables' encima; el OCR arrastró 'indispensables' también al primer verso, donde solo dice 'necesarios'", "confianza": "alta" },
+        { "pagina": 24, "original": "En vos alta se los digo", "editado": "En voz alta se los digo", "razon": "ortografía inequívoca (vos/voz)", "confianza": "alta" },
+        { "pagina": 24, "original": "una invacion / Fracazó una invacion", "editado": "una invasión / Fracasó una invasión", "razon": "ortografía inequívoca ('invacion'→'invasión', 'Fracazó'→'Fracasó')", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "poema",
+      "id": "bloqueo-sanciones-y-desabastecimiento",
+      "titulo": "Bloqueo - sanciones y desabastecimiento",
+      "titulo_original": "BLOQUEO - SANCIONES Y DESABASTECIMIENTO",
+      "epigrafe": null,
+      "paginas_pdf": [25, 26],
+      "pagina_manuscrita_inicio": 128,
+      "estrofas": [
+        {
+          "numero": "I",
+          "versos": [
+            "Armado el gobierno interino, apoyado y dirigido por el imperio",
+            "Proceden a las expropiaciones, de empresas en el exterior",
+            "\"CITGO\" en estados unidos, como parte del asedio",
+            "Y \"Monómeros\" en Colombia, como apoyo al usurpador"
+          ]
+        },
+        {
+          "numero": "II",
+          "versos": [
+            "Como no pudieron tomar el poder, del ejecutivo en Venezuela",
+            "El gobierno de estados unidos, procedió a aplicar sanciones",
+            "Para colapsar al gobierno, y buscar su fracaso como fuera",
+            "Para instalar el \"interino\" y que gobernara según sus peticiones"
+          ]
+        },
+        {
+          "numero": "III",
+          "versos": [
+            "Ordenaron a las empresas, de estados unidos en Venezuela",
+            "No producir más petróleo, y paralizar las refinerías",
+            "Dejar de producir gasolina, para que el transporte no se mueva",
+            "No producir lubricantes, y así ninguna máquina se movería"
+          ]
+        },
+        {
+          "numero": "IV",
+          "versos": [
+            "Como si gobernaran el continente, el gobierno de estados unidos",
+            "De manera unilateral, amenazan a los empresarios",
+            "De imponerle sanciones severas, si hacen algún pedido",
+            "De productos venezolanos, aunque sean muy necesarios"
+          ]
+        },
+        {
+          "numero": "V",
+          "versos": [
+            "El imperio bloquea las finanzas, en los bancos que deposita Venezuela",
+            "Para el comercio internacional, en las operaciones diarias",
+            "También le bloquean en el reino unido, el oro que tiene como reserva",
+            "Para mantener inactiva, la operación financiera ordinaria"
+          ]
+        },
+        {
+          "numero": "VI",
+          "versos": [
+            "El desabastecimiento total, fue bien planificado",
+            "En abastos y supermercados, farmacias y carnicerías",
+            "En estaciones de gasolina, transporte público y privado",
+            "En clínicas y hospitales, sólo emergencias se atendían"
+          ]
+        },
+        {
+          "numero": "VII",
+          "versos": [
+            "Se diversifica la economía, con este gobierno o con otro",
+            "Y se desarrolla el país, con nuestra propia tecnología",
+            "O nos invaden del exterior, llevándose lo más precioso",
+            "Como son las materias primas que nos quedan todavía"
+          ]
+        },
+        {
+          "numero": "VIII",
+          "versos": [
+            "Si tenemos gas y petróleo, hierro y también el oro",
+            "Agua en abundancia, y en frente el mar de las antillas",
+            "un clima espectacular, y llanuras que son un tesoro",
+            "¿Por qué no hacer un mayor esfuerzo, y explotar estas maravillas?"
+          ]
+        },
+        {
+          "numero": "IX",
+          "versos": [
+            "Honremos nuestros Libertadores, que pelearon por 10 años",
+            "Para darnos una patria, libre del colonialismo",
+            "Antes de que nos quiten el país, demostremos el tamaño",
+            "De nuestra inteligencia y valor, cojones y patriotismo"
+          ]
+        }
+      ],
+      "firma": "Ramón López",
+      "lugar_fecha": "Guayaquil 22-02-2.020",
+      "notas": [
+        { "pagina": 25, "original": "sólo emergencias se atendian IDEAL", "editado": "sólo emergencias se atendían", "razon": "descartada-por-OCR la palabra 'IDEAL' (membrete del papel); la lectura 'sólo emergencias' está confirmada en el manuscrito (pag_25_img_1.jpeg) frente a la variante del borrador", "confianza": "alta" },
+        { "pagina": 26, "original": "¿Porque no hacer un mayor esfuerzo...?", "editado": "¿Por qué no hacer un mayor esfuerzo...?", "razon": "ortografía inequívoca del interrogativo 'por qué'", "confianza": "alta" },
+        { "pagina": 26, "original": "Honrremos nuestros Libertadores", "editado": "Honremos nuestros Libertadores", "razon": "ortografía inequívoca (duplicación de trazo 'rr' tras n); se conserva la mayúscula de 'Libertadores'", "confianza": "alta" },
+        { "pagina": 26, "original": "cojones y patriotismo", "editado": "cojones y patriotismo (conservado)", "razon": "expresión enfática del autor; se conserva íntegra su voz", "confianza": "alta" }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [26],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_26_img_1.jpeg",
+      "descripcion": "Fotografía pegada por el autor al pie de la página 26, bajo el cierre del poema: personas haciendo fila ante la caja de un supermercado; alude al desabastecimiento que narra el poema.",
+      "asociado_a": "bloqueo-sanciones-y-desabastecimiento",
+      "posicion": "despues",
+      "texto_acompanante": null
+    },
+    {
+      "tipo": "imagen",
+      "paginas_pdf": [27],
+      "archivo": "assets/extraccion_poemas_p2/images/pag_27_img_1.jpeg",
+      "descripcion": "Recorte de artículo o folleto impreso incluido por el autor: una mujer pensativa frente a un dispositivo móvil, bajo el título 'Cómo hacerle frente a un mundo en crisis'; cierra el bloque de poemas sobre la crisis venezolana.",
+      "asociado_a": "bloqueo-sanciones-y-desabastecimiento",
+      "posicion": "despues",
+      "texto_acompanante": "Cómo hacerle frente a un mundo en crisis. ¿Siente que ahora está sufriendo más por culpa de los problemas del mundo? ¿Le suena muy familiar alguno de estos problemas? • Guerras • Epidemias • Desastres naturales • Pobreza • Prejuicios • Crímenes violentos. Cuando ocurre una desgracia, muchas personas entran en estado de shock y no pueden ver más allá de la situación. Otras ya no pueden sentir ninguna emoción. En cualquier caso, estar mucho tiempo así solo empeora las cosas. En plena crisis, debe actuar con decisión para cuidar su salud, su economía, a sus seres queridos y su felicidad. ¿Qué puede hacer para que los problemas y la inestabilidad de este mundo no le afecten tanto?"
+    }
+  ]
+}

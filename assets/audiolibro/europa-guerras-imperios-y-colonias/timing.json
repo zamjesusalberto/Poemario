@@ -1,0 +1,62 @@
+{
+ "id": "europa-guerras-imperios-y-colonias",
+ "voz": "es-VE-SebastianNeural",
+ "duracion": 169.49,
+ "segmentos": [
+  {
+   "seg": "titulo",
+   "inicio": 0.0,
+   "fin": 3.86
+  },
+  {
+   "seg": "estrofa-I",
+   "inicio": 4.86,
+   "fin": 22.12
+  },
+  {
+   "seg": "estrofa-II",
+   "inicio": 22.67,
+   "fin": 40.07
+  },
+  {
+   "seg": "estrofa-III",
+   "inicio": 40.62,
+   "fin": 56.15
+  },
+  {
+   "seg": "estrofa-IV",
+   "inicio": 56.7,
+   "fin": 74.41
+  },
+  {
+   "seg": "estrofa-V",
+   "inicio": 74.96,
+   "fin": 92.17
+  },
+  {
+   "seg": "estrofa-VI",
+   "inicio": 92.72,
+   "fin": 110.09
+  },
+  {
+   "seg": "estrofa-VII",
+   "inicio": 110.64,
+   "fin": 127.68
+  },
+  {
+   "seg": "estrofa-VIII",
+   "inicio": 128.23,
+   "fin": 145.06
+  },
+  {
+   "seg": "estrofa-IX",
+   "inicio": 145.61,
+   "fin": 163.87
+  },
+  {
+   "seg": "cierre",
+   "inicio": 164.42,
+   "fin": 169.49
+  }
+ ]
+}
