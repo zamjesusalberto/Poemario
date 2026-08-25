@@ -435,6 +435,11 @@ html[data-theme="noche"] .apertura-fondo img{opacity:.22}
   border-radius:.3rem;
   transition:background .3s var(--ease);
 }
+body.narrando [data-seg]{cursor:pointer}
+body.narrando [data-seg]:hover{
+  background:color-mix(in srgb, var(--tinta) 6%, transparent);
+  border-radius:.3rem;
+}
 .verso[data-seg-activo], .estrofa.leyendo .verso{color:var(--ink)}
 
 /* ===== reproductor de narracion (barra inferior persistente) ===== */
